@@ -383,7 +383,7 @@ const QUIZ={TX:[
  ["How often must a signed release of information be reviewed?",["At least every 12 months","Only when the client asks","Every 6 months"],0,"§781.311(e): keep it in the record and review it at least every twelve months."],
  ["When must the jurisprudence exam be completed?",["Any time before the ASWB exam","No more than six months before the license application is submitted","Within the first year of practice"],1,"§882.5: the certificate must be dated no earlier than six months before the application."]]};
 const PASS=0.8;
-let qz={};try{qz=JSON.parse(localStorage.getItem(LS+"-quiz")||"{}")}catch(e){}
+let qz={};try{qz=JSON.parse(localStorage.getItem("aswb-bsw-progress-v1-quiz")||"{}")}catch(e){}
 
 const LABEL=["Not started","Reading","Studied","Confident"];
 const COL=["var(--s0)","var(--s1)","var(--s2)","var(--s3)"];
@@ -407,16 +407,16 @@ function summary(){
  $("doms").innerHTML=D.map(d=>`<div class="dom"><div class="t"><span>${d.id}. ${d.name}</span><small>${d.pct}% of exam, about ${Math.round(d.q)} questions</small></div><div class="bar" role="img" aria-label="${d.cnt[3]} confident, ${d.cnt[2]} studied, ${d.cnt[1]} reading, ${d.cnt[0]} not started">${[3,2,1].map(s=>`<i style="width:${d.cnt[s]/d.n*100}%;background:${COL[s]}"></i>`).join("")}</div></div>`).join("")+
  `<div class="key"><span style="--c:var(--s3)">Confident</span><span style="--c:var(--s2)">Studied</span><span style="--c:var(--s1)">Reading</span></div>`;
 }
-let RO=false;
+let RO=false;const PAGES=["IA"];
 const li=x=>`<li>${RO?`<span class="st" style="display:grid;place-items:center" data-s="${S(x.id)}">${LABEL[S(x.id)]}</span>`:`<button class="st" data-id="${x.id}" data-s="${S(x.id)}" aria-label="Status: ${LABEL[S(x.id)]}. Change">${LABEL[S(x.id)]}</button>`}<span class="txt">${x.n?"<b>"+esc(x.t)+"</b>":esc(x.t)}${x.us&&!x.n?'<span class="us">US system</span>':""}${x.n?'<span class="why" style="display:block">'+esc(x.n)+"</span>":""}</span></li>`;
 const QZ=c=>{const r=qz[c];return r&&typeof r.best=="number"?r:null};
-const qb=c=>{if(RO){const r=QZ(c);return `<p class="lead">${r?(r.best>=PASS?"Quiz passed, best score ":"Quiz best score so far: ")+Math.round(r.best*100)+"%":"Quiz with Claude: say \u201cQuiz me on "+(c=="TX"?"Texas law":c)+"\u201d"}</p>`}if(!QUIZ[c])return '<p class="lead">Quiz coming soon.</p>';const r=QZ(c);return `<div class="row" style="margin-top:8px"><button class="qbtn${r&&r.best>=PASS?" done":""}" data-quiz="${c}">${r?(r.best>=PASS?"Quiz passed, best "+Math.round(r.best*100)+"%. Retake":"Best "+Math.round(r.best*100)+"%. Try the quiz again"):"Take the quiz"}</button></div>`};
+const qb=c=>{if(PAGES.includes(c)){const r=QZ(c);return `<div class="row" style="margin-top:8px"><a class="qbtn${r&&r.best>=PASS?" done":""}" style="display:inline-flex;align-items:center;text-decoration:none" href="module.html#${c}">${r?(r.best>=PASS?"Passed, best "+Math.round(r.best*100)+"%. Review the module":"Best "+Math.round(r.best*100)+"%. Continue the module"):"Study this module step by step"}</a></div>`}if(RO){const r=QZ(c);return `<p class="lead">${r?(r.best>=PASS?"Quiz passed, best score ":"Quiz best score so far: ")+Math.round(r.best*100)+"%":"Quiz with Claude: say \u201cQuiz me on "+(c=="TX"?"Texas law":c)+"\u201d"}</p>`}if(!QUIZ[c])return '<p class="lead">Quiz coming soon.</p>';const r=QZ(c);return `<div class="row" style="margin-top:8px"><button class="qbtn${r&&r.best>=PASS?" done":""}" data-quiz="${c}">${r?(r.best>=PASS?"Quiz passed, best "+Math.round(r.best*100)+"%. Retake":"Best "+Math.round(r.best*100)+"%. Try the quiz again"):"Take the quiz"}</button></div>`};
 function modState(m){const its=items.filter(x=>x.c==m.c);const done=its.filter(x=>S(x.id)>=2).length;const r=QZ(m.c);
  return {n:its.length,done,frac:its.reduce((a,x)=>a+S(x.id)/3,0)/its.length,k:r&&r.best>=PASS?"p":done==its.length?"s":"t",r}}
 function board(){
  const ms=MODS.map(m=>({...m,...modState(m)}));
  const cols=[["t","To study"],["s","Studied"],["p","Quiz passed"]];
- $("board").innerHTML=cols.map(([k,l])=>{const list=ms.filter(m=>m.k==k);return `<div class="col" data-k="${k}"><h3>${l}<span>${list.length}</span></h3>${list.map(m=>`<a class="mod" href="#m-${m.c}" data-go="${m.d}"><b>${m.c=="TX"?"Texas":m.c} ${esc(m.name)}</b><small>${m.done} of ${m.n} topics studied${m.r?" · quiz best "+Math.round(m.r.best*100)+"%":""}</small>${k=="t"?`<div class="mini"><i style="width:${Math.round(m.frac*100)}%"></i></div>`:""}</a>`).join("")||'<small class="lead">Nothing here yet</small>'}</div>`}).join("");
+ $("board").innerHTML=cols.map(([k,l])=>{const list=ms.filter(m=>m.k==k);return `<div class="col" data-k="${k}"><h3>${l}<span>${list.length}</span></h3>${list.map(m=>`<a class="mod" href="${PAGES.includes(m.c)?"module.html#"+m.c:"#m-"+m.c}" data-go="${m.d}"><b>${m.c=="TX"?"Texas":m.c} ${esc(m.name)}</b><small>${m.done} of ${m.n} topics studied${m.r?" · quiz best "+Math.round(m.r.best*100)+"%":""}</small>${k=="t"?`<div class="mini"><i style="width:${Math.round(m.frac*100)}%"></i></div>`:""}</a>`).join("")||'<small class="lead">Nothing here yet</small>'}</div>`}).join("");
  const p=ms.filter(m=>m.k=="p").length,st=ms.filter(m=>m.k!="t").length,started=items.some(x=>S(x.id)>0);
  $("cheer").textContent=p==ms.length?"Every module studied and passed. Ready for the final practice exam!":p?`${p} of ${ms.length} modules passed. Keep going, Silvi!`:st?`${st} of ${ms.length} modules studied. Next step: pass a quiz.`:started?"Good start. Finish the topics in a module to move it to Studied.":"11 modules to go. Start with IA, or with the short Texas law module."}
 function render(){
@@ -519,6 +519,7 @@ $("bload").addEventListener("click",async()=>{try{const o=JSON.parse(decodeURICo
  render();$("bmsg").textContent="Progress restored. Topics and quiz scores were combined with what was already here.";
  if(db&&canWrite){for(const [k,v] of Object.entries(st)){try{await db.collection("progress").doc(k).set({s:v,at:new Date().toISOString()})}catch(e){break}}}
  }catch(e){$("bmsg").textContent="That code didn't work. Copy it again from the other device."}});
+addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
 addEventListener("claude:export",e=>e.detail.setRows("#list",items.map(x=>({Code:x.c,Area:x.d,Topic:x.t,"US system":x.us?"yes":"",Status:LABEL[S(x.id)]}))));
 
 render();
@@ -527,13 +528,12 @@ const fmt=t=>{const d=new Date(t);return isNaN(d)?"":d.toLocaleDateString(undefi
 async function loadRepo(){
  if(!/github\.io$/.test(location.hostname))return false;
  try{const r=await fetch("progress.json",{cache:"no-store"});if(!r.ok)return false;const j=await r.json();
-  RO=true;st={};Object.entries(j.topics||{}).forEach(([k,v])=>{if(Number.isInteger(v)&&v>=0&&v<=3)st[k]=v});
+  Object.entries(j.topics||{}).forEach(([k,v])=>{if(Number.isInteger(v)&&v>=0&&v<=3&&!(S(k)>=v))st[k]=v});
   if(j.licensing&&typeof j.licensing=="object"){lic=j.licensing;renderLic()}
-  qz={};Object.entries(j.quizzes||{}).forEach(([k,v])=>{if(v&&typeof v.best=="number")qz[k]=v});
-  $("intro").textContent="Silvi studies each module with Claude, in the Silvi BSW exam project: say \u201cStart module IA\u201d or \u201cWhat's next?\u201d. This page shows her progress and updates after every lesson and quiz.";
-  $("bnote").textContent="A module counts as studied when every topic in it is Studied or Confident, and as passed once its quiz with Claude scores 80% or higher.";
-  document.querySelectorAll("[data-local]").forEach(e=>e.hidden=true);
-  setSave(j.updated?"Last updated "+fmt(j.updated)+".":"No study sessions yet.");
+  Object.entries(j.quizzes||{}).forEach(([k,v])=>{if(v&&typeof v.best=="number"&&!(qz[k]&&qz[k].best>=v.best))qz[k]=v});
+  $("intro").textContent="Click a module in the board below to study it step by step. Each step has about 10 minutes of reading and a few questions, and each module ends with a quiz. Progress updates here as soon as a quiz is passed and quiz.";
+  $("bnote").textContent="A module counts as studied when every step is done, and as passed once its final quiz scores 80% or higher. Modules without a step-by-step page yet are being written.";
+  setSave("Progress is saved in this browser. Use the progress code at the bottom of the page to move it to another device.");
   const log=(Array.isArray(j.log)?j.log:[]).slice(-6).reverse();
   if(log.length){$("act").hidden=false;$("actlist").innerHTML=log.map(x=>{const m=MODS.find(m=>m.c==x.module);return `<li><strong>${esc(fmt(x.at))} · ${esc(m?m.name:x.module||"")}</strong>${x.kind=="quiz"?"Quiz, "+Math.round((+x.score||0)*100)+"%":"Lesson"+(Array.isArray(x.topics)?", "+x.topics.length+" topics":"")}</li>`}).join("")}
   render();return true}catch(e){return false}}

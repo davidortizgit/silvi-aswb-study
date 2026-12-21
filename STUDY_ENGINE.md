@@ -1,4 +1,29 @@
-# Study engine: how Claude runs Silvi's study sessions
+# Study engine
+
+**Current plan (Dec 21, 2026):** Silvi studies on the website. Each module has a step-by-step page, `module.html#<CODE>`, which loads `content/modules/<CODE>.json`. Each step is one topic: about 10 minutes of reading (Next unlocks after `minMinutes` of reading time), then 3 check questions. After all steps comes the module's final quiz (pass at 80%). Progress is saved in the browser (localStorage) and the home page reads it, so passing a quiz updates the module board right away. `progress.json` in the repo is merged in as well (highest status wins), for anything recorded by Claude or by hand.
+
+## Module content files (what Claude writes)
+
+`content/modules/<CODE>.json`:
+
+```json
+{ "code": "IA", "name": "...", "area": "I. Values and ethics (35% of the exam)", "minMinutes": 10, "pass": 0.8,
+  "steps": [ { "id": "IA-1", "title": "...", "body": "markdown: ## headings, ### subheadings, - lists, 1. lists, **bold**, *italic*",
+               "quiz": [ { "q": "question", "o": ["A", "B", "C"], "a": 1, "why": "rationale" } ] } ],
+  "final": [ { "q": "...", "o": ["..."], "a": 0, "why": "..." } ] }
+```
+
+- One step per topic id from `index.html` (`D` array). Body about 500 to 800 words: why it matters, key terms, US practice, a case example, exam habits, and a short reflection prompt. Silvi trained in Argentina, so explain US laws and institutions plainly.
+- Step quiz: 3 questions. Final quiz: about 15 questions in ASWB style (scenario, FIRST/NEXT/BEST, 3 or 4 options, rationale that says why the others are wrong).
+- `build/` scripts are not kept; edit the JSON directly or regenerate it.
+- When a module's JSON is ready, add its code to `PAGES` in `index.html` so the board links to it, and tick it in the GitHub issue.
+
+Done: IA. The `.md` file beside each JSON is the earlier draft and question bank; the JSON is what the site uses.
+
+---
+
+## Older notes: studying in chat with Claude (still works if Silvi asks Claude directly)
+
 
 Silvi is preparing for the ASWB Bachelors exam (2026 content outline) and the Texas Social Work Jurisprudence Exam. She holds a social work bachelor's degree from Argentina (with an IACEI equivalence), so she knows social work well but may be new to US law, US institutions and US exam wording. Lessons and quizzes happen in chat with Claude. The website (`index.html`, GitHub Pages) only shows progress, read from `progress.json`.
 
