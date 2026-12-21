@@ -3,5 +3,10 @@
   "updated": null,
   "topics": {},
   "quizzes": {},
-  "log": []
+  "log": [],
+  "licensing": {
+    "eval": {
+      "s": "done"
+    }
+  }
 }

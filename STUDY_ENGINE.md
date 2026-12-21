@@ -57,4 +57,5 @@ Update `progress.json` in the repo and push to `main`, so the website shows it w
 - `topics`: topic id to status, 0 Not started, 1 Reading, 2 Studied, 3 Confident. Only raise a status, never lower it, unless Silvi asks.
 - `quizzes`: per module (or `UNIT-I`, `FINAL`, ...): best and last score as fractions, number of tries, time of the last try.
 - `log`: append one entry per lesson session or quiz. Keep only the newest 200 entries.
+- `licensing`: Silvi's Texas LBSW license steps, keyed by the step ids in `LIC` in `index.html` (`eval`, `ask`, `iswdres`, `trans`, `send`, `pre`, `esl`, `exam`, `juris`, `npdb`, `apply`, `prints`, `lic`). Each is `{ "s": "todo|doing|check|done|maybe|skip", "date": "2027-01-10", "note": "optional text that replaces the step's description" }`. Update it whenever David or Silvi reports a licensing step done; commit as `Licensing: <step> <status>`.
 - Commit message: `Progress: <module> <lesson|quiz> <score if any>`. Tell Silvi in one line that her progress is saved and the website will update shortly.

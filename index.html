@@ -111,6 +111,14 @@ footer ul{margin:8px 0 0;padding-left:18px}
 .why{font-size:15px;color:var(--mute);margin-top:8px}
 .res{font-size:22px;font-weight:800;margin-top:20px}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.lic{list-style:none;padding:0;margin:18px 0 0;counter-reset:l;max-width:900px}
+.lic li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.lic .st{display:grid;place-items:center;cursor:default;text-align:center;line-height:1.2;padding:4px}
+.lic .st[data-k=skip]{background:transparent;border:1px dashed var(--line);color:var(--mute)}
+.lic .st[data-k=check]{background:var(--acc);color:#fff}
+.lic b{display:block}
+.lic p{margin:2px 0 0;font-size:15px;color:var(--mute)}
+.lic .done b{text-decoration:line-through;text-decoration-color:var(--s3)}
 .pri{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:8px 20px;border-radius:22px;border:0;background:var(--acc);color:#fff;cursor:pointer}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
 </style>
@@ -183,24 +191,21 @@ footer ul{margin:8px 0 0;padding-left:18px}
  </div>
 </section>
 
-<section class="band" id="texas">
- <div class="wrap two">
-  <div>
-   <h2>Before booking in Texas</h2>
-   <p class="note">The Texas Behavioral Health Executive Council (BHEC) issues the LBSW license. The exam is booked only after the board approves the application.</p>
-   <ul class="check">
-    <li><strong>Bachelor's degree in social work</strong>From a CSWE-accredited program or one in candidacy.</li>
-    <li><strong>Pass the ASWB Bachelors exam</strong>US$230 registration. A failed attempt means a 90-day wait to retake.</li>
-    <li><strong>Texas Social Work Jurisprudence Exam</strong>An open-book online course on Texas rules. The certificate must be under six months old when the application arrives. See the Texas law module above.</li>
-    <li><strong>Background and records</strong>Fingerprints, an NPDB self-query, and the SAVE form with immigration documents for non-citizens.</li>
-   </ul>
-   <div class="flag"><strong>Degree equivalence: done with IACEI.</strong> Council rule 22 TAC §882.11 says a degree from outside the US must be evaluated by a NACES or AICE member service, or by CSWE's ISWDRES for social work. Silvi has an IACEI equivalence, which should meet this. Make sure BHEC receives a copy with the application.</div>
-  </div>
-  <div>
-   <h2>Prep courses compared</h2>
-   <p class="note">Prices as listed online in December 2026. This page is free, so a paid course is optional; the official ASWB practice test is the one most worth buying.</p>
-   <div id="courses"></div>
-  </div>
+<section class="band" id="license">
+ <div class="wrap">
+  <h2>Getting the Texas LBSW license</h2>
+  <p class="cheer" id="licsum"></p>
+  <p class="note">Every step from degree check to license, in order. The Texas Behavioral Health Executive Council (BHEC) issues the license; ASWB approves who may sit for the exam in Texas. Claude updates this list as each step is done.</p>
+  <div class="flag" id="licflag"><strong>Open question: is the IACEI evaluation enough?</strong> Texas rule 22 TAC §882.11 accepts foreign degree evaluations from NACES members (IACEI is one) or from CSWE's ISWDRES. But the LBSW needs a degree from a CSWE-accredited program, and IACEI's report says only that the degree equals a Bachelor of Science in Social Work from a regionally accredited university; it says nothing about CSWE. BHEC decides comparability, so ask BHEC and ASWB before paying for ISWDRES.</div>
+  <ol class="lic" id="lic"></ol>
+ </div>
+</section>
+
+<section class="band alt" id="texas">
+ <div class="wrap">
+  <h2>Prep courses compared</h2>
+  <p class="note">Prices as listed online in December 2026. This page is free, so a paid course is optional; the official ASWB practice test is the one most worth buying.</p>
+  <div id="courses"></div>
  </div>
 </section>
 
@@ -221,7 +226,8 @@ footer ul{margin:8px 0 0;padding-left:18px}
   <strong>Sources</strong>
   <ul>
    <li><a href="https://www.aswb.org/exam/getting-ready-for-the-exam/aswb-examination-guidebook/">ASWB Examination Guidebook</a>, August 2026 edition: content outline, exam format and sample questions.</li>
-   <li><a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lbsw/">BHEC: How to become an LBSW</a>, <a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/jurisprudence-examination/">Jurisprudence Examination</a> and the <a href="https://bhec.texas.gov/statues-and-rules/">social work rulebook</a>; rule text from <a href="https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-781-301">22 TAC Chapter 781</a>.</li>
+   <li><a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lbsw/">BHEC: How to become an LBSW</a>, <a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/jurisprudence-examination/">Jurisprudence Examination</a> and the <a href="https://bhec.texas.gov/statues-and-rules/">social work rulebook</a>; rule text from <a href="https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-781-301">22 TAC Chapter 781</a> and <a href="https://regulations.justia.com/states/texas/title-22/part-41/chapter-882/subchapter-a/section-882-11">§882.11 on foreign degrees</a>.</li>
+   <li><a href="https://www.aswb.org/texas/">ASWB: Texas exam preapproval</a> and <a href="https://www.cswe.org/accreditation/scopeandservices/international-degree-review/">CSWE international degree review (ISWDRES)</a>.</li>
    <li><a href="https://agentsofchangeprep.com/bachelors-bsw-exam-prep/">Agents of Change</a>, <a href="https://www.springerpub.com/examprep/behavioral-science/social-work/bachelors">Springer ExamPrepConnect</a>, <a href="https://www.pocketprep.com/posts/bh-2026-aswb-bsw-exam-updated-content-outline-study-tips/">Pocket Prep</a>, <a href="https://www.mometrix.com/university/aswb-bachelors">Mometrix</a></li>
   </ul>
  </div>
@@ -459,6 +465,29 @@ $("fseg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)
 $("usonly").addEventListener("click",e=>{view.us=!view.us;e.currentTarget.setAttribute("aria-pressed",view.us);render()});
 $("q").addEventListener("input",e=>{view.q=e.target.value;render()});
 
+const LIC=[
+ ["eval","Degree evaluation by IACEI","Detailed course-by-course evaluation from International Academic Credential Evaluators (a NACES member): equivalent to a Bachelor of Science in Social Work, 133 US semester hours, degree from Universidad Nacional de La Matanza, April 21, 2014.","done"],
+ ["ask","Ask BHEC and ASWB whether IACEI is enough","Email BHEC (socialwork@bhec.texas.gov) and ASWB's Texas desk (texas@aswb.org): will they accept the IACEI evaluation as equal to a CSWE-accredited BSW, or is a CSWE ISWDRES letter required? Don't pay for a new evaluation until they answer.","todo"],
+ ["iswdres","CSWE ISWDRES review, only if required","CSWE's International Social Work Degree Recognition and Evaluation Service: US$35 screening, then US$170 to US$610 by country group. The university must send the transcript, proof of graduation and confirmation of field practice, plus a signed competencies form. About 4 to 6 weeks after all papers arrive. Closed for winter break until January 4, 2027.","maybe"],
+ ["trans","Transcript and certified English translation","Official transcript from Universidad Nacional de La Matanza with a certified English translation (ATA-certified translator, the university, or a reputable translation service). The school sends it to BHEC at transcripts@bhec.texas.gov or by sealed mail.","todo"],
+ ["send","Evaluation sent straight to BHEC","The evaluation service (IACEI, or CSWE if required) sends the report directly to BHEC, or in its own sealed envelope. A photo or scan sent by Silvi does not count.","todo"],
+ ["pre","ASWB exam preapproval for Texas","Apply at application.aswb.org (US$60, nonrefundable). ASWB checks eligibility for Texas; approval lasts one year.","todo"],
+ ["esl","Ask for extra time as an English learner","Every state allows extra exam time for test-takers whose first language isn't English. Request it from ASWB after preapproval and before booking; it can't be added to an appointment later.","todo"],
+ ["exam","Pass the ASWB Bachelors exam","Register at examregistration.aswb.org (US$230) and test at a Pearson VUE center or online. ASWB sends the result to BHEC. A failed attempt means a 90-day wait to retake.","todo"],
+ ["juris","Texas Social Work Jurisprudence Exam","Online, open-book course on Texas rules; keep the certificate. Take it no more than six months before BHEC receives the application. Study the Texas law module above first.","todo"],
+ ["npdb","NPDB self-query report","Order a certified Self-Query Report from the National Practitioner Data Bank and upload the PDF unaltered with the application.","todo"],
+ ["apply","Online application to BHEC","Create an account, pay the fee and upload ID and the jurisprudence certificate. Non-citizens also submit the SAVE form with current immigration documents.","todo"],
+ ["prints","Fingerprints","BHEC emails fingerprint instructions after the application is submitted and paid.","todo"],
+ ["lic","LBSW license issued","BHEC reviews everything and either issues the license or emails a list of what's missing; check the spam folder. The license is renewed every two years in her birth month.","todo"]];
+const LK={todo:"To do",doing:"In progress",done:"Done",maybe:"If needed",skip:"Not needed",check:"Waiting"};
+const LS2={todo:0,doing:1,done:3,maybe:0,skip:0,check:1};
+let lic={};
+function renderLic(){const rows=LIC.map(([id,t,n,k0])=>{const o=lic[id]||{};const k=LK[o.s]?o.s:k0;return {id,t,n:o.note?o.note:n,k,date:o.date}});
+ const need=rows.filter(r=>r.k!="skip"&&r.k!="maybe"),done=need.filter(r=>r.k=="done").length,nx=rows.find(r=>r.k!="done"&&r.k!="skip"&&r.k!="maybe");
+ $("licsum").textContent=`${done} of ${need.length} steps done.`+(nx?` Next: ${nx.t.charAt(0).toLowerCase()+nx.t.slice(1)}.`:" Silvi is licensed!");
+ if(lic.ask&&lic.ask.s=="done")$("licflag").hidden=true;
+ $("lic").innerHTML=rows.map(r=>`<li class="${r.k=="done"?"done":""}"><span class="st" data-s="${LS2[r.k]}" data-k="${r.k}">${LK[r.k]}</span><span><b>${esc(r.t)}</b><p>${esc(r.n)}${r.date?" ("+esc(r.date)+")":""}</p></span></li>`).join("")}
+renderLic();
 const PLAN=[
  ["Week 1","IA Ethical principles","NASW Code of Ethics, informed consent, confidentiality and HIPAA."],
  ["Week 2","IB Ethical service delivery","Boundaries, self-determination, mandated reporting, billing, termination."],
@@ -499,6 +528,7 @@ async function loadRepo(){
  if(!/github\.io$/.test(location.hostname))return false;
  try{const r=await fetch("progress.json",{cache:"no-store"});if(!r.ok)return false;const j=await r.json();
   RO=true;st={};Object.entries(j.topics||{}).forEach(([k,v])=>{if(Number.isInteger(v)&&v>=0&&v<=3)st[k]=v});
+  if(j.licensing&&typeof j.licensing=="object"){lic=j.licensing;renderLic()}
   qz={};Object.entries(j.quizzes||{}).forEach(([k,v])=>{if(v&&typeof v.best=="number")qz[k]=v});
   $("intro").textContent="Silvi studies each module with Claude, in the Silvi BSW exam project: say \u201cStart module IA\u201d or \u201cWhat's next?\u201d. This page shows her progress and updates after every lesson and quiz.";
   $("bnote").textContent="A module counts as studied when every topic in it is Studied or Confident, and as passed once its quiz with Claude scores 80% or higher.";
