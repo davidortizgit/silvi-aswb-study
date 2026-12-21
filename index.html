@@ -119,7 +119,7 @@ footer ul{margin:8px 0 0;padding-left:18px}
 <header class="band">
  <div class="wrap">
   <h1>Silvi's ASWB study plan</h1>
-  <p class="sub">Every topic on the ASWB Bachelors exam, from the content outline that took effect on August 3, 2026. Tap a topic's button to move it from Not started to Reading, Studied and Confident.</p>
+  <p class="sub" id="intro">Every topic on the ASWB Bachelors exam, from the content outline that took effect on August 3, 2026. Tap a topic's button to move it from Not started to Reading, Studied and Confident.</p>
   <div class="hero">
    <div>
     <div class="big"><b id="pct">0%</b><span>of the exam studied,<br>weighted by how often each area is tested</span></div>
@@ -141,7 +141,8 @@ footer ul{margin:8px 0 0;padding-left:18px}
   <h2>Modules</h2>
   <p class="cheer" id="cheer"></p>
   <div class="board" id="board"></div>
-  <p class="note">A module counts as studied when every topic in it is marked Studied or Confident, and as passed once its quiz is scored 80% or higher. Quizzes for the ten exam modules are being written now; the Texas jurisprudence quiz is ready.</p>
+  <p class="note" id="bnote">A module counts as studied when every topic in it is marked Studied or Confident, and as passed once its quiz is scored 80% or higher. Quizzes for the ten exam modules are being written now; the Texas jurisprudence quiz is ready.</p>
+  <div id="act" hidden><h3 style="font-size:22px;margin-top:28px">Recent study sessions</h3><ul class="check" id="actlist"></ul></div>
  </div>
 </section>
 
@@ -203,7 +204,7 @@ footer ul{margin:8px 0 0;padding-left:18px}
  </div>
 </section>
 
-<section class="band alt" id="backup">
+<section class="band alt" id="backup" data-local>
  <div class="wrap">
   <h2>Move progress to another device</h2>
   <p class="note">Progress is kept in this browser. To open it on another phone or computer, or to send it to someone, copy the progress code here and paste it there.</p>
@@ -400,9 +401,10 @@ function summary(){
  $("doms").innerHTML=D.map(d=>`<div class="dom"><div class="t"><span>${d.id}. ${d.name}</span><small>${d.pct}% of exam, about ${Math.round(d.q)} questions</small></div><div class="bar" role="img" aria-label="${d.cnt[3]} confident, ${d.cnt[2]} studied, ${d.cnt[1]} reading, ${d.cnt[0]} not started">${[3,2,1].map(s=>`<i style="width:${d.cnt[s]/d.n*100}%;background:${COL[s]}"></i>`).join("")}</div></div>`).join("")+
  `<div class="key"><span style="--c:var(--s3)">Confident</span><span style="--c:var(--s2)">Studied</span><span style="--c:var(--s1)">Reading</span></div>`;
 }
-const li=x=>`<li><button class="st" data-id="${x.id}" data-s="${S(x.id)}" aria-label="Status: ${LABEL[S(x.id)]}. Change">${LABEL[S(x.id)]}</button><span class="txt">${x.n?"<b>"+esc(x.t)+"</b>":esc(x.t)}${x.us&&!x.n?'<span class="us">US system</span>':""}${x.n?'<span class="why" style="display:block">'+esc(x.n)+"</span>":""}</span></li>`;
+let RO=false;
+const li=x=>`<li>${RO?`<span class="st" style="display:grid;place-items:center" data-s="${S(x.id)}">${LABEL[S(x.id)]}</span>`:`<button class="st" data-id="${x.id}" data-s="${S(x.id)}" aria-label="Status: ${LABEL[S(x.id)]}. Change">${LABEL[S(x.id)]}</button>`}<span class="txt">${x.n?"<b>"+esc(x.t)+"</b>":esc(x.t)}${x.us&&!x.n?'<span class="us">US system</span>':""}${x.n?'<span class="why" style="display:block">'+esc(x.n)+"</span>":""}</span></li>`;
 const QZ=c=>{const r=qz[c];return r&&typeof r.best=="number"?r:null};
-const qb=c=>{if(!QUIZ[c])return '<p class="lead">Quiz coming soon.</p>';const r=QZ(c);return `<div class="row" style="margin-top:8px"><button class="qbtn${r&&r.best>=PASS?" done":""}" data-quiz="${c}">${r?(r.best>=PASS?"Quiz passed, best "+Math.round(r.best*100)+"%. Retake":"Best "+Math.round(r.best*100)+"%. Try the quiz again"):"Take the quiz"}</button></div>`};
+const qb=c=>{if(RO){const r=QZ(c);return `<p class="lead">${r?(r.best>=PASS?"Quiz passed, best score ":"Quiz best score so far: ")+Math.round(r.best*100)+"%":"Quiz with Claude: say \u201cQuiz me on "+(c=="TX"?"Texas law":c)+"\u201d"}</p>`}if(!QUIZ[c])return '<p class="lead">Quiz coming soon.</p>';const r=QZ(c);return `<div class="row" style="margin-top:8px"><button class="qbtn${r&&r.best>=PASS?" done":""}" data-quiz="${c}">${r?(r.best>=PASS?"Quiz passed, best "+Math.round(r.best*100)+"%. Retake":"Best "+Math.round(r.best*100)+"%. Try the quiz again"):"Take the quiz"}</button></div>`};
 function modState(m){const its=items.filter(x=>x.c==m.c);const done=its.filter(x=>S(x.id)>=2).length;const r=QZ(m.c);
  return {n:its.length,done,frac:its.reduce((a,x)=>a+S(x.id)/3,0)/its.length,k:r&&r.best>=PASS?"p":done==its.length?"s":"t",r}}
 function board(){
@@ -432,7 +434,7 @@ async function setStatus(id,v){
  if(db&&canWrite){try{await db.collection("progress").doc(id).set({s:v,at:new Date().toISOString()});setSave("Progress saved online, on every device.")}
   catch(e){if(e&&e.code=="invalid_argument"){canWrite=false;setSave("Saved on this device only: this account can view the plan but not save to it.")}else setSave("Saved on this device. Online save will retry next change.")}}
 }
-$("list").addEventListener("click",e=>{const b=e.target.closest(".st");if(!b)return;setStatus(b.dataset.id,(S(b.dataset.id)+1)%4)});
+$("list").addEventListener("click",e=>{const b=e.target.closest("button.st");if(!b||RO)return;setStatus(b.dataset.id,(S(b.dataset.id)+1)%4)});
 function setD(v){view.d=v;[...$("dseg").children].forEach(x=>x.setAttribute("aria-pressed",x.dataset.d==v));render()}
 $("dseg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setD(b.dataset.d)});
 $("board").addEventListener("click",e=>{const a=e.target.closest(".mod");if(!a)return;if(view.d!="all"&&view.d!=a.dataset.go){setD(a.dataset.go)}view.f="all";view.us=false;view.q="";$("q").value="";$("usonly").setAttribute("aria-pressed",false);[...$("fseg").children].forEach(x=>x.setAttribute("aria-pressed",x.dataset.f=="all"));render()});
@@ -491,8 +493,22 @@ $("bload").addEventListener("click",async()=>{try{const o=JSON.parse(decodeURICo
 addEventListener("claude:export",e=>e.detail.setRows("#list",items.map(x=>({Code:x.c,Area:x.d,Topic:x.t,"US system":x.us?"yes":"",Status:LABEL[S(x.id)]}))));
 
 render();
-setSave("Saved on this device.");
+setSave(/github\.io$/.test(location.hostname)?"Loading progress…":"Saved on this device.");
+const fmt=t=>{const d=new Date(t);return isNaN(d)?"":d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})+", "+d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})};
+async function loadRepo(){
+ if(!/github\.io$/.test(location.hostname))return false;
+ try{const r=await fetch("progress.json",{cache:"no-store"});if(!r.ok)return false;const j=await r.json();
+  RO=true;st={};Object.entries(j.topics||{}).forEach(([k,v])=>{if(Number.isInteger(v)&&v>=0&&v<=3)st[k]=v});
+  qz={};Object.entries(j.quizzes||{}).forEach(([k,v])=>{if(v&&typeof v.best=="number")qz[k]=v});
+  $("intro").textContent="Silvi studies each module with Claude, in the Silvi BSW exam project: say \u201cStart module IA\u201d or \u201cWhat's next?\u201d. This page shows her progress and updates after every lesson and quiz.";
+  $("bnote").textContent="A module counts as studied when every topic in it is Studied or Confident, and as passed once its quiz with Claude scores 80% or higher.";
+  document.querySelectorAll("[data-local]").forEach(e=>e.hidden=true);
+  setSave(j.updated?"Last updated "+fmt(j.updated)+".":"No study sessions yet.");
+  const log=(Array.isArray(j.log)?j.log:[]).slice(-6).reverse();
+  if(log.length){$("act").hidden=false;$("actlist").innerHTML=log.map(x=>{const m=MODS.find(m=>m.c==x.module);return `<li><strong>${esc(fmt(x.at))} · ${esc(m?m.name:x.module||"")}</strong>${x.kind=="quiz"?"Quiz, "+Math.round((+x.score||0)*100)+"%":"Lesson"+(Array.isArray(x.topics)?", "+x.topics.length+" topics":"")}</li>`}).join("")}
+  render();return true}catch(e){return false}}
 (async()=>{
+ if(await loadRepo())return;
  try{db=await window.claude?.use?.("db")}catch(e){db=null}
  if(!db){setSave("Saved on this device only.");return}
  let t=setTimeout(()=>setSave("Online progress can't be reached yet. Changes are kept on this device."),10000);
