@@ -1,6 +1,6 @@
 # Study engine
 
-**Current plan (Dec 21, 2026):** Silvi studies on the website. Each module has a step-by-step page, `module.html#<CODE>`, which loads `content/modules/<CODE>.json`. Each step is one topic: about 10 minutes of reading (Next unlocks after `minMinutes` of reading time), then 3 check questions. After all steps comes the module's final quiz (pass at 80%). Progress is saved in the browser (localStorage) and the home page reads it, so passing a quiz updates the module board right away. `progress.json` in the repo is merged in as well (highest status wins), for anything recorded by Claude or by hand.
+**Current plan (Dec 21, 2026):** Silvi studies on the website. Each module has a step-by-step page, `module.html#<CODE>`, which loads `content/modules/<CODE>.json`. Each step is one topic: about 10 minutes of reading (a counter shows time spent on the step (suggested `minMinutes`), Next is never blocked), then 3 check questions. After all steps comes the module's final quiz (pass at 80%). Progress is saved in the browser (localStorage) and the home page reads it, so passing a quiz updates the module board right away. `progress.json` in the repo is merged in as well (highest status wins), for anything recorded by Claude or by hand.
 
 ## Module content files (what Claude writes)
 

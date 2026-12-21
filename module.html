@@ -102,7 +102,7 @@ const readS=i=>+ms.read[i]||0;
 const unlocked=i=>readS(i)>=need();
 const stepDone=i=>!!ms.quiz[i]&&ms.quiz[i].n==M.steps[i].quiz.length;
 const N=()=>M.steps.length;
-const canOpen=i=>i==0||i<=N()&&(stepDone(i-1)||i<=ms.cur);
+const canOpen=i=>true;
 
 function setTopic(id,v){const st=load(LS,{});if(!(st[id]>=v)){st[id]=v;save(LS,st)}}
 function persist(){ms.cur=Math.max(ms.cur||0,cur);save(LS+"-mod-"+code,ms)}
@@ -122,10 +122,10 @@ function step(i){
  const s=M.steps[i];setTopic(s.id,1);
  const sq=ms.quiz[i];
  $("view").innerHTML=`<p class="kick">Step ${i+1} of ${N()} · ${esc(s.id)}</p><h2>${esc(s.title)}</h2><div class="body">${md(s.body)}</div>
- <section class="quiz" id="sq" ${unlocked(i)||sq?"":"hidden"}><h2 style="font-size:24px">Check what you learned</h2><p class="note">${s.quiz.length} quick questions. Pick an answer to see the explanation.</p>${quizHTML(s.quiz,"s",sq?.ans)}<p class="res" id="sres"></p></section>`;
+ <section class="quiz" id="sq"><h2 style="font-size:24px">Check what you learned</h2><p class="note">${s.quiz.length} quick questions. Pick an answer to see the explanation. Answering all of them marks the step as done.</p>${quizHTML(s.quiz,"s",sq?.ans)}<p class="res" id="sres"></p></section>`;
  $("bar").hidden=false;$("prev").disabled=i==0;
  updBar();
- if(!unlocked(i)){let last=Date.now();tick=setInterval(()=>{if(document.hidden){last=Date.now();return}const now=Date.now();ms.read[i]=readS(i)+Math.min(5,(now-last)/1000);last=now;if(Math.round(ms.read[i])%5==0)persist();if(unlocked(i)){clearInterval(tick);persist();$("sq").hidden=false}updBar()},1000)}
+ {let last=Date.now(),n=0;tick=setInterval(()=>{if(document.hidden){last=Date.now();return}const now=Date.now();ms.read[i]=readS(i)+Math.min(5,(now-last)/1000);last=now;if(++n%5==0)persist();updBar()},1000)}
  sres();
 }
 function sres(){const s=M.steps[cur],sq=ms.quiz[cur];if(!sq||!$("sres"))return;
@@ -133,10 +133,9 @@ function sres(){const s=M.steps[cur],sq=ms.quiz[cur];if(!sq||!$("sres"))return;
  $("sres").textContent=sq.n==s.quiz.length?`${ok} of ${s.quiz.length} correct. ${ok==s.quiz.length?"Great work!":"Review the explanations, then continue."}`:""}
 function updBar(){
  if(cur>=N()){$("timer").textContent="";return}
- const i=cur,left=Math.max(0,need()-readS(i));
- if(!unlocked(i)){const m=Math.floor(left/60),s=Math.ceil(left%60);$("timer").innerHTML=`Reading time: <b>${m}:${String(s).padStart(2,"0")}</b> left before the step quiz<div class="meter"><i style="width:${Math.min(100,readS(i)/need()*100)}%"></i></div>`;$("next").disabled=true;$("next").textContent="Next"}
- else if(!stepDone(i)){$("timer").textContent="Answer the questions at the end of the page to continue.";$("next").disabled=true;$("next").textContent="Next"}
- else{$("timer").textContent="Step complete.";$("next").disabled=false;$("next").textContent=i==N()-1?"Go to the final quiz":"Next step"}
+ const i=cur,t=Math.floor(readS(i)),m=Math.floor(t/60),sec=t%60;
+ $("timer").innerHTML=`Time on this step: <b>${m}:${String(sec).padStart(2,"0")}</b> · suggested ${M.minMinutes||10} min${stepDone(i)?" · questions done":""}<div class="meter"><i style="width:${Math.min(100,readS(i)/need()*100)}%"></i></div>`;
+ $("next").disabled=false;$("next").textContent=i==N()-1?"Go to the final quiz":"Next step"
 }
 function finalQ(){
  $("bar").hidden=true;
@@ -165,11 +164,11 @@ $("view").addEventListener("click",e=>{const b=e.target.closest("button.opt");if
  sres();updBar();dots()});
 $("dots").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled)show(+b.dataset.i)});
 $("prev").addEventListener("click",()=>{if(cur>0)show(cur-1)});
-$("next").addEventListener("click",()=>{if(stepDone(cur))show(cur+1)});
+$("next").addEventListener("click",()=>{if(cur<N())show(cur+1)});
 addEventListener("hashchange",()=>location.reload());
 fetch(`content/modules/${code}.json`,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{M=j;
  document.title=`${M.code} ${M.name}`;$("mt").textContent=`${M.code} ${M.name}`;$("ma").textContent=`${M.area} · ${N()} steps, about ${M.minMinutes||10} minutes of reading each, then a final quiz`;
- let start=0;while(start<N()&&stepDone(start))start++;show(Math.min(start,N()));
+ let start=ms.cur||0;while(start<N()&&stepDone(start))start++;show(Math.min(start,N()));
 }).catch(()=>{$("mt").textContent="This module isn't ready yet";$("view").innerHTML='<p class="empty">Lessons for this module are still being written. <a href="./">Back to all modules</a></p>'});
 }
 </script>
