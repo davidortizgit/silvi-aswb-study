@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silvi's ASWB study plan</title>
+<meta name="claude:search" content="A study tracker for the ASWB Bachelors social work licensing exam, built on the 2026 content outline. Every topic from the three exam areas is listed with its exam weight, and the reader marks each one as not started, reading, studied or confident while progress bars fill. A module board sorts the eleven modules into To study, Studied and Quiz passed, and modules end with short multiple-choice quizzes, including one on Texas social work law for the jurisprudence exam. It also has a ten-week plan, a Texas licensing checklist and a comparison of prep courses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1522);--ink:light-dark(#14202e,#e8eef6);--mute:light-dark(#566475,#9fb0c4);
+--band:#123c69;--band2:#0c2a4b;--onband:#ffffff;--acc:#ff6b4a;--acc2:light-dark(#d9482a,#ff8a6e);
+--line:light-dark(#dfe5ec,#243247);--card:light-dark(#f4f7fa,#152033);
+--s0:light-dark(#e6ebf1,#26354b);--s1:#f6c344;--s2:#4f9be0;--s3:#2fb37a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:6px}
+a{color:var(--acc2)}
+header.band{background:var(--band);color:var(--onband)}
+header a{color:#ffd2c6}
+.sub{opacity:.85;margin:8px 0 0;max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:20px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.big b{font-size:clamp(64px,10vw,112px);font-weight:800;line-height:1;color:var(--acc)}
+.big span{font-size:18px;opacity:.9}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:15px}
+.facts div b{display:block;font-size:24px;font-weight:800}
+.dom{margin-bottom:16px}
+.dom .t{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:17px}
+.dom .t small{font-weight:500;opacity:.85;font-size:14px;white-space:nowrap}
+.bar{height:16px;border-radius:8px;background:rgba(255,255,255,.16);overflow:hidden;margin-top:6px;display:flex}
+.bar i{display:block;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;opacity:.9;margin-top:6px}
+.key span::before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.save{font-size:14px;opacity:.85;margin-top:10px}
+nav.tools{position:sticky;top:0;z-index:5;background:var(--band2);color:#fff;padding:10px max(5vw,16px)}
+nav.tools .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.tbtn{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.seg button[aria-pressed=true],.tbtn[aria-pressed=true]{background:#fff;color:var(--band2);border-color:#fff;font-weight:700}
+input[type=search]{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;flex:1 1 200px}
+input[type=search]::placeholder{color:rgba(255,255,255,.7)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.comp{margin-top:34px}
+.comp h3{font-size:22px;font-weight:800;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.comp h3 small{font-size:15px;font-weight:500;color:var(--mute)}
+.dlabel{font-size:15px;color:var(--mute);font-weight:700;margin-top:44px}
+.dlabel:first-child{margin-top:8px}
+ul.items{list-style:none;padding:0;margin:12px 0 0;border-top:1px solid var(--line)}
+ul.items li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.st{font:inherit;font-size:14px;font-weight:700;min-height:44px;width:118px;border-radius:10px;border:0;cursor:pointer;background:var(--s0);color:var(--ink)}
+.st[data-s="1"]{background:var(--s1);color:#2b2000}
+.st[data-s="2"]{background:var(--s2);color:#fff}
+.st[data-s="3"]{background:var(--s3);color:#fff}
+.txt{font-size:16px}
+.us{display:inline-block;font-size:13px;font-weight:700;color:var(--acc2);border:1px solid currentColor;border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.empty{color:var(--mute);padding:20px 0}
+.note{font-size:14px;color:var(--mute);margin-top:10px;max-width:70ch}
+section.alt{background:var(--card)}
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:18px}
+.step{background:var(--bg);border-radius:14px;padding:16px;border:1px solid var(--line)}
+.step b{display:block;font-size:14px;color:var(--acc2)}
+.step h4{margin:4px 0 6px;font-size:18px}
+.step p{margin:0;font-size:15px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.check{list-style:none;padding:0;margin:14px 0 0}
+.check li{padding:10px 0;border-bottom:1px solid var(--line)}
+.check li strong{display:block}
+.flag{background:light-dark(#fff1ec,#3a1f19);border-left:4px solid var(--acc);padding:12px 14px;border-radius:8px;margin-top:14px}
+.course{padding:12px 0;border-bottom:1px solid var(--line)}
+.course .r{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.course .r b{font-size:17px}
+.course .price{font-weight:800;color:var(--acc2);white-space:nowrap}
+.course p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+footer.band{background:var(--band);color:#fff;font-size:15px}
+footer a{color:#ffd2c6}
+footer ul{margin:8px 0 0;padding-left:18px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+@media(max-width:760px){.board{grid-template-columns:minmax(0,1fr)}}
+.col{border-radius:16px;padding:14px;background:var(--card)}
+.col h3{font-size:19px;display:flex;justify-content:space-between;gap:8px;margin-bottom:10px}
+.col h3 span{font-size:28px;font-weight:800;line-height:1}
+.col[data-k=s] h3 span{color:var(--s2)}.col[data-k=p] h3 span{color:var(--s3)}.col[data-k=t] h3 span{color:var(--mute)}
+.mod{display:block;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}
+.mod:hover{border-color:var(--acc)}
+.mod b{display:block;font-size:16px}
+.mod small{display:block;font-size:13px;color:var(--mute)}
+.mod .mini{height:6px;border-radius:3px;background:var(--s0);margin-top:6px;overflow:hidden}
+.mod .mini i{display:block;height:100%;background:var(--s2)}
+.col[data-k=p] .mod{border-left:5px solid var(--s3)}
+.cheer{font-size:18px;margin:6px 0 0;max-width:70ch}
+.qbtn{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:8px 16px;border-radius:22px;border:2px solid var(--acc);background:transparent;color:var(--acc2);cursor:pointer}
+.qbtn.done{border-color:var(--s3);color:var(--s3)}
+.lead{font-size:15px;color:var(--mute);margin:2px 0 0}
+#quizband{background:light-dark(#fff6f3,#1d1417);border-block:3px solid var(--acc)}
+.qq{margin-top:22px;max-width:780px}
+.qq p{font-weight:700;margin:0 0 8px}
+.qq label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-top:6px;cursor:pointer;min-height:44px;background:var(--bg)}
+.qq input{width:20px;height:20px;margin-top:2px;flex:none}
+.qq label.ok{border-color:var(--s3);background:light-dark(#e7f7ef,#12301f)}
+.qq label.bad{border-color:var(--acc);background:light-dark(#ffe9e3,#3a1f19)}
+.why{font-size:15px;color:var(--mute);margin-top:8px}
+.res{font-size:22px;font-weight:800;margin-top:20px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pri{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:8px 20px;border-radius:22px;border:0;background:var(--acc);color:#fff;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <h1>Silvi's ASWB study plan</h1>
+  <p class="sub">Every topic on the ASWB Bachelors exam, from the content outline that took effect on August 3, 2026. Tap a topic's button to move it from Not started to Reading, Studied and Confident.</p>
+  <div class="hero">
+   <div>
+    <div class="big"><b id="pct">0%</b><span>of the exam studied,<br>weighted by how often each area is tested</span></div>
+    <div class="facts">
+     <div><b>122</b>questions</div>
+     <div><b>110</b>are scored</div>
+     <div><b>4 hours</b>in two 2-hour halves</div>
+     <div><b>110</b>topics to study</div>
+    </div>
+    <p class="save" id="save">Loading saved progress…</p>
+   </div>
+   <div id="doms"></div>
+  </div>
+ </div>
+</header>
+
+<section class="band" id="modules">
+ <div class="wrap">
+  <h2>Modules</h2>
+  <p class="cheer" id="cheer"></p>
+  <div class="board" id="board"></div>
+  <p class="note">A module counts as studied when every topic in it is marked Studied or Confident, and as passed once its quiz is scored 80% or higher. Quizzes for the ten exam modules are being written now; the Texas jurisprudence quiz is ready.</p>
+ </div>
+</section>
+
+<section class="band" id="quizband" hidden>
+ <div class="wrap" id="quiz"></div>
+</section>
+
+<nav class="tools" aria-label="Filter topics">
+ <div class="wrap">
+  <div class="seg" id="dseg">
+   <button data-d="all" aria-pressed="true">All areas</button>
+   <button data-d="I" aria-pressed="false">I Ethics</button>
+   <button data-d="II" aria-pressed="false">II Assessment</button>
+   <button data-d="III" aria-pressed="false">III Intervention</button>
+   <button data-d="TX" aria-pressed="false">Texas law</button>
+  </div>
+  <div class="seg" id="fseg">
+   <button data-f="all" aria-pressed="true">Any status</button>
+   <button data-f="todo" aria-pressed="false">Still to study</button>
+  </div>
+  <button class="tbtn" id="usonly" aria-pressed="false">US-specific only</button>
+  <input type="search" id="q" placeholder="Search topics" aria-label="Search topics">
+ </div>
+</nav>
+
+<main class="band">
+ <div class="wrap">
+  <p class="note">Topics marked <span class="us">US system</span> lean on US law, institutions or terms (HIPAA, mandated reporting, Medicaid, IEPs, foster care) that a degree from Argentina may not have covered. This tag is our judgment, not ASWB's. Question counts per competency are estimates: ASWB publishes only the three area weights.</p>
+  <div id="list"></div>
+ </div>
+</main>
+
+<section class="band alt" id="plan">
+ <div class="wrap">
+  <h2>A ten-week plan</h2>
+  <p class="note">A suggested order at about one hour a day, five days a week. Short quizzes after each module, unit tests after each area and a full practice exam will be added to this page next.</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band" id="texas">
+ <div class="wrap two">
+  <div>
+   <h2>Before booking in Texas</h2>
+   <p class="note">The Texas Behavioral Health Executive Council (BHEC) issues the LBSW license. The exam is booked only after the board approves the application.</p>
+   <ul class="check">
+    <li><strong>Bachelor's degree in social work</strong>From a CSWE-accredited program or one in candidacy.</li>
+    <li><strong>Pass the ASWB Bachelors exam</strong>US$230 registration. A failed attempt means a 90-day wait to retake.</li>
+    <li><strong>Texas Social Work Jurisprudence Exam</strong>An open-book online course on Texas rules. The certificate must be under six months old when the application arrives. See the Texas law module above.</li>
+    <li><strong>Background and records</strong>Fingerprints, an NPDB self-query, and the SAVE form with immigration documents for non-citizens.</li>
+   </ul>
+   <div class="flag"><strong>Degree equivalence: done with IACEI.</strong> Council rule 22 TAC §882.11 says a degree from outside the US must be evaluated by a NACES or AICE member service, or by CSWE's ISWDRES for social work. Silvi has an IACEI equivalence, which should meet this. Make sure BHEC receives a copy with the application.</div>
+  </div>
+  <div>
+   <h2>Prep courses compared</h2>
+   <p class="note">Prices as listed online in December 2026. This page is free, so a paid course is optional; the official ASWB practice test is the one most worth buying.</p>
+   <div id="courses"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="backup">
+ <div class="wrap">
+  <h2>Move progress to another device</h2>
+  <p class="note">Progress is kept in this browser. To open it on another phone or computer, or to send it to someone, copy the progress code here and paste it there.</p>
+  <div class="row"><button class="pri" type="button" id="bcopy">Copy progress code</button></div>
+  <label for="bcode" style="display:block;margin-top:16px;font-weight:700">Paste a progress code</label>
+  <textarea id="bcode" rows="3" style="width:100%;max-width:780px;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:6px"></textarea>
+  <div class="row"><button class="tbtn" type="button" id="bload" style="color:var(--ink);border-color:var(--line)">Restore from code</button></div>
+  <p class="note" id="bmsg" aria-live="polite"></p>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <strong>Sources</strong>
+  <ul>
+   <li><a href="https://www.aswb.org/exam/getting-ready-for-the-exam/aswb-examination-guidebook/">ASWB Examination Guidebook</a>, August 2026 edition: content outline, exam format and sample questions.</li>
+   <li><a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/applying-for-a-social-work-license/how-to-become-an-lbsw/">BHEC: How to become an LBSW</a>, <a href="https://bhec.texas.gov/texas-state-board-of-social-worker-examiners/jurisprudence-examination/">Jurisprudence Examination</a> and the <a href="https://bhec.texas.gov/statues-and-rules/">social work rulebook</a>; rule text from <a href="https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-781-301">22 TAC Chapter 781</a>.</li>
+   <li><a href="https://agentsofchangeprep.com/bachelors-bsw-exam-prep/">Agents of Change</a>, <a href="https://www.springerpub.com/examprep/behavioral-science/social-work/bachelors">Springer ExamPrepConnect</a>, <a href="https://www.pocketprep.com/posts/bh-2026-aswb-bsw-exam-updated-content-outline-study-tips/">Pocket Prep</a>, <a href="https://www.mometrix.com/university/aswb-bachelors">Mometrix</a></li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+const D=[
+{id:"I",name:"Values and ethics",pct:35,comps:[
+ ["IA","Ethical principles and responsibilities",[
+  "Legal and ethical issues related to the practice of social work, including responsibility to clients/client systems, colleagues, the profession, and society",
+  "Principles and processes of obtaining informed consent",
+  "*Legal and ethical issues regarding confidentiality, including limitations of confidentiality (e.g., HIPAA, PHI, privacy)",
+  "Identifying and resolving ethical dilemmas",
+  "Professional values and principles (e.g., competence, social justice, integrity, dignity and worth of the person)",
+  "Burnout, secondary trauma, and compassion fatigue",
+  "Social worker self-care principles",
+  "*Importance of professional development activities (e.g., in-service training, licensing requirements, reviews of literature, workshops, ongoing supervision, consultation)"]],
+ ["IB","Ethical service delivery",[
+  "Professional boundaries in the social worker-client relationship (e.g., power differences, influence, privilege, conflicts of interest, self-disclosure, dual relationships)",
+  "Protecting and enhancing client self-determination (e.g., medication, medical treatment, counseling, placement, right to refuse services)",
+  "*Legal and ethical issues regarding mandatory reporting (e.g., abuse, threat of harm, impaired professionals, duty to warn)",
+  "Legal and ethical issues regarding documentation (e.g., maintaining client records)",
+  "*Impact of governmental policies on service delivery (e.g., local, state, federal legislation and policy)",
+  "Legal and ethical issues related to death and dying",
+  "Ethical issues in supervision and management",
+  "*Responsible billing practices (e.g., managed care, insurance reimbursement, incident to billing)",
+  "Ethical issues related to electronic practice",
+  "Legal and ethical issues regarding termination"]],
+ ["IC","Diversity and social justice",[
+  "Anti-oppressive and anti-racist approaches",
+  "Social, racial, environmental, and economic justice principles",
+  "Impact of culture, race, ethnicity, sexual orientation, gender, and intersectionality on behaviors, attitudes, and identity formation",
+  "*Accessibility including language, physical, and cultural access (e.g., translation and interpretation, neurodiversity, American Sign Language)",
+  "*Social justice, truth and reconciliation, and restorative practices with historically oppressed and marginalized communities",
+  "*Cultural impacts of exploitation across marginalized communities (e.g., financial, immigration status, trafficking, Missing and Murdered Indigenous Women)",
+  "Privilege and bias and their impact on clients (e.g., implicit bias, microaggressions)",
+  "Power differential and racial privilege (e.g., internalized racial and ethnic inferiority and superiority)",
+  "Impact of globalization, immigration, and refugee or immigration status on clients and service delivery"]]]},
+{id:"II",name:"Assessment and planning",pct:33,comps:[
+ ["IIA","Assessment concepts",[
+  "Impact of poverty on individuals, families, groups, organizations, and communities (e.g., social determinants of health)",
+  "Indicators and impact of trauma, stressors, violence, and crises (e.g., intergenerational, historical, and complex)",
+  "Indicators and impact of addiction and substance use and abuse",
+  "Indicators, dynamics, and impact of physical, sexual, and psychological abuse and neglect",
+  "Family dynamics and functioning and their effects",
+  "Dynamics of interpersonal relationships and relationship development (e.g., family, couples, groups, polyamory)",
+  "Indicators of mental and emotional illness throughout the lifespan",
+  "*Impact of out-of-home placement (e.g., hospitalization, foster care, residential care, criminal justice system)",
+  "Factors of out-of-home displacement (e.g., homelessness, immigration, and refugee status)",
+  "Co-occurring disorders and conditions",
+  "Factors influencing self- and body-image (e.g., culture, race, religion/spirituality, age, ability, trauma, gender, sexuality, size)",
+  "Characteristics of perpetrators of abuse, neglect, and exploitation",
+  "Impact of caregiving on families",
+  "Indicators, dynamics, and impact of exploitation across the lifespan (e.g., financial, immigration status, trafficking)",
+  "Biopsychosocial assessment model and related components and factors",
+  "Effects of physical and mental ability throughout the lifespan",
+  "Typical and atypical physical, cognitive, emotional, and sexual development throughout the lifespan",
+  "Impact of aging on the individual and family systems",
+  "Racial, ethnic, cultural, and spiritual/faith development throughout the lifespan",
+  "Defense mechanisms and their effects on behavior and relationships",
+  "Influence and impact of technology, including social media, on clients (personal and professional)",
+  "Impact of urbanization, globalization, environmental hazards, and climate change",
+  "*Client competence, self-determination, and self-monitoring (e.g., financial decisions, treatment decisions, emancipation, age of consent, permanency planning)"]],
+ ["IIB","Assessment methods and techniques",[
+  "Methods of assessing risk of harm to self and others",
+  "Principles and techniques of interviewing (e.g., supporting, clarifying, confronting, validating, feedback, reflecting, language differences, use of interpreters)",
+  "Methods of involving clients in problem identification, problem solving, and intervention planning",
+  "Methods, techniques, and instruments for assessing client strengths, resources, needs, and challenges",
+  "Methods for obtaining sensitive and/or confidential information (e.g., substance use, sexual abuse)",
+  "Methods for assessing resilience and coping abilities",
+  "Indicators of and methods of assessing motivation, barriers, and readiness for change",
+  "Components and function of the mental status examination",
+  "Methods of assessing clients' communication skills",
+  "Methods of incorporating information from records and evaluations (e.g., employment, medical, psychological, school)"]],
+ ["IIC","Assessment practices",[
+  "Assessing the availability of and determining appropriate community resources",
+  "Factors and processes used in goal planning, treatment planning, triage, and service plans",
+  "Criteria used in the selection of intervention/treatment modalities (e.g., abilities, developmental level, culture, life stage)",
+  "Cultural considerations in the creation of an intervention plan",
+  "Indicators of client readiness for termination",
+  "*Use and side effects of common prescription, over-the-counter, and alternative medications"]]]},
+{id:"III",name:"Intervention and practice",pct:32,comps:[
+ ["IIIA","Practice concepts",[
+  "Principles and techniques for building and maintaining a helping relationship (e.g., acceptance, empathy, rapport)",
+  "The social worker's role in the problem-solving process",
+  "Strengths-based and empowerment strategies and interventions",
+  "*Interdisciplinary and intra-disciplinary team collaboration (e.g., co-therapy, care conference, IEP)",
+  "*End of life practice (e.g., continuity of care, hospice, palliative care, stages of death and dying)",
+  "Parenting capacities and skill building",
+  "*Permanency planning (e.g., child welfare)",
+  "*Policies, procedures, regulations, and legislation and their impact on social work practice and service delivery",
+  "Community organizing, development, and mobilizing community participation"]],
+ ["IIIB","Intervention methods and techniques",[
+  "Principles of active listening and observation",
+  "Verbal and nonverbal communication (e.g., body language, congruence, feedback)",
+  "Methods and approaches for providing trauma-informed care (e.g., complex, vicarious)",
+  "Limit and boundary setting techniques",
+  "Case management techniques (e.g., case recording, documentation, case presentation)",
+  "Approaches to and methods of advocacy for needed services and resources",
+  "Evidence-based practices (e.g., CBT, DBT, mindfulness-based stress reduction, motivational interviewing, EMDR)",
+  "Methods for engaging and motivating voluntary and involuntary clients",
+  "Contracting and goal-setting techniques (e.g., partializing, measurable objectives)",
+  "Practice with clients experiencing loss, separation, and grief",
+  "Emotional regulation techniques",
+  "Crisis intervention and treatment approaches",
+  "Stress management techniques",
+  "Discharge, aftercare, wrap-around services, and follow-up",
+  "Methods of teaching coping and other self-care skills to clients",
+  "Techniques and methods for addiction intervention",
+  "Establishing service networks or community resources",
+  "Problem-solving models and approaches",
+  "Harm reduction techniques",
+  "Conflict resolution methods",
+  "Anger management techniques",
+  "Task-centered approaches",
+  "Psychoeducation methods",
+  "Group work techniques and approaches (e.g., developing and managing group processes and cohesion)",
+  "Role modeling techniques",
+  "Social change and social planning methods",
+  "Assertiveness training techniques",
+  "Role play techniques"]],
+ ["IIIC","Practice evaluation and research",[
+  "Techniques for evaluating progress and effectiveness of intervention, treatment, and service plans",
+  "Methods of evaluating agency programs (e.g., needs assessment, formative/summative assessment, cost-effectiveness, cost-benefit analysis, outcomes assessment)",
+  "Methods, techniques, and instruments used to evaluate social work practice"]],
+ ["IIID","Supervision and administration",[
+  "Organizational development, structure, and functioning (e.g., policies, procedures)",
+  "Supervisee's role in supervision (e.g., identifying learning needs, self-assessment, prioritizing)",
+  "Supervision and consultation models and techniques (e.g., individual, peer, group, case recording)",
+  "Transference and countertransference within supervisory relationships"]]]}];
+
+const TX={c:"TX",name:"Texas jurisprudence",items:[
+ ["What the jurisprudence exam is","An online, open-book, no-fail exam run by eStrategy Solutions for the Behavioral Health Executive Council. It takes about two hours, has no time limit and can be paused. The completion certificate arrives as a PDF by email and must be dated no more than six months before the license application is submitted (22 TAC §882.5). It covers the Social Work Practice Act (Texas Occupations Code Chapter 505) and the rules in 22 TAC Part 34 (Chapter 781) and Part 41 (Chapters 881 to 884)."],
+ ["Who licenses social workers","The Texas State Board of Social Worker Examiners, a member board of the Behavioral Health Executive Council (BHEC). License types: LBSW, LMSW, LMSW-AP (advanced practitioner) and LCSW. Practice counts as Texas practice whenever the client is located in Texas, including by telehealth (§882.23)."],
+ ["What an LBSW may do","Generalist, non-clinical baccalaureate practice: interviewing, assessment, planning, intervention, case management, supportive counseling, information and referral, advocacy and policy or program work. An LBSW works in an agency or under contract with one, unless under a non-clinical supervision plan. Only an LBSW recognized for independent practice (LBSW-IPR) may practice independently, still non-clinical only. Diagnosing and treating mental disorders is clinical practice, reserved for the LCSW (or an LMSW under clinical supervision) (§781.302)."],
+ ["Code of conduct","Do not refuse services for age, gender, race, color, religion, national origin, disability, sexual orientation, gender identity or expression, or political affiliation. Practice only within competence, base services on an assessment, describe services, fees and billing at the start, keep boundaries, never work while impaired, never exploit a client's trust, refer when you cannot help and terminate when services no longer serve the client (§781.301)."],
+ ["Relationships with clients","Tell prospective clients in writing about fees, payment, services and after-hours coverage. Avoid dual relationships and do not serve family, friends or business associates. No commissions or rebates for referrals. No gifts to or from a client worth more than $25, or the employer's stricter policy (§781.304)."],
+ ["Sexual misconduct","No sexual contact or exploitation with a client, a former client, a supervisee or a student, with no time limit after services end. A licensee who suspects another provider of sexual exploitation must report within 30 days to the county prosecutor and the Council, after telling the victim about the report and asking whether they want to stay anonymous (§781.305)."],
+ ["Confidentiality and reporting","Disclose only as Texas law and HIPAA allow. A written release must be dated, name the purpose, the recipient and the time period, be signed, and be reviewed at least every 12 months. Mandatory reports: child abuse or neglect (Family Code Chapter 261), abuse, neglect or exploitation of older or disabled adults (Human Resources Code Chapter 48), abuse in certain facilities, and sexual exploitation by a mental health provider. With imminent risk of physical injury, the social worker MAY inform medical or law enforcement personnel only: Texas has permission to disclose, not a duty to warn (§781.311)."],
+ ["Client records","Records must be accurate and legible and include dates and types of service, case notes, intake assessment, treatment plan and billing. Keep them 7 years after services end for adults, or 5 years past the age of 18 for minors, whichever is longer (§781.309)."],
+ ["Keeping the license","Renew every two years with 30 hours of continuing education, including 6 in ethics and 3 in cultural competency; up to 10 extra hours carry over (§781.501). Update contact details online within 30 days of a change (§882.32). Display the license where services are given, or give clients written notice of the license number (§882.30). Each licensing exam allows three attempts before the application is denied (§882.6)."]]};
+
+const QUIZ={TX:[
+ ["A client gives a social worker a holiday gift. Under Texas rules, what is the most a licensee may accept, if the employer has no stricter policy?",["$25","$50","Nothing at all"],0,"§781.304 caps gifts to or from a client at $25, unless the employer's policy is stricter."],
+ ["How long must records of an adult client be kept after services end?",["3 years","5 years","7 years"],2,"§781.309: seven years after services end for adults."],
+ ["A 15-year-old client ends services. How long must the record be kept?",["Until the client turns 18","5 years past age 18, or 7 years after services end, whichever is longer","5 years after services end"],1,"For minors the rule is five years past age 18 or seven years after the end of services, whichever is greater."],
+ ["A client says they plan to seriously hurt a coworker tomorrow. What do Texas rules allow?",["The social worker must warn the coworker directly","The social worker may inform medical or law enforcement personnel","The social worker may not disclose anything without a release"],1,"§781.311 permits reasonable action to inform only medical or law enforcement personnel. Texas law gives permission to disclose, not a duty to warn the person threatened."],
+ ["A social worker learns that a client was sexually exploited by a previous counselor. Within how many days must this be reported?",["30 days","10 days","90 days"],0,"§781.305: within 30 days, to the county prosecutor and the Council, after telling the client about the report and asking about anonymity."],
+ ["Three years after closing a case, a former client asks the social worker on a date. What applies?",["Allowed after two years","Allowed if the client is no longer dependent","Never allowed"],2,"§781.305 bans sexual contact with former clients, and says it is no defense that services had ended."],
+ ["An LBSW without independent practice recognition wants to open a private practice. What is required?",["Nothing, an LBSW may bill clients directly","Recognition for independent practice (LBSW-IPR) or a formal supervision plan","Only a business license"],1,"§781.302: an LBSW practices in an agency or under contract, unless recognized for independent practice or working under a supervision plan."],
+ ["How many continuing education hours are needed at each two-year renewal, and how many in ethics?",["20 hours, 3 in ethics","30 hours, 6 in ethics","40 hours, 6 in ethics"],1,"§781.501: 30 hours per renewal period, with 6 in ethics and 3 in cultural competency."],
+ ["How often must a signed release of information be reviewed?",["At least every 12 months","Only when the client asks","Every 6 months"],0,"§781.311(e): keep it in the record and review it at least every twelve months."],
+ ["When must the jurisprudence exam be completed?",["Any time before the ASWB exam","No more than six months before the license application is submitted","Within the first year of practice"],1,"§882.5: the certificate must be dated no earlier than six months before the application."]]};
+const PASS=0.8;
+let qz={};try{qz=JSON.parse(localStorage.getItem(LS+"-quiz")||"{}")}catch(e){}
+
+const LABEL=["Not started","Reading","Studied","Confident"];
+const COL=["var(--s0)","var(--s1)","var(--s2)","var(--s3)"];
+const items=[];
+D.forEach(d=>{const n=d.comps.reduce((a,c)=>a+c[2].length,0);d.q=d.pct*1.1;d.n=n;
+ d.comps.forEach(c=>c[2].forEach((t,i)=>{const us=t[0]=="*";items.push({id:c[0]+"-"+(i+1),d:d.id,c:c[0],t:us?t.slice(1):t,us,w:d.pct/n})}))});
+
+TX.items.forEach((x,i)=>items.push({id:"TX-"+(i+1),d:"TX",c:"TX",t:x[0],n:x[1],us:true,w:0}));
+const MODS=[...D.flatMap(d=>d.comps.map(c=>({c:c[0],name:c[1],d:d.id}))),{c:"TX",name:"Texas jurisprudence",d:"TX"}];
+const LS="aswb-bsw-progress-v1";
+let st={};try{st=JSON.parse(localStorage.getItem(LS)||"{}")}catch(e){}
+let view={d:"all",f:"all",us:false,q:""};
+let db=null,canWrite=true;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const S=id=>{const v=st[id];return Number.isInteger(v)&&v>=0&&v<=3?v:0};
+
+function summary(){
+ let tot=0;D.forEach(d=>{const its=items.filter(x=>x.d==d.id&&x.d!="TX");d.cnt=[0,0,0,0];its.forEach(x=>d.cnt[S(x.id)]++);d.done=its.reduce((a,x)=>a+S(x.id)/3,0)/its.length;tot+=d.done*d.pct});
+ $("pct").textContent=Math.round(tot)+"%";
+ $("doms").innerHTML=D.map(d=>`<div class="dom"><div class="t"><span>${d.id}. ${d.name}</span><small>${d.pct}% of exam, about ${Math.round(d.q)} questions</small></div><div class="bar" role="img" aria-label="${d.cnt[3]} confident, ${d.cnt[2]} studied, ${d.cnt[1]} reading, ${d.cnt[0]} not started">${[3,2,1].map(s=>`<i style="width:${d.cnt[s]/d.n*100}%;background:${COL[s]}"></i>`).join("")}</div></div>`).join("")+
+ `<div class="key"><span style="--c:var(--s3)">Confident</span><span style="--c:var(--s2)">Studied</span><span style="--c:var(--s1)">Reading</span></div>`;
+}
+const li=x=>`<li><button class="st" data-id="${x.id}" data-s="${S(x.id)}" aria-label="Status: ${LABEL[S(x.id)]}. Change">${LABEL[S(x.id)]}</button><span class="txt">${x.n?"<b>"+esc(x.t)+"</b>":esc(x.t)}${x.us&&!x.n?'<span class="us">US system</span>':""}${x.n?'<span class="why" style="display:block">'+esc(x.n)+"</span>":""}</span></li>`;
+const QZ=c=>{const r=qz[c];return r&&typeof r.best=="number"?r:null};
+const qb=c=>{if(!QUIZ[c])return '<p class="lead">Quiz coming soon.</p>';const r=QZ(c);return `<div class="row" style="margin-top:8px"><button class="qbtn${r&&r.best>=PASS?" done":""}" data-quiz="${c}">${r?(r.best>=PASS?"Quiz passed, best "+Math.round(r.best*100)+"%. Retake":"Best "+Math.round(r.best*100)+"%. Try the quiz again"):"Take the quiz"}</button></div>`};
+function modState(m){const its=items.filter(x=>x.c==m.c);const done=its.filter(x=>S(x.id)>=2).length;const r=QZ(m.c);
+ return {n:its.length,done,frac:its.reduce((a,x)=>a+S(x.id)/3,0)/its.length,k:r&&r.best>=PASS?"p":done==its.length?"s":"t",r}}
+function board(){
+ const ms=MODS.map(m=>({...m,...modState(m)}));
+ const cols=[["t","To study"],["s","Studied"],["p","Quiz passed"]];
+ $("board").innerHTML=cols.map(([k,l])=>{const list=ms.filter(m=>m.k==k);return `<div class="col" data-k="${k}"><h3>${l}<span>${list.length}</span></h3>${list.map(m=>`<a class="mod" href="#m-${m.c}" data-go="${m.d}"><b>${m.c=="TX"?"Texas":m.c} ${esc(m.name)}</b><small>${m.done} of ${m.n} topics studied${m.r?" · quiz best "+Math.round(m.r.best*100)+"%":""}</small>${k=="t"?`<div class="mini"><i style="width:${Math.round(m.frac*100)}%"></i></div>`:""}</a>`).join("")||'<small class="lead">Nothing here yet</small>'}</div>`}).join("");
+ const p=ms.filter(m=>m.k=="p").length,st=ms.filter(m=>m.k!="t").length,started=items.some(x=>S(x.id)>0);
+ $("cheer").textContent=p==ms.length?"Every module studied and passed. Ready for the final practice exam!":p?`${p} of ${ms.length} modules passed. Keep going, Silvi!`:st?`${st} of ${ms.length} modules studied. Next step: pass a quiz.`:started?"Good start. Finish the topics in a module to move it to Studied.":"11 modules to go. Start with IA, or with the short Texas law module."}
+function render(){
+ const q=view.q.toLowerCase();
+ const show=x=>(view.d=="all"||x.d==view.d)&&(view.f=="all"||S(x.id)<2)&&(!view.us||x.us)&&(!q||x.t.toLowerCase().includes(q));
+ let h="";
+ D.forEach(d=>{if(view.d!="all"&&view.d!=d.id)return;let dh="";
+  d.comps.forEach(c=>{const its=items.filter(x=>x.c==c[0]);const vis=its.filter(show);if(!vis.length)return;
+   const done=its.filter(x=>S(x.id)>=2).length;
+   dh+=`<div class="comp" id="m-${c[0]}"><h3>${c[0]} ${esc(c[1])}<small>${done} of ${its.length} studied · about ${Math.round(d.q*its.length/d.n)} questions (est.)</small></h3>${qb(c[0])}<ul class="items">${vis.map(li).join("")}</ul></div>`});
+  if(dh)h+=`<p class="dlabel">${d.id}. ${d.name} · ${d.pct}%</p>`+dh});
+ if(view.d=="all"||view.d=="TX"){const its=items.filter(x=>x.d=="TX"),vis=its.filter(show);
+  if(vis.length)h+=`<p class="dlabel">Texas jurisprudence exam · required for the Texas license, not part of the ASWB exam</p><div class="comp" id="m-TX"><h3>Texas law for social workers<small>${its.filter(x=>S(x.id)>=2).length} of ${its.length} studied</small></h3>${qb("TX")}<ul class="items">${vis.map(li).join("")}</ul></div>`}
+ $("list").innerHTML=h||'<p class="empty">No topics match. Clear the search or filters.</p>';
+ summary();board();
+}
+function setSave(t){$("save").textContent=t}
+async function setStatus(id,v){
+ st[id]=v;try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}
+ render();
+ if(db&&canWrite){try{await db.collection("progress").doc(id).set({s:v,at:new Date().toISOString()});setSave("Progress saved online, on every device.")}
+  catch(e){if(e&&e.code=="invalid_argument"){canWrite=false;setSave("Saved on this device only: this account can view the plan but not save to it.")}else setSave("Saved on this device. Online save will retry next change.")}}
+}
+$("list").addEventListener("click",e=>{const b=e.target.closest(".st");if(!b)return;setStatus(b.dataset.id,(S(b.dataset.id)+1)%4)});
+function setD(v){view.d=v;[...$("dseg").children].forEach(x=>x.setAttribute("aria-pressed",x.dataset.d==v));render()}
+$("dseg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;setD(b.dataset.d)});
+$("board").addEventListener("click",e=>{const a=e.target.closest(".mod");if(!a)return;if(view.d!="all"&&view.d!=a.dataset.go){setD(a.dataset.go)}view.f="all";view.us=false;view.q="";$("q").value="";$("usonly").setAttribute("aria-pressed",false);[...$("fseg").children].forEach(x=>x.setAttribute("aria-pressed",x.dataset.f=="all"));render()});
+let cur=null;
+function openQuiz(c){cur=c;const Q=QUIZ[c],m=MODS.find(x=>x.c==c);
+ $("quiz").innerHTML=`<h2>Quiz: ${esc(m.name)}</h2><p class="lead">${Q.length} questions. Pass with ${Math.ceil(Q.length*PASS)} or more correct.</p><form id="qf">${Q.map((q,i)=>`<fieldset class="qq" style="border:0;padding:0"><p>${i+1}. ${esc(q[0])}</p>${q[1].map((o,j)=>`<label id="l${i}_${j}"><input type="radio" name="q${i}" id="q${i}_${j}" value="${j}"><span>${"ABC"[j]}. ${esc(o)}</span></label>`).join("")}<div class="why" id="w${i}" hidden></div></fieldset>`).join("")}<p class="res" id="qres" aria-live="polite"></p><div class="row"><button class="pri" type="submit" id="qsub">Check my answers</button><button class="tbtn" type="button" id="qclose" style="color:var(--ink);border-color:var(--line)">Close quiz</button></div></form>`;
+ $("quizband").hidden=false;$("quizband").scrollIntoView({block:"start"});
+ $("qclose").onclick=()=>{$("quizband").hidden=true;$("m-"+c)?.scrollIntoView({block:"start"})};
+ $("qf").onsubmit=async e=>{e.preventDefault();let ok=0;
+  Q.forEach((q,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const v=sel?+sel.value:-1;if(v==q[2])ok++;
+   q[1].forEach((_,j)=>{const l=$(`l${i}_${j}`);l.classList.toggle("ok",j==q[2]);l.classList.toggle("bad",j==v&&v!=q[2])});
+   const w=$("w"+i);w.hidden=false;w.textContent=(v==q[2]?"Correct. ":v<0?"Not answered. ":"Not quite. ")+q[3]});
+  const sc=ok/Q.length,pass=sc>=PASS;
+  $("qres").textContent=`${ok} of ${Q.length} correct (${Math.round(sc*100)}%). `+(pass?"Passed! This module moves to Quiz passed.":"Not passed yet. Review the topics above and try again.");
+  $("qsub").textContent="Check again";
+  const old=QZ(c),rec={best:Math.max(sc,old?old.best:0),last:sc,tries:(old?.tries||0)+1,at:new Date().toISOString()};
+  qz[c]=rec;try{localStorage.setItem(LS+"-quiz",JSON.stringify(qz))}catch(e){}
+  render();
+  if(db&&canWrite){try{await db.collection("quiz").doc(c).set(rec)}catch(e){}}}}
+$("list").addEventListener("click",e=>{const b=e.target.closest("[data-quiz]");if(b)openQuiz(b.dataset.quiz)});
+$("fseg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;view.f=b.dataset.f;[...$("fseg").children].forEach(x=>x.setAttribute("aria-pressed",x==b));render()});
+$("usonly").addEventListener("click",e=>{view.us=!view.us;e.currentTarget.setAttribute("aria-pressed",view.us);render()});
+$("q").addEventListener("input",e=>{view.q=e.target.value;render()});
+
+const PLAN=[
+ ["Week 1","IA Ethical principles","NASW Code of Ethics, informed consent, confidentiality and HIPAA."],
+ ["Week 2","IB Ethical service delivery","Boundaries, self-determination, mandated reporting, billing, termination."],
+ ["Week 3","IC Diversity and social justice","Then the Values and ethics unit test."],
+ ["Week 4","IIA Assessment concepts, part 1","Poverty, trauma, substance use, abuse, family dynamics, mental illness."],
+ ["Week 5","IIA part 2 and IIB","Development across the lifespan, defense mechanisms, interviewing, risk, mental status exam."],
+ ["Week 6","IIC and IIIA","Planning, medications, helping relationship, teams, permanency. Assessment unit test."],
+ ["Week 7","IIIB Interventions, part 1","Communication, trauma-informed care, case management, evidence-based practices, crisis."],
+ ["Week 8","IIIB part 2, IIIC, IIID","Groups, harm reduction, evaluation, supervision. Intervention unit test."],
+ ["Week 9","Full practice exam","The ASWB online practice test under timed conditions, then rework weak topics."],
+ ["Week 10","Final review","Final practice exam here, rest, and the exam day."]];
+$("steps").innerHTML=PLAN.map(p=>`<div class="step"><b>${p[0]}</b><h4>${p[1]}</h4><p>${p[2]}</p></div>`).join("");
+
+const C=[
+ ["ASWB online practice test","US$85","Official. Past exam questions, full-length and timed, for registered candidates. The best single purchase."],
+ ["Agents of Change, Bachelors course","US$125","One-time, access until you pass. Video lessons, hundreds of Bachelors questions with rationales, a 75-question practice test and two live study groups a month."],
+ ["Springer ExamPrepConnect, BSW","about US$130","Timed full-length practice exams, a personalized study plan and an AI tutor."],
+ ["Pocket Prep","price not checked","Phone app with practice questions sorted by the new 2026 content areas."],
+ ["Mometrix Bachelors course","price not checked","Lessons, flashcards and practice questions."],
+ ["NASW chapters","free to about US$175","Free webinars from some chapters, live review courses from others."]];
+$("courses").innerHTML=C.map(c=>`<div class="course"><div class="r"><b>${c[0]}</b><span class="price">${c[1]}</span></div><p>${c[2]}</p></div>`).join("");
+
+$("bcopy").addEventListener("click",async()=>{const code=btoa(unescape(encodeURIComponent(JSON.stringify({v:1,p:st,q:qz}))));$("bcode").value=code;
+ try{await navigator.clipboard.writeText(code);$("bmsg").textContent="Code copied. Paste it on the other device."}catch(e){$("bmsg").textContent="Copy the code from the box above."}});
+$("bload").addEventListener("click",async()=>{try{const o=JSON.parse(decodeURIComponent(escape(atob($("bcode").value.trim()))));if(!o||o.v!==1)throw 0;
+ Object.entries(o.p||{}).forEach(([k,v])=>{if(items.some(x=>x.id==k)&&Number.isInteger(v)&&v>=0&&v<=3&&v>S(k))st[k]=v});
+ Object.entries(o.q||{}).forEach(([k,v])=>{if(QUIZ[k]!==undefined||MODS.some(m=>m.c==k)){if(v&&typeof v.best=="number"&&(!qz[k]||v.best>qz[k].best))qz[k]=v}});
+ try{localStorage.setItem(LS,JSON.stringify(st));localStorage.setItem(LS+"-quiz",JSON.stringify(qz))}catch(e){}
+ render();$("bmsg").textContent="Progress restored. Topics and quiz scores were combined with what was already here.";
+ if(db&&canWrite){for(const [k,v] of Object.entries(st)){try{await db.collection("progress").doc(k).set({s:v,at:new Date().toISOString()})}catch(e){break}}}
+ }catch(e){$("bmsg").textContent="That code didn't work. Copy it again from the other device."}});
+addEventListener("claude:export",e=>e.detail.setRows("#list",items.map(x=>({Code:x.c,Area:x.d,Topic:x.t,"US system":x.us?"yes":"",Status:LABEL[S(x.id)]}))));
+
+render();
+setSave("Saved on this device.");
+(async()=>{
+ try{db=await window.claude?.use?.("db")}catch(e){db=null}
+ if(!db){setSave("Saved on this device only.");return}
+ let t=setTimeout(()=>setSave("Online progress can't be reached yet. Changes are kept on this device."),10000);
+ db.collection("progress").onSnapshot(snap=>{
+  const remote={};snap.docs.forEach(d=>{const v=d.data()?.s;if(Number.isInteger(v))remote[d.id]=v});
+  if(!snap.metadata.fromCache){clearTimeout(t);
+   const fresh={...st};Object.assign(fresh,remote);st=fresh;
+   try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}
+   setSave("Progress saved online, on every device.");render()}
+  else{Object.assign(st,remote);render()}
+ },err=>{clearTimeout(t);setSave("Saved on this device only.")});
+ db.collection("quiz").onSnapshot(snap=>{snap.docs.forEach(d=>{const v=d.data();if(v&&typeof v.best=="number"){const o=qz[d.id];if(!o||v.best>=o.best)qz[d.id]=v}});try{localStorage.setItem(LS+"-quiz",JSON.stringify(qz))}catch(e){};render()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
