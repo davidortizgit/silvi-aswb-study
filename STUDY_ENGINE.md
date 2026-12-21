@@ -14,8 +14,10 @@
 ```
 
 - One step per topic id from `index.html` (`D` array). Body about 500 to 800 words: why it matters, key terms, US practice, a case example, exam habits, and a short reflection prompt. Silvi trained in Argentina, so explain US laws and institutions plainly.
-- Step quiz: 3 questions. Final quiz: about 15 questions in ASWB style (scenario, FIRST/NEXT/BEST, 3 or 4 options, rationale that says why the others are wrong).
+- Every question has "lvl": "recall", "application" or "reasoning" (ASWB guidebook levels). Step quiz: exactly 3 questions, one per level, in that order. Final quiz: about 15 questions, weighted toward recall (about 6 recall, 6 application, 3 reasoning), in ASWB style (scenario, FIRST/NEXT/BEST, 3 or 4 options, rationale that says why the others are wrong).
 - `build/` scripts are not kept; edit the JSON directly or regenerate it.
+- Bump "version" in the module JSON whenever step quiz questions change (old saved answers are cleared).
+- `content/exam-skills.json` is the shared "Exam skills" step shown before step 1 in every module.
 - When a module's JSON is ready, add its code to `PAGES` in `index.html` so the board links to it, and tick it in the GitHub issue.
 
 Done: IA. The `.md` file beside each JSON is the earlier draft and question bank; the JSON is what the site uses.

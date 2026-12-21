@@ -1,0 +1,72 @@
+{
+ "title": "Exam skills: how ASWB questions work",
+ "body": "\n## Three kinds of questions\nThe ASWB Examination Guidebook (August 2026) explains that every exam question tests one of three thinking levels. All three appear on the Bachelors exam, but the Bachelors exam has **more recall questions** and **fewer application and reasoning questions** than the Masters and Clinical exams. Each step in these modules ends with one practice question at each level.\n\n### Recall\nRemembering what you learned: definitions, facts, theories, laws, stages, names of techniques. A recall question may have no case at all (\"The termination process is MOST often associated with...\"), or a short setting that still only needs you to remember a fact (for example, naming the technique a social worker used).\n**How to study:** flashcards, comparison charts for look-alike terms (burnout vs. secondary trauma vs. vicarious trauma), short daily review.\n\n### Application\nUsing what you know in a specific situation. You read a short vignette and must first recall the right knowledge, then apply it to the case. These questions often ask what to do **FIRST** or **NEXT**, or which process or method fits.\n**How to study:** after each topic, practice short cases and ask yourself \"what concept is this testing?\"\n\n### Reasoning\nJudgment with more information and more options. Several answers may be good social work practice, but the context and the qualifier (**BEST**, **FIRST**, **MOST appropriate**, **MOST likely**) make only one correct. You may need to weigh safety, ethics, the stage of the helping process and the client's goals.\n**How to study:** read every rationale, including why each wrong option is wrong, and discuss hard cases with someone.\n\n## The guidebook's method for answering\n1. **Anticipate the answer** before looking at the options.\n2. **Reread the stem and take it apart:** who is the client, what is the setting, what stage of the work is it (first session, discharge), what exactly is being asked.\n3. Pay attention to the qualifier **and to what comes after it**: \"FIRST to establish rapport\" is different from \"FIRST to ensure safety.\"\n4. **Eliminate** options that are clearly wrong. The exam software lets you strike them out.\n5. **Answer every question.** Wrong answers are not penalized, so never leave one blank.\n\nThe guidebook also says: answer the question as written, without adding facts that are not in the stem. There are no tricks and no patterns in the letters of the correct answers.\n\n## Patterns that often decide FIRST, NEXT and BEST\nThese come from US social work practice and prep courses. They are guides, not rules:\n\n- **Safety first.** Risk of suicide, homicide, abuse or medical danger comes before everything else.\n- **Assess before acting.** If the case does not give enough information, the first step is usually to assess, explore or gather information.\n- **Follow the helping process:** engagement, assessment, planning, intervention, evaluation, termination. Do not jump ahead (for example, referring before assessing).\n- **Respect self-determination** unless there is serious, foreseeable and imminent risk.\n- **Start where the client is:** address what the client sees as the most pressing need.\n- **Stay in the social worker's role.** At the Bachelors level, that means generalist, non-clinical practice: no diagnosing or prescribing.\n- **Ethics and law over convenience.** Avoid answers that save time but break confidentiality, consent or agency policy.\n\n## Time\n122 questions in two sections of 61, with 2 hours per section. That is a little under 2 minutes per question. Flag hard questions and come back to them.\n",
+ "quiz": [
+  {
+   "lvl": "recall",
+   "q": "Which term describes the social worker's legal duty to share information about suspected child abuse with authorities?",
+   "o": [
+    "Privileged communication",
+    "Mandated reporting",
+    "Informed consent"
+   ],
+   "a": 1,
+   "why": "Recall: this only asks you to remember a term. Mandated reporting is the legal duty to report suspected abuse or neglect."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which stage of the helping process comes right after engagement?",
+   "o": [
+    "Assessment",
+    "Intervention",
+    "Termination"
+   ],
+   "a": 0,
+   "why": "Recall: the generalist helping process is engagement, assessment, planning, intervention, evaluation and termination."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker meets a new client who seems nervous and keeps looking at the door. What should the social worker do FIRST?",
+   "o": [
+    "Begin the biopsychosocial assessment form",
+    "Acknowledge the client's discomfort and explain what will happen in the meeting",
+    "Refer the client to an anxiety group"
+   ],
+   "a": 1,
+   "why": "Application: you apply engagement knowledge to a specific first meeting. Building rapport comes before assessment forms and before any referral."
+  },
+  {
+   "lvl": "application",
+   "q": "Neighborhood residents ask a social worker to help them press the city to fix unsafe streetlights. Which approach fits BEST?",
+   "o": [
+    "Community organizing",
+    "Individual counseling",
+    "Case management"
+   ],
+   "a": 0,
+   "why": "Application: you match a community-level problem with the right method. Organizing helps residents act together for change."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client in a substance use program says she is relapsing, feels hopeless and \"doesn't see the point anymore.\" She asks to talk about her custody hearing next week. What should the social worker do FIRST?",
+   "o": [
+    "Help her prepare for the custody hearing",
+    "Assess her risk of suicide",
+    "Discuss a referral to a higher level of care"
+   ],
+   "a": 1,
+   "why": "Reasoning: all three options are reasonable practice, but the hopeless statement is a warning sign. Safety comes FIRST, so assess suicide risk before anything else."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A mother whose child was removed by child protective services is angry and refuses to sign the service plan. What is the BEST response by the social worker?",
+   "o": [
+    "Explain that refusing will delay reunification and ask her to sign",
+    "Acknowledge her anger and explore her concerns about the plan",
+    "Document her refusal and end the meeting"
+   ],
+   "a": 1,
+   "why": "Reasoning: A and C can be part of the work, but with an involuntary, angry client the BEST step is to engage: acknowledge feelings and explore concerns. That builds the relationship that makes the plan possible."
+  }
+ ]
+}
