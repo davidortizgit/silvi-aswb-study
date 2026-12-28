@@ -1,0 +1,302 @@
+{
+ "code": "IIIC",
+ "name": "Practice evaluation and research",
+ "area": "III. Intervention and practice (32% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIIC-1",
+   "title": "Evaluating progress and effectiveness of interventions and service plans",
+   "body": "\n## Why evaluate\nSocial workers have an ethical duty to evaluate whether their work helps (NASW Code 5.02). Evaluation shows progress to the client, guides changes in the plan, supports accountability to agencies and funders, and builds evidence.\n\n## Monitoring vs. evaluation\n- **Monitoring:** ongoing tracking during services (are tasks being done? is progress happening?).\n- **Evaluation:** judging whether goals were achieved and whether the intervention made the difference.\n\n## Ways to measure progress\n- **Measurable objectives** in the plan (frequency, duration, intensity of behaviors).\n- **Standardized measures** repeated over time: PHQ-9 (depression), GAD-7 (anxiety), AUDIT, child behavior checklists. Repeating them shows change.\n- **Client self-report**: logs, diaries, rating scales.\n- **Scaling questions** (0 to 10).\n- **Goal Attainment Scaling (GAS):** each goal has 5 levels of outcome, from -2 (much less than expected) to +2 (much more than expected); 0 is the expected outcome.\n- **Observation** and reports from others (teachers, family) with consent.\n- **Records and data:** school attendance, arrests, hospital readmissions, employment.\n- **Client satisfaction** surveys (useful, but satisfaction is not the same as outcome).\n\n## Single-subject (single-system) designs\nUsed to evaluate practice with one client:\n- **A** = **baseline** phase (measurement before intervention).\n- **B** = intervention phase.\n- **AB design:** baseline, then intervention. Simple; shows change but cannot prove the intervention caused it.\n- **ABA / ABAB designs:** withdraw and reintroduce the intervention; stronger evidence of cause, but withdrawing a helpful intervention can raise ethical concerns.\n- **Multiple baseline:** intervention starts at different times across behaviors, settings or clients.\nData are plotted on a graph to see trends.\n\n## Involve the client\nReview progress together; celebrate gains; revise the plan when progress stalls.\n\n## How this looks in practice\nA client with depression completes the PHQ-9 at intake (score 18) and every two weeks. After eight weeks her score is 9. The social worker shares the graph with her, and they agree to continue and add a goal on social activities.\n\n## Exam habits\n- **Baseline** first, then intervention.\n- Repeated standardized measures show change.\n- Evaluation is done **with** the client.\n\n## Reflect\nHow will you measure your own progress in exam preparation? (Hint: your practice quiz scores are your PHQ-9.)\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In a single-subject design, the phase of measurement before the intervention begins is called the:",
+     "o": [
+      "Intervention phase",
+      "Baseline",
+      "Follow-up"
+     ],
+     "a": 1,
+     "why": "Phase A is the baseline."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker asks a client to rate his anxiety from 0 to 10 at the start of each session and records the scores on a graph. The purpose is to:",
+     "o": [
+      "Meet a legal requirement",
+      "Monitor progress over time",
+      "Diagnose an anxiety disorder"
+     ],
+     "a": 1,
+     "why": "Repeated measures track change and guide the plan."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "After six weeks, a client's scores on a standardized measure show no improvement, though she says she likes coming to sessions. What should the social worker do NEXT?",
+     "o": [
+      "End services",
+      "Review the data with the client and consider changing the intervention or goals",
+      "Continue the same plan because the client is satisfied"
+     ],
+     "a": 1,
+     "why": "Satisfaction is not the same as progress; evaluation should lead to revising the plan together."
+    }
+   ]
+  },
+  {
+   "id": "IIIC-2",
+   "title": "Methods of evaluating agency programs",
+   "body": "\n## Program evaluation\nProgram evaluation looks at whether an agency's program is **needed**, **implemented as planned**, **effective** and **efficient**. Bachelors social workers often collect data, help design surveys and use results.\n\n## Types of evaluation\n- **Needs assessment:** before or during planning: what problems exist, how big they are, who is affected, and what resources exist. Methods: surveys, census and existing data, **key informant** interviews (community leaders, professionals), **focus groups**, community forums.\n- **Formative evaluation (process evaluation):** during implementation: is the program delivered as intended? who is being served? what can be improved? It \"forms\" the program.\n- **Summative evaluation (outcome evaluation):** at the end or after a period: did the program achieve its goals? It \"sums up\" the results.\n- **Outcomes assessment:** measures changes in clients (knowledge, behavior, condition) that result from the program. **Outputs** are the activities and products (number of classes held, clients served); **outcomes** are the changes (number of clients who found stable housing). Funders increasingly want outcomes.\n- **Cost-effectiveness analysis:** compares the **cost per outcome** of different programs (for example, cost per person housed). Outcomes stay in their natural units.\n- **Cost-benefit analysis:** puts **both costs and benefits in dollars** (for example, the dollars saved in emergency room visits and jail compared to the dollars spent on supportive housing).\n- **Fidelity assessment:** whether an evidence-based model is delivered as designed.\n\n## Logic models\nA **logic model** maps a program: **inputs** (resources: staff, money) → **activities** (what the program does) → **outputs** (counts of services) → **outcomes** (short-, medium- and long-term changes) → **impact**. Used for planning, grant writing and evaluation.\n\n## Ethics in program evaluation\nInformed consent for participants, confidentiality of data, voluntary participation (services cannot depend on participating in research), IRB review when required, honest reporting of results.\n\n## How this looks in practice\nA food program reports \"served 2,000 meals\" (output). The funder asks whether children's food insecurity decreased (outcome). The agency adds a short survey at enrollment and after six months.\n\n## Exam habits\n- **Formative** = during, to improve; **summative** = at the end, to judge results.\n- **Outputs** = counts of activities; **outcomes** = changes in people.\n- Cost-benefit = everything in dollars; cost-effectiveness = cost per outcome.\n\n## Reflect\nThink of an agency program you know. Write one output and one outcome for it.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "An evaluation conducted during a program to improve how it is being delivered is called:",
+     "o": [
+      "Summative evaluation",
+      "Formative evaluation",
+      "Cost-benefit analysis"
+     ],
+     "a": 1,
+     "why": "Formative (process) evaluation happens during implementation to improve it."
+    },
+    {
+     "lvl": "application",
+     "q": "An agency reports that 75% of youth in its mentoring program improved their school attendance. This is an example of:",
+     "o": [
+      "An input",
+      "An output",
+      "An outcome"
+     ],
+     "a": 2,
+     "why": "A change in participants is an outcome; the number of mentoring sessions would be an output."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A county must choose between two programs for homeless adults and wants to know which one houses people at the lowest cost per person housed. Which method is MOST appropriate?",
+     "o": [
+      "Needs assessment",
+      "Cost-benefit analysis",
+      "Cost-effectiveness analysis"
+     ],
+     "a": 2,
+     "why": "Comparing cost per outcome (person housed) is cost-effectiveness. Cost-benefit would convert all benefits to dollars."
+    }
+   ]
+  },
+  {
+   "id": "IIIC-3",
+   "title": "Methods, techniques and instruments used to evaluate social work practice",
+   "body": "\n## Basic research knowledge for practice\nSocial workers need to understand research to choose evidence-based interventions, read studies critically and evaluate their own practice.\n\n## Research designs (strongest to weakest evidence of cause)\n- **Systematic reviews and meta-analyses:** combine many studies.\n- **Randomized controlled trials (RCTs):** participants randomly assigned to an intervention or control group; the strongest single-study design for showing cause.\n- **Quasi-experimental:** comparison groups without random assignment.\n- **Pre-test/post-test** with one group.\n- **Case studies, expert opinion.**\n\n## Qualitative vs. quantitative\n- **Quantitative:** numbers, measurement, statistics (surveys with scales, test scores).\n- **Qualitative:** words and meanings, in-depth understanding (interviews, focus groups, observation).\n- **Mixed methods:** both.\n\n## Qualities of good instruments\n- **Reliability:** consistency. The tool gives similar results each time (test-retest), across raters (inter-rater) and across items (internal consistency).\n- **Validity:** accuracy. The tool measures what it claims to measure (content, construct and criterion validity).\n- A measure can be reliable without being valid (a scale that always reads 2 kg too heavy), but it **cannot be valid without being reliable**.\n- **Cultural and language appropriateness:** tools validated in one population may not work in another; use validated translations.\n- **Practicality:** length, cost, reading level.\n\n## Variables and basic terms\n- **Independent variable:** the cause or intervention. **Dependent variable:** the outcome measured.\n- **Hypothesis:** a testable prediction.\n- **Sample** and **population**; **random sampling** increases generalizability.\n- **Correlation does not mean causation.**\n- **Statistical significance** (p < .05): the result is unlikely to be due to chance.\n- **Mean** (average), **median** (middle), **mode** (most frequent).\n\n## Data collection methods\nSurveys and questionnaires, standardized scales, interviews, observation (with clear behavior definitions), existing records, focus groups.\n\n## Research ethics\nInformed consent, voluntary participation, right to withdraw, confidentiality or anonymity, protection from harm, IRB approval, special protection for vulnerable populations (children, prisoners).\n\n## Exam habits\n- **Reliability = consistency; validity = accuracy.**\n- RCT = strongest single-study design.\n- Independent variable = intervention; dependent = outcome.\n\n## Reflect\nTry to explain reliability and validity in your own words, in English, using an example from your life.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When an instrument gives consistent results each time it is used, it has:",
+     "o": [
+      "Reliability",
+      "Significance",
+      "Validity"
+     ],
+     "a": 0,
+     "why": "Reliability means consistency."
+    },
+    {
+     "lvl": "application",
+     "q": "In a study testing whether a parenting program reduces child behavior problems, the parenting program is the:",
+     "o": [
+      "Dependent variable",
+      "Independent variable",
+      "Sample"
+     ],
+     "a": 1,
+     "why": "The intervention is the independent variable; behavior problems are the dependent variable."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker wants to use an anxiety scale with Spanish-speaking clients. The scale was only tested with English-speaking college students. What should she do FIRST?",
+     "o": [
+      "Use the English version",
+      "Translate it herself and use it",
+      "Look for a version that has been validated with Spanish-speaking populations similar to her clients"
+     ],
+     "a": 2,
+     "why": "Validity depends on the population; a validated translation is needed."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which type of evaluation is done at the end of a program to judge whether it achieved its goals?",
+   "o": [
+    "Needs assessment",
+    "Summative",
+    "Formative"
+   ],
+   "a": 1,
+   "why": "Summative evaluation sums up results."
+  },
+  {
+   "lvl": "application",
+   "q": "An agency counts how many parenting classes it held last year. This number is:",
+   "o": [
+    "An impact",
+    "An outcome",
+    "An output"
+   ],
+   "a": 2,
+   "why": "A count of activities is an output."
+  },
+  {
+   "lvl": "recall",
+   "q": "Validity refers to whether an instrument:",
+   "o": [
+    "Measures what it is supposed to measure",
+    "Is short and cheap",
+    "Gives the same result every time"
+   ],
+   "a": 0,
+   "why": "Validity means accuracy."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker measures a child's tantrums for two weeks before starting a behavior plan, then keeps measuring during the plan. This is:",
+   "o": [
+    "A focus group",
+    "A randomized controlled trial",
+    "An AB single-subject design"
+   ],
+   "a": 2,
+   "why": "Baseline (A) followed by intervention (B) is an AB design."
+  },
+  {
+   "lvl": "recall",
+   "q": "Interviews with community leaders and professionals to learn about a community's needs are called:",
+   "o": [
+    "Cost-benefit analyses",
+    "Key informant interviews",
+    "Randomized trials"
+   ],
+   "a": 1,
+   "why": "Key informants are knowledgeable people in the community."
+  },
+  {
+   "lvl": "application",
+   "q": "A program converts both its costs and the money saved in hospital stays into dollars to show its value. This is:",
+   "o": [
+    "Cost-benefit analysis",
+    "A needs assessment",
+    "Formative evaluation"
+   ],
+   "a": 0,
+   "why": "Cost-benefit puts costs and benefits in monetary terms."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which research design provides the strongest evidence that an intervention caused an outcome in a single study?",
+   "o": [
+    "Case study",
+    "Randomized controlled trial",
+    "Expert opinion"
+   ],
+   "a": 1,
+   "why": "Random assignment controls for other explanations."
+  },
+  {
+   "lvl": "application",
+   "q": "Two social workers use the same checklist to observe a child and get very different scores. This suggests a problem with:",
+   "o": [
+    "Statistical significance",
+    "Sampling",
+    "Inter-rater reliability"
+   ],
+   "a": 2,
+   "why": "Inter-rater reliability is consistency between observers."
+  },
+  {
+   "lvl": "application",
+   "q": "A client's Goal Attainment Scaling rating for a goal is 0. This means:",
+   "o": [
+    "The outcome was much better than expected",
+    "The expected level of outcome was reached",
+    "The goal was not achieved at all"
+   ],
+   "a": 1,
+   "why": "In GAS, 0 is the expected outcome."
+  },
+  {
+   "lvl": "recall",
+   "q": "Data collected in the form of words and meanings through in-depth interviews is:",
+   "o": [
+    "Qualitative",
+    "Experimental",
+    "Quantitative"
+   ],
+   "a": 0,
+   "why": "Qualitative research focuses on words and meanings."
+  },
+  {
+   "lvl": "application",
+   "q": "A study finds that families who attend church have lower rates of child neglect. What can the social worker conclude?",
+   "o": [
+    "Church attendance prevents neglect",
+    "There is an association, but the study does not prove cause",
+    "Neglect causes families to stop attending church"
+   ],
+   "a": 1,
+   "why": "Correlation does not prove causation."
+  },
+  {
+   "lvl": "recall",
+   "q": "A diagram that links a program's inputs, activities, outputs and outcomes is a:",
+   "o": [
+    "Logic model",
+    "Genogram",
+    "Ecomap"
+   ],
+   "a": 0,
+   "why": "A logic model maps how a program is expected to work."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "An agency wants to require clients to take part in an evaluation study to receive services. What is the MOST appropriate response from the social worker?",
+   "o": [
+    "Agree, because evaluation is important",
+    "Raise the concern that participation must be voluntary and that services cannot depend on it",
+    "Collect the data secretly"
+   ],
+   "a": 1,
+   "why": "Research ethics require voluntary, informed participation."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "Halfway through a new after-school program, staff notice that few of the intended teens are attending. What evaluation approach is MOST useful now?",
+   "o": [
+    "Formative evaluation: gather feedback from teens and staff to improve the program now",
+    "Wait for the summative evaluation at the end of the year",
+    "Cost-benefit analysis"
+   ],
+   "a": 0,
+   "why": "Formative evaluation identifies implementation problems while they can still be fixed."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client's depression scores improved during an AB design evaluation, but she also started a new medication at the same time. What should the social worker conclude?",
+   "o": [
+    "The social work intervention caused the improvement",
+    "The data are worthless",
+    "The improvement is real, but the design cannot show which factor caused it"
+   ],
+   "a": 2,
+   "why": "AB designs show change but cannot rule out other explanations, such as medication."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
