@@ -1,0 +1,342 @@
+{
+ "code": "IIID",
+ "name": "Supervision and administration",
+ "area": "III. Intervention and practice (32% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIID-1",
+   "title": "Organizational development, structure and functioning",
+   "body": "\n## Agencies as systems\nSocial workers practice inside organizations. Understanding how agencies are structured and run helps workers serve clients, follow procedures, and improve services.\n\n## Types of agencies\n- **Public** (government): funded by taxes, created by law (Texas DFPS, HHSC, county agencies).\n- **Private nonprofit** (501(c)(3)): mission-driven, governed by a **board of directors**, funded by grants, donations and contracts.\n- **For-profit (proprietary)**: owned privately, earn profit (many nursing homes, home health, some treatment centers).\n- **Faith-based** organizations.\n\n## Structure\n- **Mission statement:** why the agency exists. **Vision:** what it hopes to achieve. **Values.**\n- **Board of directors** (nonprofits): sets policy, hires the executive director, oversees finances and legal responsibility.\n- **Executive director / CEO:** runs the agency day to day.\n- **Hierarchy (bureaucracy):** levels of authority, chain of command, specialized roles, written rules (Max Weber's model). Benefits: consistency and accountability; risks: rigidity, red tape, goal displacement (following rules becomes more important than helping clients).\n- **Organizational chart:** shows reporting lines.\n- **Flat or team-based** structures: fewer levels, more shared decisions.\n\n## Policies and procedures\n- **Policies:** general rules that guide decisions (confidentiality, eligibility, safety).\n- **Procedures:** step-by-step instructions for carrying out policies (how to complete an intake form).\n- Social workers follow agency policies; when a policy harms clients or conflicts with ethics, they use proper channels (supervisor, committees) to change it (NASW 3.09).\n\n## Organizational culture and change\n- **Organizational culture:** shared values, norms and practices.\n- **Organizational development (OD):** planned efforts to improve effectiveness (training, restructuring, quality improvement).\n- **Quality improvement:** Plan-Do-Study-Act (PDSA) cycles.\n- **Accreditation and licensing** (CARF, Joint Commission, COA) set standards.\n- **Funding sources** shape services (grants, Medicaid contracts, donations).\n\n## How this looks in practice\nA new Bachelors social worker notices that the agency's intake forms are only in English, although many clients speak Spanish. She raises it with her supervisor, who brings it to the quality improvement committee; forms are translated.\n\n## Exam habits\n- Board = policy and oversight; executive director = daily operations.\n- Use the **chain of command** and proper channels.\n- Goal displacement = rules over mission.\n\n## Reflect\nDraw the organizational chart of an agency where you might work in Texas. Where would you fit?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In a private nonprofit agency, which group has final responsibility for policy and hires the executive director?",
+     "o": [
+      "The clients",
+      "The board of directors",
+      "The front-line staff"
+     ],
+     "a": 1,
+     "why": "The board governs the nonprofit."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker is told to follow a procedure that delays emergency food assistance by two weeks. What should she do FIRST?",
+     "o": [
+      "Complain to the media",
+      "Follow the procedure while raising the concern with her supervisor through proper channels",
+      "Ignore the procedure"
+     ],
+     "a": 1,
+     "why": "Social workers work through agency channels to change harmful procedures."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An agency's staff spend so much time completing forms that they have little time to see clients. This is an example of:",
+     "o": [
+      "Goal displacement",
+      "Organizational development",
+      "Accreditation"
+     ],
+     "a": 0,
+     "why": "When rules and paperwork take over the mission, goal displacement has occurred."
+    }
+   ]
+  },
+  {
+   "id": "IIID-2",
+   "title": "The supervisee's role in supervision",
+   "body": "\n## What supervision is for\nSupervision supports the worker's **professional development**, ensures **quality and ethical services** for clients, and provides **support**. In Texas, a new LBSW may need supervision for certain practice (for example, independent non-clinical practice requires supervised experience).\n\n## The supervisee's responsibilities\n- **Prepare** for supervision: bring an agenda, cases to discuss, questions.\n- **Identify learning needs:** know what you do not know; set learning goals.\n- **Self-assessment:** reflect honestly on strengths, weaknesses, mistakes and personal reactions (countertransference).\n- **Prioritize:** bring urgent or high-risk cases first (safety, abuse, suicide risk, ethical dilemmas).\n- **Be open** to feedback; ask for clarification.\n- **Inform the supervisor** of risks, mistakes, ethical concerns and complaints promptly. Do not hide errors.\n- **Follow directives** and agency policy; if you disagree, discuss it professionally.\n- **Keep records** that the supervisor can review.\n- Use supervision to manage **stress, burnout and vicarious trauma**.\n\n## When to seek supervision outside regular meetings\nImmediately when there is a crisis, risk of harm, a possible mandated report, an ethical dilemma, a situation beyond your competence, or a boundary issue.\n\n## Common exam scenarios\n- A new worker is unsure how to handle a case → consult the supervisor.\n- A worker makes a mistake → tell the supervisor promptly and take corrective steps.\n- A worker has a strong emotional reaction to a client → discuss in supervision.\n\n## How this looks in practice\nBefore supervision, a new social worker writes down: (1) a client who mentioned suicidal thoughts (urgent), (2) a question about documenting home visits, (3) her goal to learn more about Medicaid eligibility.\n\n## Exam habits\n- Supervisee **prepares**, **prioritizes** high-risk cases and is **honest** about mistakes.\n- Seek supervision promptly for risk and ethical issues.\n- Self-assessment identifies learning needs.\n\n## Reflect\nWhat are your three main learning needs as a new LBSW in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which is a responsibility of the supervisee?",
+     "o": [
+      "Preparing for supervision and identifying learning needs",
+      "Evaluating the supervisor's salary",
+      "Deciding agency policy"
+     ],
+     "a": 0,
+     "why": "Supervisees prepare and identify what they need to learn."
+    },
+    {
+     "lvl": "application",
+     "q": "A new social worker realizes she gave a client incorrect information about eligibility for benefits. What should she do FIRST?",
+     "o": [
+      "Quit the case",
+      "Tell her supervisor and work out how to correct the information with the client",
+      "Hope the client does not notice"
+     ],
+     "a": 1,
+     "why": "Supervisees report mistakes promptly so they can be corrected."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A supervisee has three cases to discuss but only 20 minutes: a paperwork question, a client who disclosed that her boyfriend hits her child, and a request for a training. Which should she bring FIRST?",
+     "o": [
+      "The training request",
+      "The paperwork question",
+      "The child abuse disclosure"
+     ],
+     "a": 2,
+     "why": "High-risk and safety issues, including possible mandated reports, are prioritized."
+    }
+   ]
+  },
+  {
+   "id": "IIID-3",
+   "title": "Supervision and consultation models and techniques",
+   "body": "\n## Functions of supervision (Kadushin)\n1. **Administrative:** assigning cases, monitoring work, ensuring policies are followed, evaluating performance.\n2. **Educational:** teaching skills, knowledge and professional development.\n3. **Supportive:** helping workers cope with stress, preventing burnout, building morale.\n\n## Formats\n- **Individual supervision:** one supervisor and one supervisee; most common.\n- **Group supervision:** a supervisor with several workers; shared learning, efficient, peer feedback.\n- **Peer supervision (peer consultation):** colleagues of similar level consult each other without a formal supervisor; no administrative authority.\n- **Team supervision / case conferences.**\n- **Live supervision:** the supervisor observes directly (through a one-way mirror or video) and may give feedback in real time.\n- **Remote/virtual supervision.**\n\n## Techniques\n- **Case recording review:** the supervisor reviews notes, records and documentation.\n- **Process recording:** a detailed written account of an interview, including what was said, the worker's thoughts and feelings, and analysis; used especially in education and training.\n- **Audio or video recording** of sessions (with client consent).\n- **Role play** and modeling.\n- **Case presentation.**\n- **Feedback and performance evaluation**, based on clear expectations.\n\n## Supervision vs. consultation\n- **Supervision:** an ongoing relationship with **authority** and responsibility for the supervisee's work; the supervisor can be held accountable (vicarious liability).\n- **Consultation:** advice from a professional with expertise, usually **voluntary** and without authority; the worker decides whether to follow it. Consultants are not responsible for the case. When consulting, share only the information needed (protect confidentiality).\n\n## Ethics for supervisors (NASW 3.01)\nSupervisors need knowledge and skill; set clear, culturally sensitive boundaries; avoid dual relationships that risk exploitation; evaluate fairly and respectfully.\n\n## Exam habits\n- Kadushin: **administrative, educational, supportive**.\n- Supervision has authority; consultation does not.\n- Process recording = detailed account of an interview for learning.\n\n## Reflect\nWhich supervision format do you think will help you most as a new worker? Why?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Kadushin's three functions of supervision are administrative, educational and:",
+     "o": [
+      "Supportive",
+      "Financial",
+      "Legal"
+     ],
+     "a": 0,
+     "why": "The three functions are administrative, educational and supportive."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker writes a detailed account of an interview, including her own thoughts and feelings, for her supervisor to review. This technique is:",
+     "o": [
+      "A logic model",
+      "A SOAP note",
+      "A process recording"
+     ],
+     "a": 2,
+     "why": "Process recordings capture interaction and the worker's reflections."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker asks an expert on refugee services from another agency for advice about a case. Who is responsible for the decisions in the case?",
+     "o": [
+      "The client's family",
+      "The consultant",
+      "The social worker and her agency"
+     ],
+     "a": 2,
+     "why": "Consultation is advisory; responsibility remains with the worker and her supervisor/agency."
+    }
+   ]
+  },
+  {
+   "id": "IIID-4",
+   "title": "Transference and countertransference in supervisory relationships",
+   "body": "\n## Definitions\n- **Transference:** unconscious feelings, attitudes or expectations from past relationships (often with parents or authority figures) that are redirected onto a current person. In supervision, a **supervisee may transfer** feelings onto the supervisor (seeing the supervisor as a critical parent, fearing judgment, seeking excessive approval, being defiant).\n- **Countertransference:** the **supervisor's** emotional reactions to the supervisee (or the worker's reactions to a client), based on the supervisor's own history and needs (being overprotective, impatient, competitive, wanting to rescue).\n\n## Parallel process\n**Parallel process** happens when dynamics between the worker and the client are **repeated** in the relationship between the worker and the supervisor (or the reverse). For example, a client who feels helpless and asks the worker to fix everything; the worker then comes to supervision feeling helpless and asks the supervisor for all the answers. Recognizing parallel process helps understand the case.\n\n## Signs to watch for\n- Strong emotions that seem out of proportion (anxiety, anger, admiration).\n- Repeated conflicts or avoidance.\n- Difficulty accepting feedback, or excessive need for approval.\n- A supervisor feeling unusually protective or irritated with one supervisee.\n\n## How to handle\n- **Self-awareness and reflection.**\n- **Discuss it openly** and respectfully in supervision (\"I notice I get very anxious before our meetings. I think it reminds me of a strict teacher I had\").\n- Focus on the professional relationship and the client's welfare.\n- Supervisors seek their own consultation when their reactions interfere.\n- Supervision is **not therapy**: if personal issues are significant, the supervisee may be encouraged to seek personal counseling.\n\n## Countertransference with clients\nThe same concept applies with clients (IB-1, IIIA-1). Supervision is the place to explore it: for example, a worker whose father was an alcoholic feeling angry at a client who drinks.\n\n## Exam habits\n- Transference = from the supervisee (or client); countertransference = from the supervisor (or worker).\n- Parallel process = worker-client dynamics show up in supervision.\n- Discuss openly; supervision is not therapy.\n\n## Reflect\nThink of an authority figure who influenced you strongly. How might those feelings show up with a future supervisor?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A supervisor's emotional reactions to a supervisee, based on the supervisor's own history, are called:",
+     "o": [
+      "Transference",
+      "Parallel process",
+      "Countertransference"
+     ],
+     "a": 2,
+     "why": "Countertransference refers to the supervisor's (or worker's) reactions."
+    },
+    {
+     "lvl": "application",
+     "q": "A worker whose client keeps asking her to make every decision starts asking her supervisor to make every decision about the case. This is an example of:",
+     "o": [
+      "Burnout",
+      "Parallel process",
+      "Consultation"
+     ],
+     "a": 1,
+     "why": "The worker-client dynamic is being repeated in supervision."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A supervisee becomes very defensive whenever her supervisor gives feedback, and says the supervisor \"sounds just like my mother.\" What is the BEST way for the supervisor to respond?",
+     "o": [
+      "Stop giving feedback",
+      "Report the supervisee to the board",
+      "Acknowledge the reaction, discuss it openly and keep the focus on professional growth, suggesting personal counseling if needed"
+     ],
+     "a": 2,
+     "why": "Discussing transference openly helps; supervision is not therapy, so deeper personal issues may need counseling."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which function of supervision focuses on helping workers cope with job stress and prevent burnout?",
+   "o": [
+    "Administrative",
+    "Supportive",
+    "Educational"
+   ],
+   "a": 1,
+   "why": "The supportive function addresses morale and stress."
+  },
+  {
+   "lvl": "application",
+   "q": "A group of social workers at the same level meet monthly to discuss difficult cases without a supervisor. This is:",
+   "o": [
+    "Administrative supervision",
+    "Live supervision",
+    "Peer supervision (consultation)"
+   ],
+   "a": 2,
+   "why": "Peer supervision has no formal authority."
+  },
+  {
+   "lvl": "recall",
+   "q": "Written step-by-step instructions on how to complete an intake are an agency's:",
+   "o": [
+    "Procedures",
+    "Mission statement",
+    "Vision"
+   ],
+   "a": 0,
+   "why": "Procedures detail how to carry out policies."
+  },
+  {
+   "lvl": "application",
+   "q": "A new social worker feels anxious about her first home visit to a family with a history of violence. What should she do?",
+   "o": [
+    "Go alone without telling anyone",
+    "Discuss safety planning with her supervisor before the visit",
+    "Cancel the visit permanently"
+   ],
+   "a": 1,
+   "why": "Supervision is used for safety planning and support."
+  },
+  {
+   "lvl": "recall",
+   "q": "The phenomenon in which the dynamics between worker and client are repeated between worker and supervisor is called:",
+   "o": [
+    "Triangulation",
+    "Parallel process",
+    "Goal displacement"
+   ],
+   "a": 1,
+   "why": "Parallel process mirrors dynamics across relationships."
+  },
+  {
+   "lvl": "application",
+   "q": "A supervisee always brings unrelated personal problems to supervision and asks for advice about her marriage. What is the MOST appropriate response from the supervisor?",
+   "o": [
+    "Refuse to supervise her",
+    "Provide marriage counseling in supervision",
+    "Acknowledge her stress, refocus supervision on professional issues and suggest personal counseling"
+   ],
+   "a": 2,
+   "why": "Supervision is not therapy; the supervisor supports and refers."
+  },
+  {
+   "lvl": "recall",
+   "q": "A government agency created by law and funded by taxes is a:",
+   "o": [
+    "Private foundation",
+    "Public agency",
+    "For-profit agency"
+   ],
+   "a": 1,
+   "why": "Public agencies are government entities."
+  },
+  {
+   "lvl": "application",
+   "q": "A supervisor finds herself overly protective of a supervisee who reminds her of her daughter. This is an example of:",
+   "o": [
+    "Transference",
+    "Countertransference",
+    "Consultation"
+   ],
+   "a": 1,
+   "why": "The supervisor's reaction based on her own history is countertransference."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which supervision technique involves the supervisor observing a session directly and giving immediate feedback?",
+   "o": [
+    "Peer consultation",
+    "Process recording",
+    "Live supervision"
+   ],
+   "a": 2,
+   "why": "Live supervision provides real-time observation and feedback."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker disagrees with her supervisor's decision about a case. What should she do FIRST?",
+   "o": [
+    "Discuss her concerns with her supervisor professionally",
+    "Go directly to the executive director",
+    "Do what she thinks is right without telling anyone"
+   ],
+   "a": 0,
+   "why": "Disagreements are first addressed directly with the supervisor, following the chain of command."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker consults a colleague at another agency about a case. What information should she share?",
+   "o": [
+    "Nothing at all",
+    "Only the information needed for the consultation, protecting the client's identity when possible",
+    "The entire file"
+   ],
+   "a": 1,
+   "why": "Consultation requires sharing the minimum necessary information."
+  },
+  {
+   "lvl": "recall",
+   "q": "In a nonprofit organization, who is responsible for day-to-day management?",
+   "o": [
+    "The funders",
+    "The executive director",
+    "The board of directors"
+   ],
+   "a": 1,
+   "why": "The executive director manages daily operations; the board governs."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A supervisee keeps cases off his supervision agenda because he is afraid of looking incompetent. One of these cases involves a client with suicidal thoughts. What is the MOST important issue?",
+   "o": [
+    "Client safety requires that high-risk cases be brought to supervision promptly, and his anxiety should be discussed",
+    "He should handle it alone to build independence",
+    "His fear of looking incompetent should be accepted"
+   ],
+   "a": 0,
+   "why": "High-risk cases must be prioritized; the anxiety behind avoidance is a supervision topic."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A supervisor notices that a supervisee working with an angry, blaming client has become angry and blaming in supervision. What should the supervisor do?",
+   "o": [
+    "Discipline the supervisee for disrespect",
+    "Recognize a possible parallel process and explore it with the supervisee to better understand the case",
+    "Transfer the case immediately"
+   ],
+   "a": 1,
+   "why": "Parallel process can offer insight into the client relationship when explored."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A new social worker sees that an agency policy requires sharing client information with a funder in a way that may violate confidentiality. What should she do FIRST?",
+   "o": [
+    "Refuse to work and leave",
+    "Follow the policy without question",
+    "Raise her concern with her supervisor and seek clarification through agency channels"
+   ],
+   "a": 2,
+   "why": "Ethical concerns about policies are addressed through supervision and proper channels first."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
