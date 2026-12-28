@@ -1,0 +1,1157 @@
+{
+ "code": "IIA",
+ "name": "Assessment concepts",
+ "area": "II. Assessment and planning (33% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIA-1",
+   "title": "Impact of poverty and the social determinants of health",
+   "body": "\n## Poverty in the US\nThe federal government measures poverty with the **federal poverty guidelines** (often called the federal poverty level, FPL), set each year by family size. Many programs use a percentage of it for eligibility (for example, Medicaid or CHIP up to a certain percent of FPL). Poverty in the US is concentrated among children, single-mother families, people of color, people with disabilities and rural areas.\n\n- **Absolute poverty:** lacking basic needs (food, shelter).\n- **Relative poverty:** having much less than most people in the society.\n- **Generational (situational vs. generational) poverty:** short-term poverty after a job loss or divorce vs. poverty that continues across generations.\n\n## Social determinants of health (SDOH)\nThe conditions where people are born, live, learn, work and age shape their health more than medical care does. Healthy People 2030 groups them in **five domains**:\n1. **Economic stability:** income, employment, food security, housing stability.\n2. **Education access and quality:** early childhood education, literacy, graduation.\n3. **Health care access and quality:** insurance, nearby providers, health literacy.\n4. **Neighborhood and built environment:** safe housing, transportation, clean air and water, violence.\n5. **Social and community context:** social support, discrimination, civic participation, incarceration.\n\n## How poverty affects people\n- **Individuals:** chronic stress, poorer physical and mental health, food insecurity, lower life expectancy. In children: developmental delays, lower school achievement, toxic stress.\n- **Families:** housing instability, overcrowding, conflict, parents working several jobs; poverty is often confused with neglect.\n- **Groups and communities:** underfunded schools, fewer jobs, \"food deserts,\" higher crime, environmental hazards.\n- **Organizations:** agencies serving poor communities often have high caseloads and limited funding.\n\n## Assessment tips\n- Ask about basic needs directly and respectfully (food, housing, utilities, transportation, child care).\n- Separate **poverty from neglect**: lack of money is not the same as failing to care.\n- Look for strengths: resourcefulness, extended family, community networks.\n- Remember that poverty explains behavior: a parent missing appointments may lack transportation or time off.\n\n## How this looks in practice\nA teacher refers a 7-year-old who falls asleep in class and often comes without lunch. The school social worker meets the mother, learns the family was evicted and is staying in a car, connects them with McKinney-Vento services, free school meals and a shelter, and does not treat the situation as neglect.\n\n## Exam habits\n- Basic needs come first (Maslow): address food and housing before counseling goals.\n- Poverty alone is not neglect.\n- SDOH questions: link health problems to environment and resources, not only to behavior.\n\n## Reflect\nHow does poverty in Texas compare with poverty you saw in Argentina (for example, in villas or rural provinces)?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which of these is one of the five domains of the social determinants of health?",
+     "o": [
+      "Neighborhood and built environment",
+      "Personality type",
+      "Genetic risk"
+     ],
+     "a": 0,
+     "why": "The five SDOH domains are economic stability, education, health care, neighborhood and built environment, and social and community context."
+    },
+    {
+     "lvl": "application",
+     "q": "A mother misses three appointments in a row. She works two jobs and relies on buses. What should the social worker do FIRST?",
+     "o": [
+      "Close the case for noncompliance",
+      "Explore barriers and offer options such as telehealth or different times",
+      "Report her for neglect"
+     ],
+     "a": 1,
+     "why": "Missed appointments often reflect poverty-related barriers. Explore them before drawing conclusions."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A family referred for \"neglect\" has an empty refrigerator, but the children are clean, attend school and are affectionate with their parents. Both parents recently lost their jobs. What is the BEST assessment?",
+     "o": [
+      "The children are neglected and should be removed",
+      "The family's needs are mainly economic and should be addressed with concrete resources",
+      "The parents are lying about their employment"
+     ],
+     "a": 1,
+     "why": "The evidence points to poverty, not neglect. The appropriate response is concrete help (food, benefits, employment services) while monitoring safety."
+    }
+   ]
+  },
+  {
+   "id": "IIA-2",
+   "title": "Trauma, stressors, violence and crises",
+   "body": "\n## Key definitions\n- **Stressor:** any event or condition that demands adjustment (a move, illness, job loss).\n- **Crisis:** a time-limited state in which a person's usual coping fails after a stressful event. Crises usually last a few weeks (often said to be 4 to 6 weeks) and can be a turning point for growth or harm.\n- **Trauma:** an event, series of events or circumstances experienced as physically or emotionally harmful or life-threatening, with lasting effects on functioning and well-being (SAMHSA's \"three E's\": **event, experience, effects**).\n\n## Types of trauma\n- **Acute:** a single event (car crash, assault, disaster).\n- **Chronic:** repeated and prolonged (ongoing domestic violence, war).\n- **Complex trauma:** multiple, often interpersonal traumas starting in childhood, usually by caregivers (abuse, neglect). Affects attachment, emotional regulation, identity and relationships.\n- **Intergenerational trauma:** effects passed from parents to children through parenting, family patterns and stress (children of survivors).\n- **Historical trauma:** collective trauma of a group across generations (slavery, genocide, forced removal; see IC-5).\n- **Vicarious/secondary:** from exposure to others' trauma (see IA-6).\n\n## The ACE study\nThe **Adverse Childhood Experiences (ACE) study** (CDC and Kaiser Permanente, 1998) found that childhood abuse, neglect and household problems (substance use, mental illness, domestic violence, incarceration, divorce) are common and linked in a dose-response way to later health problems: heart disease, depression, substance use, suicide attempts. Four or more ACEs greatly increase risk. **Toxic stress** (prolonged stress without supportive adults) affects brain development.\n\n## Indicators of trauma\n- **Children:** regression (bed-wetting, thumb-sucking), nightmares, clinginess, aggression, trauma-themed play, school problems, startle reactions.\n- **Adolescents:** risk-taking, substance use, self-harm, withdrawal, anger.\n- **Adults:** intrusive memories, avoidance, hypervigilance, sleep problems, irritability, numbness, substance use, physical complaints. **PTSD** requires symptoms for more than one month; **acute stress disorder** is 3 days to 1 month.\n- **Families and communities:** violence, broken trust, collective grief after mass events.\n\n## Resilience\nMost people exposed to trauma recover. Protective factors: a caring adult, social support, coping skills, meaning-making, faith, community.\n\n## How this looks in practice\nAfter a hurricane, a 6-year-old who had been toilet trained starts wetting the bed and will not leave her mother's side. The social worker explains to the mother that this regression is a common trauma response, helps restore routines, and monitors whether symptoms improve.\n\n## Exam habits\n- Regression in children after a stressful event = common trauma response.\n- Complex trauma = repeated, interpersonal, often in childhood.\n- Crisis is **time-limited**; act quickly.\n\n## Reflect\nMany immigrants carry trauma from their journey. How would you ask about it gently?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Repeated interpersonal trauma beginning in childhood, often by caregivers, is called:",
+     "o": [
+      "Acute trauma",
+      "Complex trauma",
+      "Secondary trauma"
+     ],
+     "a": 1,
+     "why": "Complex trauma is multiple, chronic and interpersonal, typically starting in childhood."
+    },
+    {
+     "lvl": "application",
+     "q": "After a school shooting in his town, a 5-year-old begins sucking his thumb again and has nightmares. This is MOST likely:",
+     "o": [
+      "A sign of a developmental disability",
+      "A common trauma response in young children",
+      "Attention-seeking behavior"
+     ],
+     "a": 1,
+     "why": "Regression and nightmares are typical trauma responses in young children."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client with four ACEs, including childhood abuse and a parent's addiction, asks why she has so many health problems. What is the BEST response by the social worker?",
+     "o": [
+      "Tell her that childhood events do not affect adult health",
+      "Explain that research links early adversity to later health problems, while highlighting that support and coping can reduce the effects",
+      "Refer her to a doctor without discussing it"
+     ],
+     "a": 1,
+     "why": "Psychoeducation about ACEs validates her experience; adding hope and resilience avoids fatalism."
+    }
+   ]
+  },
+  {
+   "id": "IIA-3",
+   "title": "Indicators and impact of addiction and substance use",
+   "body": "\n## Key terms\n- **Substance use disorder (SUD)** (DSM-5-TR): a problematic pattern of use causing significant impairment or distress, shown by at least **2 of 11 criteria** within 12 months. Severity: **mild** (2 to 3), **moderate** (4 to 5), **severe** (6 or more).\n- Criteria fall into four groups: **impaired control** (using more than planned, failed attempts to cut down, craving, much time spent), **social impairment** (failing roles, conflicts, giving up activities), **risky use** (in dangerous situations, despite problems), and **pharmacological** (**tolerance** and **withdrawal**).\n- **Tolerance:** needing more for the same effect. **Withdrawal:** symptoms when stopping.\n- **Behavioral addictions:** gambling disorder is the main one in the DSM.\n\n## Common substances and signs\n- **Alcohol:** slurred speech, smell, unsteady walk, blackouts. Withdrawal can be **dangerous** (seizures, delirium tremens): sudden stopping after heavy use needs medical supervision.\n- **Opioids** (heroin, fentanyl, oxycodone): pinpoint pupils, drowsiness, slow breathing. Overdose can be reversed with **naloxone (Narcan)**. Fentanyl drives most US overdose deaths.\n- **Stimulants** (cocaine, methamphetamine): agitation, dilated pupils, weight loss, paranoia, insomnia.\n- **Cannabis:** red eyes, increased appetite, slowed reaction; legal status varies by state (not legal for recreational use in Texas).\n- **Benzodiazepines:** sedation; withdrawal can also cause seizures.\n\n## Indicators in daily life\nChanges in behavior, mood swings, secrecy, money problems, legal problems (DUI), job or school problems, health problems, new friends, neglecting responsibilities.\n\n## Impact\n- **Individuals:** health damage, overdose, mental illness, injuries, legal problems.\n- **Families:** conflict, financial strain, domestic violence, child neglect, codependency. Children may take roles (Wegscheider-Cruse): **hero**, **scapegoat**, **lost child**, **mascot**. **Fetal alcohol spectrum disorders** from drinking in pregnancy.\n- **Communities:** crime, overdose deaths, health costs, lost productivity.\n\n## Risk and protective factors\nRisk: family history, early use, trauma, mental illness, peer use, availability. Protective: strong family bonds, school connection, coping skills, community support.\n\n## How this looks in practice\nA client says he drinks \"only on weekends,\" but he has had two DUIs, his wife threatened to leave, and he needs more alcohol than before to feel relaxed. The social worker notes impaired control, social problems, risky use and tolerance, which suggests a substance use disorder, and explores his readiness to change.\n\n## Exam habits\n- 2 or more criteria in 12 months; severity by count.\n- Alcohol and benzodiazepine withdrawal can be medically dangerous: refer for medical detox.\n- Assess substance use as part of every biopsychosocial assessment.\n\n## Reflect\nHow did attitudes about alcohol and drugs differ in Argentina? What US terms (DUI, Narcan) are new for you?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Needing more of a substance to get the same effect is called:",
+     "o": [
+      "Withdrawal",
+      "Tolerance",
+      "Craving"
+     ],
+     "a": 1,
+     "why": "Tolerance is needing increased amounts for the same effect."
+    },
+    {
+     "lvl": "application",
+     "q": "A client who drinks heavily every day says he plans to stop \"cold turkey\" tomorrow. What should the social worker do FIRST?",
+     "o": [
+      "Praise his decision and plan a follow-up next month",
+      "Explain the medical risks of alcohol withdrawal and refer him for medical evaluation",
+      "Tell him he is not ready to stop"
+     ],
+     "a": 1,
+     "why": "Alcohol withdrawal can cause seizures and delirium; medical supervision is needed."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A mother of two young children admits she uses methamphetamine on weekends while the children stay with their grandmother. She wants to keep custody and asks for help. What is the BEST first step?",
+     "o": [
+      "Report her immediately for child abuse",
+      "Assess the children's safety and her pattern of use, and engage her in treatment planning",
+      "Tell her that weekend use is not a problem"
+     ],
+     "a": 1,
+     "why": "The social worker assesses risk to the children and the severity of use, and builds on her motivation. A report is needed if there is reasonable suspicion of abuse or neglect, which the assessment will show."
+    }
+   ]
+  },
+  {
+   "id": "IIA-4",
+   "title": "Indicators and impact of abuse and neglect",
+   "body": "\n## Types of abuse\n- **Physical abuse:** non-accidental injury (hitting, burning, shaking).\n- **Sexual abuse:** any sexual activity with a child, or non-consensual sexual activity with an adult, including exposure and exploitation.\n- **Psychological (emotional) abuse:** threats, humiliation, rejection, isolation, terrorizing.\n- **Neglect:** failure to provide basic needs: food, shelter, medical care, education, supervision. The **most common** form of child maltreatment in the US.\n\n## Physical indicators\n- Injuries in unusual places (back, buttocks, ears, upper arms, torso) rather than bony areas like knees and shins where children usually get hurt playing.\n- Patterned marks (belt, hand, cord loops), bruises in different stages of healing, burns shaped like cigarettes or immersion lines.\n- Injuries in babies who are not yet mobile (\"those who don't cruise rarely bruise\").\n- **Shaken baby syndrome (abusive head trauma):** lethargy, vomiting, seizures in infants.\n- Sexual abuse: genital pain or bleeding, sexually transmitted infections, pregnancy in a young child.\n- Neglect: hunger, poor hygiene, untreated medical problems, inappropriate clothing for weather, frequent absences.\n\n## Behavioral indicators\n- Explanations that do not match the injury, or that change; delay in seeking care.\n- Children: fear of a caregiver or of going home, extreme behaviors (very aggressive or very withdrawn), regression, sleep problems, self-harm.\n- **Sexualized behavior** beyond the child's age (detailed sexual knowledge, acting out sex acts) can indicate sexual abuse.\n- Adolescents: running away, substance use, promiscuity, suicide attempts.\n- Older adults: fear of the caregiver, sudden changes in finances, poor hygiene, untreated injuries, over-sedation.\n\n## Dynamics\n- Abuse is about **power and control**. Victims often love the abuser, feel guilty or fear consequences.\n- Children rarely make up abuse; they may disclose partially, delay, or take back what they said (**recantation**) because of pressure.\n- **Domestic violence** follows patterns such as Lenore Walker's **cycle of violence**: tension building, acute incident, reconciliation (\"honeymoon\"), calm.\n- Children who witness domestic violence are also harmed.\n\n## Impact\nShort-term: injury, fear, trauma symptoms. Long-term: depression, anxiety, PTSD, substance use, relationship problems, health problems (see ACEs), and sometimes repeating patterns.\n\n## How this looks in practice\nA toddler is brought to the emergency room with a spiral fracture of the arm. The parents say she fell off the couch. The social worker notes that the explanation does not fit the injury, reports to child protective services as required, and supports the family through the process.\n\n## Exam habits\n- **Explanation does not match the injury** is a key indicator.\n- Neglect is the most common type.\n- When a child recants, consider pressure; the report still stands if suspicion is reasonable.\n\n## Reflect\nWhich indicators of abuse were you trained to recognize in Argentina? Are any different here?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The most common type of child maltreatment in the US is:",
+     "o": [
+      "Physical abuse",
+      "Neglect",
+      "Sexual abuse"
+     ],
+     "a": 1,
+     "why": "Neglect accounts for the largest share of substantiated maltreatment cases."
+    },
+    {
+     "lvl": "application",
+     "q": "A 3-month-old baby is brought to the clinic with bruises on the back. The father says the baby \"rolled into the crib bars.\" What should the social worker do?",
+     "o": [
+      "Accept the explanation because babies are fragile",
+      "Report suspected abuse, since bruising in a non-mobile infant is a strong indicator",
+      "Ask the father to bring photos of the crib"
+     ],
+     "a": 1,
+     "why": "Babies who are not yet mobile rarely bruise. The explanation does not fit, which creates reasonable suspicion."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 10-year-old disclosed abuse by her stepfather, but a week later she says she \"made it up.\" Her mother is present and says the family is struggling financially without the stepfather at home. What should the social worker consider MOST?",
+     "o": [
+      "That the child was lying",
+      "That recantation is common and may reflect family pressure",
+      "That the case should be closed"
+     ],
+     "a": 1,
+     "why": "Recantation is common, especially under pressure. The social worker shares this information with investigators and continues to assess the child's safety."
+    }
+   ]
+  },
+  {
+   "id": "IIA-5",
+   "title": "Family dynamics and functioning",
+   "body": "\n## The family as a system\n**Family systems theory** sees the family as a unit where each member affects the others. A change in one person changes the whole system. Key ideas:\n- **Homeostasis:** families try to keep balance, even when the balance is unhealthy, so they may resist change.\n- **Boundaries** (Salvador Minuchin, structural family therapy): rules about who participates and how. **Enmeshed** families have diffuse boundaries (too close, little independence). **Disengaged** families have rigid boundaries (too distant, little support). Healthy families have **clear** boundaries.\n- **Subsystems:** parental, sibling, spousal. A healthy hierarchy has parents in charge.\n- **Triangulation** (Murray Bowen): two people in conflict pull a third person (often a child) into their relationship to reduce tension.\n- **Differentiation of self** (Bowen): the ability to keep one's own thinking and feelings while staying connected to family.\n- **Roles:** caretaker, scapegoat, peacemaker; **parentification** is when a child takes on adult responsibilities (caring for siblings or for a parent's emotions).\n- **Communication:** double-bind messages, open vs. closed communication. Virginia Satir described communication styles (placating, blaming, super-reasonable, irrelevant, congruent).\n\n## Family life cycle\nFamilies move through stages (Carter and McGoldrick): leaving home as a young adult, forming a couple, families with young children, families with adolescents, launching children, families in later life. Transitions between stages are common times of stress. (The guidebook's sample question asked to assess concerns \"relative to the stage in the family life cycle.\")\n\n## Family structures\nNuclear, single-parent, blended (stepfamilies), extended or multigenerational, same-sex parents, grandparents raising grandchildren, foster and adoptive families, chosen families. Do not assume one structure is the norm.\n\n## Effects on members\n- Conflict, divorce, illness, addiction, incarceration or a death affects every member.\n- Children in high-conflict families may act out, withdraw, or blame themselves.\n- Strengths: shared rituals, humor, extended family support, faith, flexibility (**family resilience**).\n\n## Assessment tools\n**Genograms** (three-generation family diagrams showing relationships, patterns of illness, addiction, conflict) and **ecomaps** (the family's connections to outside systems) are covered in IIB.\n\n## How this looks in practice\nA 12-year-old has begun failing classes. In a family meeting, the social worker notices that the parents argue constantly and the girl spends evenings calming her mother and caring for her younger brothers. The social worker sees parentification and triangulation, and works with the parents to take back adult roles.\n\n## Exam habits\n- Look at the **whole family**, not only the \"identified patient.\"\n- **Enmeshed** = too close; **disengaged** = too distant.\n- Life cycle transitions explain many presenting problems.\n\n## Reflect\nHow do Argentine family norms (for example, adult children living at home, close extended family) fit or challenge these US concepts?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Family members who are overly involved in each other's lives with little individual independence have boundaries described as:",
+     "o": [
+      "Enmeshed",
+      "Disengaged",
+      "Clear"
+     ],
+     "a": 0,
+     "why": "Enmeshed boundaries are diffuse; disengaged boundaries are rigid."
+    },
+    {
+     "lvl": "application",
+     "q": "Parents who are in conflict keep asking their teenage son to take sides and carry messages between them. This is an example of:",
+     "o": [
+      "Differentiation",
+      "Triangulation",
+      "Homeostasis"
+     ],
+     "a": 1,
+     "why": "Triangulation pulls a third person into a two-person conflict."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A family is referred because their 15-year-old daughter is skipping school. In the session, the parents describe her as \"the problem\" and do not want to discuss their own recent separation. What is the BEST approach?",
+     "o": [
+      "Focus only on the daughter's behavior, as the parents asked",
+      "Assess how the separation and family dynamics may be affecting the daughter",
+      "Refer the daughter to individual therapy"
+     ],
+     "a": 1,
+     "why": "Family systems thinking sees the daughter's behavior as connected to family changes. The social worker assesses the system, not only the identified patient."
+    }
+   ]
+  },
+  {
+   "id": "IIA-6",
+   "title": "Dynamics of interpersonal relationships and relationship development",
+   "body": "\n## Why relationships matter\nRelationships are a source of support and of stress. Social workers assess the quality of clients' relationships: with family, partners, friends, groups and helpers.\n\n## Attachment\n**Attachment theory** (John Bowlby, Mary Ainsworth) explains how early bonds with caregivers shape later relationships. Ainsworth's \"Strange Situation\" identified attachment styles in infants:\n- **Secure:** distressed when the caregiver leaves, comforted on return.\n- **Anxious-ambivalent (resistant):** very distressed, hard to comfort, clingy and angry.\n- **Avoidant:** little distress, avoids the caregiver on return.\n- **Disorganized** (Main and Solomon): confused, contradictory behavior; associated with abuse or frightening caregivers.\nIn adults, similar patterns appear in romantic relationships.\n\n## Couples\n- Relationship development stages are often described as attraction, building, commitment, and sometimes decline and ending.\n- **John Gottman's** research identified \"Four Horsemen\" that predict divorce: **criticism, contempt, defensiveness and stonewalling**. Contempt is the strongest predictor.\n- Healthy relationships: respect, trust, communication, conflict resolution, shared decisions, individual space.\n- **Intimate partner violence** is a pattern of power and control (see IIA-4, IIA-12).\n\n## Diverse relationship forms\nRelationships include married and unmarried couples, same-sex couples, long-distance and transnational relationships, and **consensual non-monogamy**, including **polyamory** (having more than one intimate relationship at a time, with the knowledge and consent of everyone involved). Social workers do not judge relationship structures; they assess consent, safety, communication and the client's goals.\n\n## Groups\nGroups develop in stages. Tuckman's model: **forming** (orientation, politeness), **storming** (conflict, testing the leader), **norming** (cohesion, rules), **performing** (work), **adjourning** (ending). Group dynamics include roles, norms, cohesion and subgroups. (Group work techniques are in IIIB.)\n\n## Social support and networks\nStrong networks protect health. Isolation and loneliness are risk factors for depression, poor health and early death, especially in older adults.\n\n## How this looks in practice\nA client in a polyamorous relationship seeks help because of jealousy and conflict about time. The social worker does not suggest the structure is the problem; she helps the client identify needs, agreements and communication patterns, as she would with any couple.\n\n## Exam habits\n- Know the attachment styles and Tuckman's stages in order.\n- Gottman's Four Horsemen: criticism, contempt, defensiveness, stonewalling.\n- Respect relationship diversity; focus on consent, safety and the client's goals.\n\n## Reflect\nWhich of Tuckman's stages have you seen in groups you led? How did you handle the storming stage?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In Tuckman's model, the stage of group development marked by conflict and challenges to the leader is:",
+     "o": [
+      "Forming",
+      "Storming",
+      "Norming"
+     ],
+     "a": 1,
+     "why": "Storming involves conflict and testing; norming follows with cohesion."
+    },
+    {
+     "lvl": "application",
+     "q": "A toddler in foster care barely reacts when her caseworker leaves and avoids her when she returns. This pattern is MOST consistent with:",
+     "o": [
+      "Secure attachment",
+      "Avoidant attachment",
+      "Typical separation anxiety"
+     ],
+     "a": 1,
+     "why": "Little distress at separation and avoidance at reunion suggest avoidant attachment."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A couple comes for help. During the session, one partner rolls his eyes and mocks the other's feelings repeatedly. According to Gottman's research, which behavior should the social worker be MOST concerned about?",
+     "o": [
+      "Defensiveness",
+      "Contempt",
+      "Stonewalling"
+     ],
+     "a": 1,
+     "why": "Mocking and eye-rolling are contempt, which Gottman found to be the strongest predictor of divorce."
+    }
+   ]
+  },
+  {
+   "id": "IIA-7",
+   "title": "Indicators of mental and emotional illness throughout the lifespan",
+   "body": "\n## The social worker's role\nBachelors social workers do not diagnose, but they must **recognize signs**, ask good questions, assess risk and refer to clinical professionals. The DSM-5-TR (American Psychiatric Association, 2022) is the US reference for mental disorders.\n\n## Common conditions and signs\n- **Major depressive disorder:** at least **2 weeks** of depressed mood or loss of interest, with other symptoms (sleep or appetite changes, fatigue, worthlessness, poor concentration, thoughts of death), 5 of 9 in total.\n- **Persistent depressive disorder (dysthymia):** milder depression lasting 2 years or more (1 year in children).\n- **Bipolar disorder:** episodes of **mania** (elevated or irritable mood, less need for sleep, racing thoughts, risky behavior, at least 1 week) or hypomania, usually with depressive episodes.\n- **Anxiety disorders:** generalized anxiety (excessive worry for 6 months), panic disorder (sudden panic attacks), phobias, social anxiety.\n- **PTSD:** after trauma, more than 1 month of intrusion, avoidance, negative mood changes, hyperarousal.\n- **Schizophrenia:** **positive symptoms** (hallucinations, delusions, disorganized speech) and **negative symptoms** (flat affect, lack of motivation, social withdrawal), lasting 6 months or more.\n- **Obsessive-compulsive disorder:** obsessions (unwanted thoughts) and compulsions (repeated behaviors to reduce anxiety).\n- **Personality disorders:** long-lasting patterns, such as borderline personality disorder (unstable relationships, fear of abandonment, self-harm).\n\n## Across the lifespan\n- **Children:** depression may show as **irritability**, stomachaches, school refusal. ADHD (inattention, hyperactivity, impulsivity, signs before age 12 in two settings), autism spectrum disorder (social communication differences, restricted interests, signs in early childhood), oppositional defiant and conduct disorders.\n- **Adolescents:** many disorders begin in the teens (depression, eating disorders, early psychosis). Watch for withdrawal, sudden drop in grades, self-harm, substance use. Suicide is a leading cause of death for youth.\n- **Adults:** stress-related conditions, perinatal depression (during or after pregnancy), substance use.\n- **Older adults:** depression is common but often missed; it can look like memory problems (\"pseudodementia\"). Distinguish **delirium** (sudden onset, fluctuating, often due to infection or medication, a medical emergency) from **dementia** (gradual decline). Older white men have the highest suicide rates.\n\n## Warning signs of suicide\nTalking about wanting to die, hopelessness, giving away belongings, withdrawing, increased substance use, getting means (pills, a gun), saying goodbye, sudden calm after depression. **Ask directly** about suicide; asking does not increase risk.\n\n## How this looks in practice\nAn 80-year-old client becomes confused over two days and does not recognize her daughter. The social worker recognizes possible delirium and makes sure she gets an urgent medical evaluation, rather than assuming it is dementia.\n\n## Exam habits\n- Sudden confusion in an older adult = **delirium** until proven otherwise: refer medically.\n- In children, depression may look like irritability.\n- Ask directly about suicide.\n\n## Reflect\nHow was mental illness talked about in your community in Argentina? What stigma might Latino clients in Texas feel?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Hallucinations and delusions in schizophrenia are called:",
+     "o": [
+      "Negative symptoms",
+      "Positive symptoms",
+      "Mood symptoms"
+     ],
+     "a": 1,
+     "why": "Positive symptoms are added experiences (hallucinations, delusions); negative symptoms are losses (flat affect, low motivation)."
+    },
+    {
+     "lvl": "application",
+     "q": "A previously alert 78-year-old man in a nursing home suddenly becomes confused and agitated over one day. What should the social worker do FIRST?",
+     "o": [
+      "Note that dementia is progressing",
+      "Alert the medical staff for an urgent evaluation",
+      "Ask the family to visit more often"
+     ],
+     "a": 1,
+     "why": "Sudden confusion suggests delirium, often caused by infection or medication, which needs prompt medical attention."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 9-year-old has been irritable, has stomachaches before school and no longer wants to play soccer, for about a month. His parents think he is \"just being difficult.\" What should the social worker consider FIRST?",
+     "o": [
+      "Oppositional defiant disorder",
+      "Depression or anxiety, and assess further",
+      "Normal behavior for his age"
+     ],
+     "a": 1,
+     "why": "Irritability, physical complaints and loss of interest can be how depression or anxiety appear in children. The social worker assesses further and refers as needed."
+    }
+   ]
+  },
+  {
+   "id": "IIA-8",
+   "title": "Impact of out-of-home placement",
+   "body": "\n## Types of placement\n**Out-of-home placement** means living away from one's home or family, by choice or not:\n- **Hospitalization** (medical or psychiatric)\n- **Foster care**: family foster homes, **kinship care** (with relatives, usually preferred), therapeutic foster care\n- **Residential care**: group homes, residential treatment centers, nursing homes, assisted living\n- **Criminal justice system**: juvenile detention, jail, prison\n\n## Impact on children in foster care\n- **Separation and loss**: grief, confusion, guilt, loyalty conflicts between birth and foster families.\n- **Attachment disruption**: especially with multiple placements. Each move adds harm.\n- **Trauma**: from the maltreatment that led to removal and from removal itself.\n- **Education**: school changes, lost credits, lower graduation rates.\n- **Identity**: questions about culture, race and belonging, especially in transracial placements.\n- **Aging out**: youth who leave care at 18 without a family face higher risk of homelessness, unemployment, early parenthood and incarceration. Texas offers **extended foster care** up to age 21 and transition services.\n- Protective factors: kinship placement, placement stability, keeping siblings together, contact with birth family when safe, a supportive adult.\n\n## Impact of hospitalization and residential care\n- Loss of independence, routine and privacy; fear; institutionalization (dependence on the institution).\n- Older adults moving to nursing homes may grieve the loss of home and control; involving them in decisions and keeping personal belongings helps.\n- Psychiatric hospitalization can bring stigma and disrupt work and relationships; discharge planning is key (IIIB).\n\n## Impact of incarceration\n- On the person: loss of freedom, exposure to violence, mental health problems, barriers after release (employment, housing, voting in some states).\n- On families: financial loss, stigma, children's grief and behavior problems (incarceration of a parent is an ACE), caregiving by grandparents.\n- US incarceration rates are among the highest in the world and fall unequally on Black and Latino communities.\n\n## Practice principles\n- Prepare people for placement when possible; explain what will happen.\n- Maintain connections: siblings, family visits, cultural community, school.\n- Use the **least restrictive** placement that meets safety needs.\n- Plan for transitions home or to the next setting from the start.\n\n## How this looks in practice\nA 13-year-old placed in a group home after his fourth foster placement is angry and refuses to unpack. The social worker understands this as a protective response to repeated loss, focuses on building trust, arranges a visit with his sister, and advocates for a stable long-term placement.\n\n## Exam habits\n- Kinship care is generally preferred.\n- Multiple placements increase harm: **stability** matters.\n- Keep siblings together and maintain family and cultural ties when safe.\n\n## Reflect\nHow does the US foster care system compare with the \"hogares\" or institutional care you knew in Argentina?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Placement of a child with relatives or close family friends is called:",
+     "o": [
+      "Kinship care",
+      "Residential treatment",
+      "Respite care"
+     ],
+     "a": 0,
+     "why": "Kinship care is placement with relatives or fictive kin and is generally preferred."
+    },
+    {
+     "lvl": "application",
+     "q": "A 7-year-old in foster care cries after each visit with her mother and has trouble sleeping. The foster parent asks to stop visits. What should the social worker do?",
+     "o": [
+      "Stop visits to reduce her distress",
+      "Explain that distress after visits is common and work on support around visits",
+      "Move the child to a new foster home"
+     ],
+     "a": 1,
+     "why": "Grief after visits is a normal response to separation. Visits support attachment and reunification; the worker helps the child and foster parent cope."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 17-year-old in foster care will turn 18 in six months. He says he wants to \"get out of the system\" as soon as possible. What is the BEST action?",
+     "o": [
+      "Accept his decision and plan for discharge at 18",
+      "Explore his goals and explain transition services and extended foster care options so he can make an informed choice",
+      "Tell him he must stay in care until 21"
+     ],
+     "a": 1,
+     "why": "Youth aging out face high risks. The social worker respects his self-determination while making sure he understands options like extended care and transition support."
+    }
+   ]
+  },
+  {
+   "id": "IIA-9",
+   "title": "Out-of-home displacement: homelessness, immigration and refugee status",
+   "body": "\n## Displacement\n**Displacement** is losing one's home or community because of circumstances: eviction, disaster, violence, persecution, migration. It disrupts routines, relationships, identity and access to services.\n\n## Homelessness\n- The **HUD** (Department of Housing and Urban Development) definition includes people living in shelters, cars, streets or places not meant for housing, and people about to lose housing. **McKinney-Vento** uses a broader definition for children and youth, including **doubled up** (staying with others because of loss of housing) and motels.\n- **Chronic homelessness**: a person with a disability who has been homeless for a year or more, or repeatedly.\n- Causes: lack of affordable housing (the main structural cause), poverty, eviction, domestic violence, mental illness, substance use, leaving foster care or prison, family rejection of LGBTQ+ youth.\n- Impact: health problems, violence, trauma, school disruption, stigma, difficulty keeping jobs and documents.\n- Approaches: **Housing First** (permanent housing without preconditions such as sobriety, with voluntary support services), rapid rehousing, permanent supportive housing, coordinated entry systems.\n\n## Displacement through immigration and refugee status\n- Refugees and asylum seekers often experience **multiple losses**: home, family, language, profession, status.\n- **Pre-migration** trauma (war, persecution), **migration** trauma (dangerous journeys, detention, family separation), **post-migration** stress (poverty, discrimination, legal uncertainty, isolation).\n- Detention and family separation at the border cause severe stress in children.\n- Professionals may lose their status (doctors, social workers who cannot practice without US credentials).\n- Strengths: resilience, faith, community networks, hope for the future.\n\n## Disaster displacement\nHurricanes, floods, wildfires and storms (in Texas: Hurricane Harvey in 2017, Winter Storm Uri in 2021) displace families temporarily or permanently. Low-income families recover more slowly.\n\n## Assessment tips\n- Ask where the person slept last night and where they will sleep tonight.\n- Ask about documents (ID, birth certificates) and help replace them.\n- Assess health, safety, trauma, children's school enrollment and connections.\n- Respect dignity: avoid labels like \"the homeless\"; say \"people experiencing homelessness.\"\n\n## How this looks in practice\nA family from Venezuela seeking asylum is living in a crowded apartment with two other families. The children have not enrolled in school. The social worker explains their right to attend school under McKinney-Vento, helps enroll them, connects the parents with legal aid and a community organization, and assesses for trauma from the journey.\n\n## Exam habits\n- Doubled-up children count as homeless under McKinney-Vento.\n- Housing First: housing **without preconditions**.\n- Displaced people carry losses and trauma at several stages.\n\n## Reflect\nYour own migration involved losses too. Which of them could help you connect with displaced clients, and what should you keep separate?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A housing approach that provides permanent housing without requiring sobriety or treatment first is called:",
+     "o": [
+      "Housing First",
+      "Transitional housing",
+      "Coordinated entry"
+     ],
+     "a": 0,
+     "why": "Housing First offers housing without preconditions, with voluntary services."
+    },
+    {
+     "lvl": "application",
+     "q": "A family has been staying in a friend's living room since their eviction. Under McKinney-Vento, their school-age children are:",
+     "o": [
+      "Not homeless, because they have a roof",
+      "Considered homeless and entitled to school stability services",
+      "Required to enroll in a new district"
+     ],
+     "a": 1,
+     "why": "McKinney-Vento includes children who are doubled up due to loss of housing."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A man who has been homeless for three years has schizophrenia and drinks daily. He says he would accept an apartment but refuses treatment. What is the BEST approach?",
+     "o": [
+      "Require him to enter treatment before housing",
+      "Help him access permanent supportive housing and offer voluntary services",
+      "Wait until he is ready for treatment"
+     ],
+     "a": 1,
+     "why": "Housing First research shows housing stability improves with immediate housing and voluntary support. Requiring treatment first often keeps people homeless."
+    }
+   ]
+  },
+  {
+   "id": "IIA-10",
+   "title": "Co-occurring disorders and conditions",
+   "body": "\n## What co-occurring means\n**Co-occurring disorders** (older terms: dual diagnosis, comorbidity) means a person has **two or more conditions at the same time**, most often a **mental health disorder and a substance use disorder**. It can also include medical conditions (diabetes, chronic pain, HIV) or developmental disabilities with mental illness.\n\n## How common it is\nCo-occurring disorders are common. About half of people with a serious mental illness will also have a substance use disorder in their lifetime, and many people in addiction treatment have mental health conditions such as depression, anxiety, PTSD or bipolar disorder.\n\n## Why they occur together\n- **Self-medication:** using alcohol or drugs to cope with symptoms (anxiety, trauma memories, voices).\n- **Substances cause or worsen symptoms:** stimulants can trigger psychosis; alcohol worsens depression.\n- **Shared risk factors:** genetics, trauma, poverty, stress.\n- Mental illness can lower judgment and increase risky use.\n\n## Impact\n- More severe symptoms, more hospitalizations, higher risk of suicide, homelessness, incarceration, infections and violence.\n- Harder to diagnose: substance effects can look like mental illness and the reverse. Assessment often needs time without substances.\n- People may be turned away by programs that treat only one condition (\"go get sober first,\" \"we don't treat mental illness here\").\n\n## Best practice: integrated treatment\n- **Integrated treatment** addresses both conditions at the same time, by the same team or coordinated teams. It works better than **sequential** (one after the other) or **parallel** (separate programs without coordination) treatment.\n- \"No wrong door\": any service point should screen and help, not refuse.\n- Use motivational approaches, harm reduction (IIIB), medication when needed, case management for housing and benefits.\n\n## Medical co-occurring conditions\nChronic pain and opioid use, diabetes and depression, HIV and substance use, traumatic brain injury and behavior changes. Coordination with medical providers is key.\n\n## How this looks in practice\nA veteran with PTSD drinks heavily to sleep. A program tells him to stop drinking before they treat his PTSD; another says he must treat the PTSD first. The social worker advocates for an integrated program where both are treated together and coordinates with the VA.\n\n## Exam habits\n- **Integrated** treatment is the best practice.\n- Self-medication explains many co-occurring patterns.\n- Screen for substance use in mental health settings and for mental illness in substance use settings.\n\n## Reflect\nHow were mental health and addiction services organized in Argentina? Were they integrated or separate?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Treating a client's mental illness and substance use disorder at the same time, by one coordinated team, is called:",
+     "o": [
+      "Sequential treatment",
+      "Integrated treatment",
+      "Parallel treatment"
+     ],
+     "a": 1,
+     "why": "Integrated treatment is the recommended approach for co-occurring disorders."
+    },
+    {
+     "lvl": "application",
+     "q": "A client with social anxiety says she drinks before every social event \"so I can talk to people.\" This pattern is BEST described as:",
+     "o": [
+      "Self-medication",
+      "Tolerance",
+      "Withdrawal"
+     ],
+     "a": 0,
+     "why": "Using a substance to manage symptoms of a mental health condition is self-medication."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client with bipolar disorder and cocaine use is told by a mental health clinic to complete addiction treatment before they will see him. What should the social worker do?",
+     "o": [
+      "Refer him to addiction treatment and wait",
+      "Advocate for or connect him with integrated co-occurring treatment",
+      "Tell him to stop using cocaine on his own"
+     ],
+     "a": 1,
+     "why": "Requiring sequential treatment often leaves clients without care. Integrated treatment is best practice; the worker advocates for it."
+    }
+   ]
+  },
+  {
+   "id": "IIA-11",
+   "title": "Factors influencing self-image and body image",
+   "body": "\n## Self-image and body image\n- **Self-image (self-concept):** how a person sees themselves: abilities, worth, identity.\n- **Self-esteem:** how a person feels about that self-image.\n- **Body image:** a person's perceptions, thoughts and feelings about their body.\n\n## Factors that shape them (from the outline)\n- **Culture:** beauty standards differ by culture and change over time. Media, advertising and social media spread narrow ideals (thinness for women, muscularity for men). Some cultures value larger bodies.\n- **Race and ethnicity:** colorism, hair discrimination, Eurocentric beauty standards; also strong positive identity can protect.\n- **Religion and spirituality:** views on modesty, the body and food; faith can support self-worth.\n- **Age:** puberty brings rapid change and comparison; aging brings changes in appearance and ability.\n- **Ability and disability:** stigma, visible differences, changes after injury or illness.\n- **Trauma:** sexual abuse and other trauma can lead to shame, body disconnection, self-harm or eating problems.\n- **Gender and gender identity:** gender roles shape expectations; transgender people may experience **gender dysphoria** (distress when body and gender identity do not match). Gender-affirming support improves well-being.\n- **Sexuality:** sexual minority men have higher rates of body dissatisfaction and eating disorders.\n- **Size:** weight stigma and discrimination are common and harmful.\n\n## Eating disorders\n- **Anorexia nervosa:** restriction leading to low body weight, intense fear of gaining weight, distorted body image. Has the **highest death rate** of any mental disorder.\n- **Bulimia nervosa:** binge eating followed by compensating (vomiting, laxatives, exercise), at least weekly for 3 months; weight is often normal. Signs: dental erosion, calluses on knuckles, trips to the bathroom after meals.\n- **Binge-eating disorder:** recurrent binges without compensating behaviors; the most common eating disorder.\n- **Avoidant/restrictive food intake disorder (ARFID):** restricted eating without body-image concerns.\n- **Muscle dysmorphia:** belief that one's body is too small; more common in men.\n\n## Practice principles\n- Ask about body image and eating with the same respect as other topics.\n- Avoid weight-based comments; focus on health behaviors and function.\n- Explore cultural meanings of body and food.\n- Eating disorders need medical evaluation: refer quickly when there are signs of serious restriction or purging.\n\n## How this looks in practice\nA 15-year-old dancer has lost a lot of weight, wears baggy clothes and says she is \"fat.\" The school social worker talks with her privately, contacts her parents as needed for safety, and refers her for a medical and eating disorder assessment.\n\n## Exam habits\n- Anorexia: low weight; bulimia: often normal weight with binge-purge; binge-eating disorder: most common.\n- Many factors shape body image; ask about culture and trauma.\n- Medical evaluation is urgent when eating disorders are suspected.\n\n## Reflect\nWhat beauty standards did you grow up with in Argentina? How might US media affect teenage clients?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which eating disorder has the highest mortality rate?",
+     "o": [
+      "Bulimia nervosa",
+      "Anorexia nervosa",
+      "Binge-eating disorder"
+     ],
+     "a": 1,
+     "why": "Anorexia nervosa has the highest death rate of any mental disorder."
+    },
+    {
+     "lvl": "application",
+     "q": "A teenager of normal weight has eroded tooth enamel and goes to the bathroom right after every meal. This is MOST consistent with:",
+     "o": [
+      "Anorexia nervosa",
+      "Bulimia nervosa",
+      "Muscle dysmorphia"
+     ],
+     "a": 1,
+     "why": "Dental erosion and bathroom trips after meals suggest purging; people with bulimia are often of normal weight."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A transgender teen says he hates his body and has started binding his chest for many hours a day. He feels depressed. What is the MOST appropriate response?",
+     "o": [
+      "Tell him he will feel better if he accepts his body",
+      "Affirm his identity, assess his mood and safety, and connect him with gender-affirming supports",
+      "Refer his parents to conversion therapy resources"
+     ],
+     "a": 1,
+     "why": "Gender dysphoria and depression call for affirming support and safety assessment. Conversion therapy is harmful and opposed by NASW."
+    }
+   ]
+  },
+  {
+   "id": "IIA-12",
+   "title": "Characteristics of perpetrators of abuse, neglect and exploitation",
+   "body": "\n## Why know this\nRecognizing patterns helps social workers assess risk and protect victims. But no single profile predicts abuse; these are **risk factors**, not proof.\n\n## Child maltreatment\n- Most perpetrators are **parents** (about three-quarters), followed by other relatives and partners of parents.\n- Risk factors: substance use, mental illness, domestic violence in the home, history of being abused, young parental age, social isolation, poverty and stress, unrealistic expectations of children, lack of parenting knowledge, a non-biological partner in the home.\n\n## Child sexual abuse\n- Most perpetrators are **known to the child** (family members, family friends, coaches, older youth); strangers are a small minority.\n- Most are male, but women also abuse.\n- **Grooming:** building trust with the child and family, special attention and gifts, gradually testing boundaries, creating secrets, isolating the child.\n- Some perpetrators are adolescents; juvenile offenders respond well to treatment.\n\n## Intimate partner violence\n- Central dynamic: **power and control**. The **Duluth Power and Control Wheel** lists tactics: intimidation, emotional abuse, isolation, minimizing and blaming, using children, economic abuse, male privilege, coercion and threats.\n- Common traits: jealousy and possessiveness, controlling money and contacts, blaming the victim, charm in public, quick involvement, history of violence, witnessing abuse as a child.\n- The most dangerous time for a victim is often when **leaving** the relationship. Risk factors for lethality: access to a gun, prior strangulation, threats to kill, escalation, recent separation.\n\n## Elder abuse and exploitation\n- Perpetrators are most often **family members** (adult children, spouses) and paid caregivers.\n- Risk factors: caregiver substance use or mental illness, **financial dependence on the older person**, caregiver stress and isolation, history of family violence.\n\n## Exploitation and trafficking\nTraffickers and exploiters use **force, fraud or coercion**, often target vulnerable people (runaways, foster youth, immigrants), and may be partners, family members or employers.\n\n## Practice principles\n- Focus on **behavior and risk**, not stereotypes.\n- Assess for lethality in domestic violence.\n- Work with perpetrators only within appropriate programs (batterer intervention programs); couples counseling is generally **not** recommended when there is ongoing domestic violence.\n- Victim safety comes first.\n\n## How this looks in practice\nA woman says her husband checks her phone, controls all the money and will not let her see her sister. He has never hit her. The social worker recognizes coercive control, explains that abuse is not only physical, and helps her make a safety plan.\n\n## Exam habits\n- Most child sexual abuse is by someone **known** to the child.\n- Leaving is often the most dangerous time.\n- Couples counseling is not appropriate with active domestic violence.\n\n## Reflect\nHow was domestic violence (\"violencia de género\") addressed in Argentina? Which tactics on the Power and Control Wheel sound familiar?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Perpetrators of child sexual abuse are MOST often:",
+     "o": [
+      "Strangers",
+      "People known to the child",
+      "Other children under 10"
+     ],
+     "a": 1,
+     "why": "Most child sexual abuse is committed by someone the child knows."
+    },
+    {
+     "lvl": "application",
+     "q": "A client's boyfriend controls her money, monitors her phone and has isolated her from friends. He has not been physically violent. This is BEST described as:",
+     "o": [
+      "A normal relationship conflict",
+      "Coercive control, a form of intimate partner abuse",
+      "Codependency"
+     ],
+     "a": 1,
+     "why": "Economic abuse, monitoring and isolation are tactics of power and control, even without physical violence."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A woman experiencing domestic violence asks the social worker for couples counseling with her husband so \"he can learn to control his anger.\" What is the BEST response?",
+     "o": [
+      "Schedule couples counseling right away",
+      "Explain that couples counseling is not recommended while there is abuse, and focus on her safety and individual support",
+      "Refuse to help unless she leaves him"
+     ],
+     "a": 1,
+     "why": "Couples counseling can increase danger and implies shared responsibility. The worker prioritizes her safety and options, and respects her choices."
+    }
+   ]
+  },
+  {
+   "id": "IIA-13",
+   "title": "Impact of caregiving on families",
+   "body": "\n## Who caregivers are\nMillions of Americans provide unpaid care to a family member with illness, disability or aging needs. Caregivers include spouses, adult children (often daughters), parents of children with disabilities, **grandparents raising grandchildren** (kinship caregivers), and young people caring for parents or siblings. The **sandwich generation** cares for children and aging parents at the same time.\n\n## Impact on caregivers\n- **Caregiver burden (strain):** physical, emotional, social and financial stress of caregiving.\n- **Health:** exhaustion, sleep problems, depression, anxiety, neglect of their own medical care.\n- **Work and money:** reduced hours, lost jobs, out-of-pocket costs. The **Family and Medical Leave Act (FMLA)** gives eligible employees up to **12 weeks of unpaid, job-protected leave** per year to care for a family member with a serious health condition.\n- **Relationships:** conflict among siblings about who helps, strain on marriages, isolation from friends.\n- **Grief:** anticipatory grief and \"ambiguous loss\" (the person is present but changed, as in dementia).\n- **Positive effects:** meaning, closeness, pride, personal growth.\n\n## Impact on the family system\n- Roles change (a child becomes the parent's caregiver; a spouse becomes a nurse).\n- Other children may feel neglected when a sibling has a disability.\n- Cultural values (filial duty, familismo) may make outside help feel like failure.\n- Risk of elder abuse or neglect increases when caregivers are overwhelmed, isolated or financially dependent.\n\n## Supports\n- **Respite care:** short-term relief for caregivers (in-home, adult day programs, short stays).\n- Caregiver support groups and education (for example, about dementia).\n- Area Agencies on Aging and the **National Family Caregiver Support Program** (Older Americans Act).\n- Home health and personal care services through Medicaid waivers.\n- Help with planning: advance directives, powers of attorney, long-term care options.\n\n## Assessment tips\n- Assess the **caregiver** as well as the care recipient: health, stress, supports, finances, knowledge, cultural expectations.\n- Ask directly: \"How are *you* doing?\"\n- Watch for signs of burnout and risk of neglect.\n\n## How this looks in practice\nA 55-year-old woman caring for her mother with Alzheimer's is exhausted, has stopped seeing friends and cries during the visit. The social worker validates her stress, explores her mother's eligibility for adult day care, refers her to a caregiver support group, and helps her plan respite one weekend a month.\n\n## Exam habits\n- **Respite** = relief for the caregiver.\n- Assess the caregiver's own needs.\n- Caregiver stress is a risk factor for elder abuse.\n\n## Reflect\nIn Argentine and Latino families, who usually takes on caregiving? How would you offer outside help respectfully?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Short-term care that gives family caregivers a break is called:",
+     "o": [
+      "Respite care",
+      "Hospice care",
+      "Kinship care"
+     ],
+     "a": 0,
+     "why": "Respite care provides temporary relief for caregivers."
+    },
+    {
+     "lvl": "application",
+     "q": "A man caring for his wife with advanced Parkinson's disease says he has not slept a full night in months and is \"losing patience\" with her. What should the social worker do FIRST?",
+     "o": [
+      "Tell him to place his wife in a nursing home",
+      "Assess his stress and her safety, and explore respite and support options",
+      "Report him for elder abuse"
+     ],
+     "a": 1,
+     "why": "Caregiver strain is a risk factor. The social worker assesses both people and offers support. A report is needed only if there is reasonable suspicion of abuse or neglect."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A Mexican American daughter caring for her father with dementia refuses adult day care because \"family takes care of family.\" She is exhausted. What is the BEST approach?",
+     "o": [
+      "Insist that she use adult day care for her health",
+      "Respect her values and explore forms of support that fit them, such as family meetings to share care or in-home help",
+      "Close the case since she refused services"
+     ],
+     "a": 1,
+     "why": "Culturally responsive practice adapts support to the family's values (familismo). Insisting ignores her beliefs; closing the case leaves her without help."
+    }
+   ]
+  },
+  {
+   "id": "IIA-14",
+   "title": "Exploitation across the lifespan",
+   "body": "\n## Exploitation at every age\nExploitation means taking unfair advantage of someone for money, labor, sex or control. It happens at all ages, and vulnerability changes across the lifespan. (Cultural and immigration aspects were covered in IC-6.)\n\n## Children\n- **Commercial sexual exploitation of children (CSEC):** any commercial sex involving a minor is trafficking. High-risk groups: youth in foster care, runaways and homeless youth, LGBTQ+ youth, youth with a history of sexual abuse.\n- **Online exploitation:** grooming through social media and games; **sextortion** (threatening to share sexual images unless the child sends more or pays).\n- **Child labor** exploitation in agriculture or family businesses beyond legal limits.\n\n## Adolescents and young adults\n- Trafficking through \"boyfriend\" grooming (the \"Romeo pimp\" pattern): affection, gifts, then pressure.\n- Labor exploitation of young workers, unpaid internships abused, debt bondage.\n\n## Adults\n- **Economic abuse** in intimate relationships: controlling money, ruining credit, preventing work.\n- **Labor trafficking and wage theft**, especially for immigrant workers.\n- **Exploitation of people with disabilities**: misuse of benefits, forced labor, sexual exploitation.\n- **Immigration-related exploitation**: fake lawyers (\"notarios\"), threats to report status.\n\n## Older adults\n- **Financial exploitation** is one of the most common forms of elder abuse: theft by family or caregivers, misuse of power of attorney, pressure to change wills, romance scams, phone and internet scams (fake grandchildren in trouble, fake government agents, lottery scams).\n- Warning signs: unusual bank withdrawals, new \"best friends,\" missing belongings, unpaid bills despite enough income, sudden changes in legal documents, confusion about finances.\n- Report to **Adult Protective Services**; also involve banks and law enforcement when appropriate.\n\n## Indicators across ages\n- Someone else controls money, documents or communication.\n- Fear, secrecy, scripted answers.\n- Sudden changes in lifestyle, gifts or money.\n- Isolation from family and friends.\n\n## Practice principles\n- Screen for exploitation in assessments with vulnerable clients.\n- Speak with the person alone.\n- Respect adults' decisions when they have capacity, while offering information, safety planning and reporting where the law requires (abuse of older or disabled adults, all minors).\n- Prevention: education about scams, online safety for youth, financial safeguards (representative payees, trusted contacts at banks).\n\n## How this looks in practice\nAn 82-year-old widow tells her social worker that a man she met online needs money to fly to visit her. She has sent $8,000. The social worker explains romance scams gently, helps her contact her bank, encourages her to stop sending money, and reports suspected exploitation to Adult Protective Services.\n\n## Exam habits\n- Financial exploitation of older adults is reportable.\n- Minors in commercial sex = trafficking.\n- Speak to the possible victim alone.\n\n## Reflect\nWhat scams target older adults in Argentina? Are they similar to those in the US?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Threatening to share a young person's sexual images unless they send more images or money is called:",
+     "o": [
+      "Sextortion",
+      "Grooming",
+      "Cyberbullying"
+     ],
+     "a": 0,
+     "why": "Sextortion is a form of online sexual exploitation."
+    },
+    {
+     "lvl": "application",
+     "q": "An older client's bank statements show large withdrawals by her grandson, who manages her money. She seems confused about where the money went. What should the social worker do?",
+     "o": [
+      "Ask the grandson to explain at the next visit",
+      "Report suspected financial exploitation to Adult Protective Services",
+      "Tell her to change banks"
+     ],
+     "a": 1,
+     "why": "These are signs of financial exploitation of an older adult, which must be reported."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 14-year-old girl in foster care has a 22-year-old \"boyfriend\" who bought her a phone and asks her to meet his friends. She says she loves him and is fine. What is the BEST response?",
+     "o": [
+      "Respect her choice because she says she is fine",
+      "Recognize signs of grooming for exploitation, ensure her safety and make the required reports",
+      "Wait to see if anything happens"
+     ],
+     "a": 1,
+     "why": "Age difference, gifts and introductions to friends are classic grooming signs. A minor cannot consent; the worker acts to protect her and reports."
+    }
+   ]
+  },
+  {
+   "id": "IIA-15",
+   "title": "The biopsychosocial assessment",
+   "body": "\n## What it is\nThe **biopsychosocial assessment** is the foundation of social work assessment. It looks at the person **in their environment** (person-in-environment perspective) across three, often four, dimensions. George Engel proposed the biopsychosocial model in medicine (1977); social work adds the environment, strengths and often spirituality (biopsychosocial-spiritual).\n\n## Components\n**Biological**\n- Physical health, illnesses, disabilities, medications, sleep, appetite, pain\n- Substance use\n- Developmental history, family medical history\n\n**Psychological**\n- Mood, emotions, thinking, memory, behavior\n- Mental health history, past treatment, risk of harm to self or others\n- Coping skills, self-esteem, trauma history, mental status (IIB)\n\n**Social**\n- Family composition and relationships, social supports\n- Culture, language, immigration\n- Education, employment, income, housing, transportation\n- Legal issues, community involvement\n- Strengths and resources\n\n**Spiritual** (often included)\n- Religious or spiritual beliefs and practices, meaning and hope, faith community\n\n## Process\n1. **Presenting problem:** in the client's own words; why now?\n2. Gather history across the domains, using interview, observation, records and collateral contacts (with consent).\n3. Identify **strengths**, resources and barriers.\n4. Write an **assessment summary**: how factors interact to explain the situation.\n5. Move to goals and a plan with the client (IIC).\n\n## Principles\n- Assessment is **ongoing**, not a one-time form.\n- **Collaborative**: the client is the expert on their life.\n- **Culturally responsive**: ask what the problem means to the client.\n- **Strengths-based**: always include strengths.\n- Assess **safety** early (suicide, violence, abuse).\n- Gather only information that is needed.\n\n## Related tools (more in IIB)\nGenogram, ecomap, mental status exam, standardized screening tools (PHQ-9 for depression, GAD-7 for anxiety, AUDIT for alcohol).\n\n## How this looks in practice\nA 45-year-old man is referred for \"anger problems\" at work. In the biopsychosocial assessment, the social worker learns he has untreated diabetes (bio), poor sleep and grief after his father's death (psycho), and financial stress from his wife's job loss (social). The summary links these factors; the plan addresses health care, grief and finances, not only anger.\n\n## Exam habits\n- Biopsychosocial = bio + psycho + social (+ spiritual).\n- **Start with the presenting problem**, assess safety early.\n- An assessment should always include strengths.\n\n## Reflect\nHow did assessments in your past jobs compare with this model? Which domain was most often missing?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The perspective that sees clients in the context of their environment, central to the biopsychosocial assessment, is called:",
+     "o": [
+      "Person-in-environment",
+      "Medical model",
+      "Psychoanalytic model"
+     ],
+     "a": 0,
+     "why": "The person-in-environment perspective is core to social work assessment."
+    },
+    {
+     "lvl": "application",
+     "q": "During a biopsychosocial assessment, a client mentions he has had headaches and dizziness for weeks. Which domain does this belong to, and what should the social worker do?",
+     "o": [
+      "Social; refer to a support group",
+      "Biological; encourage a medical evaluation",
+      "Psychological; begin counseling for stress"
+     ],
+     "a": 1,
+     "why": "Physical symptoms are part of the biological domain and need medical evaluation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker completing an intake assessment learns early on that the client has thought about suicide in the last week. The intake form has many more sections. What should the social worker do FIRST?",
+     "o": [
+      "Finish the intake form in order",
+      "Assess the suicide risk before continuing",
+      "Make a note for the clinical team to review next week"
+     ],
+     "a": 1,
+     "why": "Safety comes first. Assessment is flexible; risk must be assessed right away."
+    }
+   ]
+  },
+  {
+   "id": "IIA-16",
+   "title": "Effects of physical and mental ability throughout the lifespan",
+   "body": "\n## Models of disability\n- **Medical model:** disability is a problem in the individual to be treated or cured.\n- **Social model:** disability results from barriers in society (stairs, attitudes, policies), not only from impairment. Social work favors the social model and empowerment.\n- The **independent living movement** and disability rights movement: \"Nothing about us without us.\"\n- **Ableism:** discrimination or prejudice against people with disabilities.\n\n## Types of ability differences\n- **Physical:** mobility, vision, hearing, chronic illness, pain.\n- **Intellectual disability:** significant limits in intellectual functioning (often an IQ of about 70 or below) **and** in adaptive functioning (daily living skills), beginning in the developmental period.\n- **Developmental disabilities:** a broader term (autism, cerebral palsy, intellectual disability, Down syndrome) with onset in childhood.\n- **Mental illness** and psychiatric disability.\n- **Acquired disabilities:** traumatic brain injury, stroke, spinal cord injury, later-onset conditions.\n\n## Across the lifespan\n- **Childhood:** early intervention (IDEA Part C, from birth to age 3), special education and IEPs (ages 3 to 21), family adjustment, sibling effects, inclusion.\n- **Adolescence:** identity, peer acceptance, sexuality, transition planning for adult life (required in IEPs by age 16).\n- **Adulthood:** employment (ADA reasonable accommodations, vocational rehabilitation), relationships, parenting with a disability, independent living, SSI or SSDI benefits.\n- **Older adulthood:** age-related changes (hearing, vision, mobility), increased chronic illness, people with lifelong disabilities aging and their parents unable to continue care.\n- **Acquiring a disability** can bring grief, identity changes, loss of work and role changes in the family; adjustment takes time.\n\n## Practice principles\n- Use the client's preferred language (person-first or identity-first).\n- Speak to the person directly, not to the companion or interpreter.\n- Do not assume incapacity; assess what support is needed.\n- Focus on strengths, accommodation and participation.\n- Advocate against barriers and discrimination.\n- Include the person in decisions; use **supported decision-making** (IIA-23).\n\n## How this looks in practice\nA 30-year-old woman who uses a wheelchair is referred for \"help with depression\" after she was turned down for several jobs. The social worker explores her goals and feelings, informs her about her rights under the ADA, connects her with vocational rehabilitation, and does not assume the disability itself is the cause of her depression.\n\n## Exam habits\n- Social model: barriers are in the environment.\n- Intellectual disability = intellectual **and** adaptive limits, beginning in the developmental period.\n- Talk to the person, not about them.\n\n## Reflect\nHow accessible were buildings, transportation and schools in Argentina? What changes do you notice in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The view that disability results mainly from barriers in society rather than from the individual's impairment is the:",
+     "o": [
+      "Medical model",
+      "Social model",
+      "Psychodynamic model"
+     ],
+     "a": 1,
+     "why": "The social model locates disability in environmental and attitudinal barriers."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker meets a client with an intellectual disability and her mother. The mother answers every question. What should the social worker do?",
+     "o": [
+      "Continue speaking with the mother, since she knows best",
+      "Speak directly to the client and invite her to answer, with her mother's help as needed",
+      "Ask the mother to wait outside without explanation"
+     ],
+     "a": 1,
+     "why": "Speak to the person directly and support her participation, involving the mother as the client wishes."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 60-year-old man with Down syndrome lives with his 85-year-old mother, who is becoming frail. Neither has made plans for the future. What is the BEST first step?",
+     "o": [
+      "Arrange a group home placement for the son",
+      "Meet with both to assess needs and wishes and begin future planning together",
+      "Wait until the mother can no longer care for him"
+     ],
+     "a": 1,
+     "why": "Planning with both people, respecting the son's preferences, prevents a crisis later. Placing him without his input ignores self-determination."
+    }
+   ]
+  },
+  {
+   "id": "IIA-17",
+   "title": "Typical and atypical development throughout the lifespan",
+   "body": "\n## Major developmental theories\n**Erik Erikson: psychosocial stages** (a crisis to resolve at each stage)\n1. Trust vs. mistrust (infancy, 0 to 1)\n2. Autonomy vs. shame and doubt (toddler, 1 to 3)\n3. Initiative vs. guilt (preschool, 3 to 6)\n4. Industry vs. inferiority (school age, 6 to 12)\n5. Identity vs. role confusion (adolescence)\n6. Intimacy vs. isolation (young adulthood)\n7. Generativity vs. stagnation (middle adulthood)\n8. Integrity vs. despair (late adulthood)\n\n**Jean Piaget: cognitive stages**\n1. **Sensorimotor** (0 to 2): learning through senses; **object permanence**.\n2. **Preoperational** (2 to 7): symbolic thinking, language, **egocentrism**, no conservation.\n3. **Concrete operational** (7 to 11): logic about concrete things, **conservation**.\n4. **Formal operational** (11+): abstract and hypothetical thinking.\n\n**Sigmund Freud: psychosexual stages:** oral, anal, phallic, latency, genital.\n**Lawrence Kohlberg: moral development:** preconventional (avoid punishment, self-interest), conventional (approval, law and order), postconventional (social contract, universal principles).\n\n## Typical milestones (approximate)\n- Smiles socially around 2 months; sits around 6 months; walks and says first words around 12 months; two-word phrases around 2 years.\n- **Physical:** puberty usually starts between about 8 and 13 in girls and 9 and 14 in boys.\n- **Emotional:** stranger anxiety (around 8 to 9 months), separation anxiety (peaks around 1 year), growing emotional regulation.\n- **Sexual:** curiosity about bodies and touching one's own genitals in young children is **normal**; sexual knowledge or behavior beyond the child's age (imitating adult sex acts) is **concerning** and may indicate abuse.\n\n## Atypical development\n- **Developmental delays:** missing milestones (no babbling by 12 months, no words by 16 months, no two-word phrases by 24 months, loss of skills at any age are red flags, especially for autism).\n- **Early puberty** (precocious) or delayed puberty.\n- **Learning disabilities**, ADHD, intellectual disability.\n- Effects of trauma, neglect, prenatal exposure (alcohol, drugs), poverty.\n- Early intervention improves outcomes; refer for evaluation when there are concerns.\n\n## Adulthood and aging\nDevelopment continues: career and family formation, midlife changes, generativity, retirement, loss (more in IIA-18).\n\n## How this looks in practice\nA mother worries because her 30-month-old says only a few single words and does not point to show her things. The social worker recognizes this as a possible delay, explains that early evaluation helps, and refers the family to Early Childhood Intervention (Texas ECI, IDEA Part C).\n\n## Exam habits\n- Know Erikson's stages and ages; Piaget's four stages.\n- Loss of skills is always a red flag.\n- Age-typical sexual curiosity vs. sexualized behavior beyond age.\n\n## Reflect\nWhich theories did you learn in your Argentine program? Erikson and Piaget appear often on the exam; review them twice.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "According to Erikson, the central task of adolescence is:",
+     "o": [
+      "Industry vs. inferiority",
+      "Identity vs. role confusion",
+      "Intimacy vs. isolation"
+     ],
+     "a": 1,
+     "why": "Identity vs. role confusion is the adolescent stage."
+    },
+    {
+     "lvl": "application",
+     "q": "A 4-year-old believes that a tall thin glass holds more juice than a short wide glass with the same amount. According to Piaget, this is because he is in which stage?",
+     "o": [
+      "Concrete operational",
+      "Preoperational",
+      "Formal operational"
+     ],
+     "a": 1,
+     "why": "Preoperational children have not yet mastered conservation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A parent says her 5-year-old sometimes touches his own genitals while watching TV. There are no other concerns. What is the MOST appropriate response?",
+     "o": [
+      "Report suspected sexual abuse",
+      "Explain that this is typical for his age and suggest guiding him about privacy",
+      "Refer him for psychiatric evaluation"
+     ],
+     "a": 1,
+     "why": "Self-touching is typical in young children. Guidance about privacy is enough. Concern rises with behavior beyond the child's age, such as imitating adult sex acts."
+    }
+   ]
+  },
+  {
+   "id": "IIA-18",
+   "title": "Impact of aging on the individual and family systems",
+   "body": "\n## Aging in the US\nOlder adults (65+) are the fastest-growing age group. Aging is diverse: many older adults are healthy and active; others have chronic illness, disability or dementia.\n\n## Theories of aging\n- **Erikson:** integrity vs. despair: looking back on life with acceptance or regret. **Life review** (Robert Butler) supports integrity.\n- **Activity theory:** staying active and involved leads to satisfaction.\n- **Disengagement theory:** older adults and society mutually withdraw (now widely criticized).\n- **Continuity theory:** people keep similar habits, values and relationships as they age.\n- **Socioemotional selectivity:** older adults focus on fewer, more meaningful relationships.\n\n## Normal changes vs. illness\n- Normal: slower reaction time, some memory retrieval changes, vision and hearing changes, less muscle mass.\n- **Not** normal: significant memory loss affecting daily life, getting lost in familiar places, depression.\n- **Dementia:** progressive decline in memory and thinking that affects daily functioning. **Alzheimer's disease** is the most common type; others are vascular, Lewy body and frontotemporal.\n- **Delirium:** sudden, fluctuating confusion, often from infection or medication; a medical emergency (see IIA-7).\n- **Depression** is common and treatable but often missed; older white men have the highest suicide rate.\n\n## Impact on the individual\n- Losses: spouse, friends, health, driving, work, independence, home.\n- Retirement: changes in identity, income and routine.\n- **Ageism**: stereotypes and discrimination based on age.\n- Strengths: wisdom, resilience, time, relationships, faith.\n\n## Impact on the family system\n- Role reversal: adult children become caregivers (IIA-13).\n- Decisions about living arrangements: aging in place, assisted living, nursing homes.\n- Grandparents raising grandchildren.\n- Family conflict about care, money and inheritance.\n- End-of-life planning (IB-6).\n\n## Key resources\nMedicare, Medicaid (long-term care), Social Security, Older Americans Act services (meals, transportation, Area Agencies on Aging), Adult Protective Services.\n\n## Practice principles\n- Respect autonomy; involve the older adult in all decisions.\n- Assess function (activities of daily living: bathing, dressing, eating; instrumental activities: money, medications, shopping).\n- Screen for depression, cognitive changes, abuse and isolation.\n- Consider the family life cycle stage.\n\n## How this looks in practice\nA couple in their 80s meets with a social worker about moving to assisted living. The wife cries and says she is afraid of dying. Following the guidebook's sample, the social worker FIRST assesses their concerns in light of their stage in the family life cycle before planning the move.\n\n## Exam habits\n- Memory loss that interferes with daily life is **not** normal aging.\n- Sudden confusion = delirium.\n- Assess concerns and feelings before planning moves.\n\n## Reflect\nHow are older adults cared for in Argentine families compared with what you see in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "According to Erikson, the central task of late adulthood is:",
+     "o": [
+      "Generativity vs. stagnation",
+      "Integrity vs. despair",
+      "Intimacy vs. isolation"
+     ],
+     "a": 1,
+     "why": "Integrity vs. despair is the final stage."
+    },
+    {
+     "lvl": "application",
+     "q": "A 75-year-old widower who recently stopped driving has become withdrawn and says, \"I'm just a burden now.\" What should the social worker do FIRST?",
+     "o": [
+      "Tell him that this is normal for his age",
+      "Assess for depression and suicide risk",
+      "Encourage him to get a new car"
+     ],
+     "a": 1,
+     "why": "Withdrawal and feeling like a burden are warning signs of depression and suicide, especially in older men."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An older woman with mild dementia wants to keep managing her own checkbook. Her son wants to take over all her finances. She has made a few small errors but no losses. What is the BEST approach?",
+     "o": [
+      "Support the son taking over completely",
+      "Explore supports that keep her involved, such as joint review or automatic bill pay",
+      "Tell the son he has no say in her finances"
+     ],
+     "a": 1,
+     "why": "The least restrictive option that preserves autonomy while reducing risk is best."
+    }
+   ]
+  },
+  {
+   "id": "IIA-19",
+   "title": "Racial, ethnic, cultural and spiritual or faith development",
+   "body": "\n## Identity develops over time\nRacial, ethnic and spiritual identity are not fixed; they develop through stages influenced by family, community, discrimination and life events. Models describe common patterns, but people move through them differently.\n\n## Racial and ethnic identity models\n**Cross's model of Black racial identity (Nigrescence)**\n1. **Pre-encounter:** identifies with the dominant culture; race not seen as important.\n2. **Encounter:** an experience of racism forces awareness.\n3. **Immersion-emersion:** strong immersion in Black culture, sometimes rejection of white culture.\n4. **Internalization:** secure Black identity, openness to others.\n5. **Internalization-commitment:** commitment to action for the group.\n\n**Atkinson, Morten and Sue: minority (racial/cultural) identity development**\n1. Conformity (prefers dominant culture)\n2. Dissonance (confusion, questioning)\n3. Resistance and immersion (embraces own culture, rejects dominant)\n4. Introspection (questions rigid views)\n5. Integrative awareness (secure, appreciates own and other cultures)\n\n**Helms's white racial identity model:** contact, disintegration, reintegration, pseudo-independence, immersion/emersion, autonomy (moving from unawareness of race to a positive, non-racist white identity).\n\n**Phinney's ethnic identity model** (adolescents): unexamined, exploration (search), achieved.\n\n**Bicultural identity:** people of immigrant families may integrate two cultures (see Berry's model in IC-9).\n\n## Spiritual and faith development\n**James Fowler's stages of faith**\n- Stage 0, primal faith (infancy, trust)\n- 1. **Intuitive-projective** (early childhood: imagination, stories)\n- 2. **Mythic-literal** (school age: literal understanding of beliefs and stories)\n- 3. **Synthetic-conventional** (adolescence: conformity to the faith community)\n- 4. **Individuative-reflective** (young adulthood: personal examination of beliefs)\n- 5. **Conjunctive** (midlife: accepts paradox and other traditions)\n- 6. **Universalizing** (rare: deep commitment to justice and love for all)\n\n## Why it matters for practice\n- A client's stage can explain reactions (for example, intense anger at the dominant culture in immersion is a stage, not a pathology).\n- Spirituality can be a major **strength** (meaning, community, coping) or a source of conflict (guilt, rejection by a faith community, for example, for LGBTQ+ people).\n- Ask about spiritual beliefs respectfully as part of assessment; do not impose your own beliefs.\n\n## How this looks in practice\nA Latina college student who grew up wanting to \"fit in\" now feels angry about racism she sees on campus and only wants to spend time with Latino students. The social worker recognizes a stage of identity development, supports her exploration, and helps her find healthy ways to channel her energy (student organizations, advocacy).\n\n## Exam habits\n- Know the order of Cross's and Atkinson's stages.\n- Identity stages are normal development, not pathology.\n- Spirituality is assessed as a potential strength.\n\n## Reflect\nHow has moving to the US changed your own sense of being Argentine or Latina? Which stage fits your experience?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In Cross's model of Black identity development, the stage in which a person has an experience of racism that challenges their previous view is:",
+     "o": [
+      "Pre-encounter",
+      "Encounter",
+      "Internalization"
+     ],
+     "a": 1,
+     "why": "The encounter stage is triggered by an experience that forces awareness of race."
+    },
+    {
+     "lvl": "application",
+     "q": "A teenager from a strict religious family begins questioning her family's beliefs and wants to explore her own views. According to Fowler, she is moving toward which stage?",
+     "o": [
+      "Mythic-literal",
+      "Individuative-reflective",
+      "Universalizing"
+     ],
+     "a": 1,
+     "why": "Questioning and personally examining beliefs marks the move from synthetic-conventional to individuative-reflective faith."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A young Black man in a support group says he only trusts Black people and that white group members \"can't understand anything.\" What is the MOST appropriate understanding for the social worker?",
+     "o": [
+      "He is showing hostility that should be confronted",
+      "He may be in a stage of racial identity development, such as immersion, and his experience should be explored",
+      "He should be removed from the group"
+     ],
+     "a": 1,
+     "why": "Strong identification with one's group and distrust of the dominant group can reflect a normal identity stage. Exploring his experience, while keeping the group safe for all, is the best approach."
+    }
+   ]
+  },
+  {
+   "id": "IIA-20",
+   "title": "Defense mechanisms and their effects on behavior and relationships",
+   "body": "\n## What defense mechanisms are\n**Defense mechanisms** are mostly **unconscious** psychological strategies that protect a person from anxiety, painful feelings or unacceptable thoughts. Sigmund Freud described them, and his daughter **Anna Freud** developed the list. Everyone uses them; they become a problem when they are rigid, extreme or block coping and relationships.\n\n## Common defense mechanisms (learn the examples)\n- **Denial:** refusing to accept reality. \"I don't have a drinking problem,\" despite three DUIs.\n- **Repression:** unconsciously pushing painful memories out of awareness.\n- **Suppression:** **consciously** choosing not to think about something (considered mature).\n- **Projection:** attributing one's own unacceptable feelings to someone else. A husband who wants to cheat accuses his wife of cheating.\n- **Displacement:** redirecting feelings from the real target to a safer one. Yelling at your children after being criticized by your boss.\n- **Rationalization:** giving logical-sounding excuses for behavior. \"I didn't get the job because I didn't really want it.\"\n- **Reaction formation:** acting the opposite of what one feels. Being overly sweet to someone you dislike.\n- **Regression:** returning to an earlier stage of behavior under stress. A 6-year-old wets the bed after a new baby arrives.\n- **Intellectualization:** focusing on facts and logic to avoid emotions. Talking about a diagnosis only in medical terms.\n- **Sublimation:** channeling unacceptable impulses into acceptable activities (a mature defense). An angry person takes up boxing.\n- **Undoing:** trying to \"cancel\" a bad thought or act with another act (bringing flowers after an insult).\n- **Splitting:** seeing people as all good or all bad (common in borderline personality disorder).\n- **Identification with the aggressor:** taking on traits of someone who caused fear or harm.\n- **Compensation:** overachieving in one area to make up for weakness in another.\n- **Isolation of affect:** describing a traumatic event without any emotion.\n- **Somatization:** expressing emotional distress as physical symptoms.\n\n## Effects on behavior and relationships\n- Denial delays help-seeking (common in addiction and illness).\n- Projection and displacement damage relationships and create conflict.\n- Splitting creates unstable relationships and divides staff teams.\n- Mature defenses (sublimation, suppression, humor, altruism) support healthy coping.\n\n## Practice principles\n- Recognize defenses without labeling or attacking them; they protect a vulnerable person.\n- Build trust and gently help the client see patterns.\n- In addiction work, avoid harsh confrontation of denial; motivational approaches work better (IIIB).\n\n## How this looks in practice\nAfter his wife's diagnosis of terminal cancer, a man spends the session discussing survival statistics and treatment research but shows no emotion. The social worker recognizes intellectualization and gently invites him to talk about how he feels.\n\n## Exam habits\n- The exam often gives a short example and asks you to name the defense.\n- **Suppression** is conscious; most others are unconscious.\n- **Projection** = \"you feel it\"; **displacement** = \"I take it out on you.\"\n\n## Reflect\nMake flashcards with your own examples for each defense mechanism. This is a classic recall topic.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Consciously choosing to put a worry aside until later is called:",
+     "o": [
+      "Repression",
+      "Suppression",
+      "Denial"
+     ],
+     "a": 1,
+     "why": "Suppression is conscious; repression is unconscious."
+    },
+    {
+     "lvl": "application",
+     "q": "A woman who is angry at her supervisor comes home and yells at her teenage son for leaving dishes in the sink. This is an example of:",
+     "o": [
+      "Projection",
+      "Displacement",
+      "Reaction formation"
+     ],
+     "a": 1,
+     "why": "Displacement redirects feelings from the real target to a safer one."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client in early recovery insists that his relapse happened only because his coworkers drink and \"forced\" him to go to a bar. What is the MOST helpful response by the social worker?",
+     "o": [
+      "Confront him firmly about his rationalization",
+      "Acknowledge the pressures and gently explore his choices and coping options",
+      "Agree that his coworkers are responsible"
+     ],
+     "a": 1,
+     "why": "He is using rationalization. Harsh confrontation increases defensiveness; a supportive, exploring approach helps him take ownership."
+    }
+   ]
+  },
+  {
+   "id": "IIA-21",
+   "title": "The influence and impact of technology, including social media",
+   "body": "\n## Technology in clients' lives\nSmartphones, social media, messaging, online gaming and the internet are part of daily life for most clients. They bring benefits and risks for individuals, families and communities, in personal and professional life.\n\n## Benefits\n- Connection with family far away (important for immigrant families), online support groups, identity communities (LGBTQ+ youth).\n- Access to information, telehealth, online services and benefits applications.\n- Education, work and civic participation.\n- Self-help tools (meditation apps, mood trackers, recovery apps).\n\n## Risks\n- **Cyberbullying:** harassment through digital platforms; linked to depression, anxiety and suicide in youth.\n- **Social comparison and body image:** curated images can lower self-esteem (IIA-11).\n- **Sleep and attention:** heavy screen use affects sleep, school performance and mood.\n- **Problematic use:** compulsive gaming or social media use that interferes with life (internet gaming disorder is a condition for further study in the DSM-5-TR).\n- **Online exploitation:** grooming, sextortion, trafficking recruitment (IIA-14).\n- **Technology-facilitated abuse:** partners tracking phones (stalkerware, GPS), monitoring accounts, threatening to share intimate images.\n- **Privacy:** oversharing, data collection, scams targeting older adults.\n- **Misinformation.**\n- **Digital divide:** unequal access to devices, internet and digital skills, by income, age, rural location and disability. It limits access to jobs, school and services.\n\n## Professional impact\n- Clients may find social workers online: keep personal accounts private.\n- Electronic communication requires boundaries and secure tools (IB-9).\n- Information on clients' social media is not to be searched without consent and a reason.\n\n## Assessment tips\n- Ask about technology use as part of assessment: how much, which platforms, positive and negative experiences, online safety, contacts.\n- For children and teens: cyberbullying, online contacts, sharing images, sleep.\n- For domestic violence survivors: phone and account safety in the safety plan.\n- For older adults: scams, isolation, digital skills.\n\n## How this looks in practice\nA 14-year-old stops going to school after classmates share an edited photo of her in a group chat. The school social worker assesses her mood and safety, involves her parents and the school administration under the school's bullying policy, helps report the content to the platform, and supports her return to school.\n\n## Exam habits\n- Technology can be a strength or a risk; assess both.\n- Cyberbullying = assess safety and involve appropriate school procedures.\n- Include technology safety in domestic violence safety plans.\n\n## Reflect\nWhatsApp is central in Argentine family life. How might your clients in Texas use technology to stay connected with family abroad?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Unequal access to devices, internet and digital skills across groups is called:",
+     "o": [
+      "The digital divide",
+      "Cyberbullying",
+      "Social comparison"
+     ],
+     "a": 0,
+     "why": "The digital divide describes gaps in technology access and skills."
+    },
+    {
+     "lvl": "application",
+     "q": "A domestic violence survivor who has left her partner says he always seems to know where she is. What should the social worker include in safety planning?",
+     "o": [
+      "Advice to change her hairstyle",
+      "Checking her phone and accounts for tracking and location sharing",
+      "Telling her to stay home"
+     ],
+     "a": 1,
+     "why": "Technology-facilitated abuse (GPS, stalkerware, shared accounts) is common. Digital safety is part of safety planning."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 16-year-old LGBTQ+ client says an online community is the only place he feels accepted. His parents want to ban his phone because he spends hours online. What is the BEST approach?",
+     "o": [
+      "Support the parents' decision to ban the phone",
+      "Explore the benefits and risks of his online use with him and help the family find a balance that keeps his support",
+      "Tell the parents his online life is private"
+     ],
+     "a": 1,
+     "why": "Online communities can be a key support for LGBTQ+ youth. The social worker assesses risks and benefits and helps the family reach a balanced plan."
+    }
+   ]
+  },
+  {
+   "id": "IIA-22",
+   "title": "Urbanization, globalization, environmental hazards and climate change",
+   "body": "\n## Urbanization\n**Urbanization** is the movement of people into cities. Effects:\n- Opportunities: jobs, services, diversity, transportation.\n- Stresses: high housing costs, overcrowding, noise, pollution, violence in some neighborhoods, isolation despite density.\n- **Gentrification:** wealthier residents move into lower-income neighborhoods, raising rents and **displacing** long-time residents and businesses, often communities of color.\n- **Rural areas** face their own problems: fewer services, long distances, shortages of health and mental health providers, isolation, stigma.\n\n## Globalization\nGlobal connections in trade, technology, culture and migration (also in IC-9):\n- Job loss when factories move abroad; growth of low-wage service work.\n- Transnational families and remittances.\n- Global health threats (pandemics) and global supply chains.\n\n## Environmental hazards\n- **Lead:** in old paint and pipes; **no safe blood lead level** in children; causes learning and behavior problems.\n- **Air pollution:** asthma, heart and lung disease; higher near highways and industry.\n- **Water contamination:** Flint, Michigan; private wells; industrial pollution.\n- **Toxic sites** near low-income communities and communities of color (environmental justice, IC-2).\n- Workplace hazards for farmworkers (pesticides) and construction workers (heat).\n\n## Climate change\n- **Extreme heat**: heat illness, especially for older adults, outdoor workers, people without air conditioning or housing.\n- **Disasters:** hurricanes, floods, wildfires, droughts, winter storms. In Texas, Hurricane Harvey (2017) and Winter Storm Uri (2021) caused deaths, power loss and displacement.\n- **Displacement and migration** due to climate.\n- **Mental health:** trauma after disasters, grief, **eco-anxiety** (climate anxiety), especially in young people.\n- Impacts are unequal: low-income people have fewer resources to prepare, evacuate and recover.\n\n## What social workers do\n- Assess environmental factors in the biopsychosocial assessment (housing quality, pollution, heat, disaster exposure).\n- Help with disaster preparedness and recovery (FEMA assistance, shelters, Red Cross); provide **psychological first aid** after disasters.\n- Advocate for safe housing, environmental justice and climate adaptation for vulnerable groups.\n- Support community organizing around environmental issues.\n\n## How this looks in practice\nDuring a summer heat wave, a social worker at an Area Agency on Aging calls older clients who live alone, checks whether their air conditioning works, arranges fans or cooling center transportation, and reports a landlord who has ignored broken units.\n\n## Exam habits\n- Environmental factors belong in assessment.\n- Disasters hit vulnerable groups hardest.\n- Gentrification can displace long-time residents.\n\n## Reflect\nHow did economic crises in Argentina affect cities and migration within the country? What parallels do you see with US urban change?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The process in which wealthier residents move into a lower-income neighborhood, raising costs and displacing long-time residents, is:",
+     "o": [
+      "Urbanization",
+      "Gentrification",
+      "Globalization"
+     ],
+     "a": 1,
+     "why": "Gentrification raises housing costs and often displaces existing residents."
+    },
+    {
+     "lvl": "application",
+     "q": "A child living in an old apartment has learning problems, and the family says paint is peeling. What should the social worker do?",
+     "o": [
+      "Suggest tutoring only",
+      "Encourage lead testing for the child and help the family address the housing hazard",
+      "Tell the family to repaint"
+     ],
+     "a": 1,
+     "why": "Peeling paint in old housing is a lead risk; lead affects learning. Testing and safe remediation are needed."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "After a hurricane, a social worker at a shelter meets many families with different needs. What should she do FIRST for a family that just arrived?",
+     "o": [
+      "Begin a full biopsychosocial assessment",
+      "Make sure their immediate safety and basic needs are met, and provide psychological first aid",
+      "Refer them to long-term counseling"
+     ],
+     "a": 1,
+     "why": "After disasters, immediate safety, basic needs and psychological first aid come first; detailed assessment and long-term services come later."
+    }
+   ]
+  },
+  {
+   "id": "IIA-23",
+   "title": "Client competence, self-determination and self-monitoring",
+   "body": "\n## Competence and capacity (review)\n- **Capacity:** a professional judgment about a specific decision (can the person understand, appreciate, reason and communicate a choice?).\n- **Competence:** a legal determination by a court. Adults are presumed competent.\n- Capacity can vary by decision and over time.\n\n## Financial decisions\n- **Representative payee:** a person or organization appointed by the Social Security Administration to manage benefits for someone who cannot manage them.\n- **Power of attorney (POA):** the person chooses an agent while they still have capacity. **Durable** POA continues if they lose capacity.\n- **Guardianship (conservatorship):** a court removes some or all decision-making rights and appoints a guardian. It should be the **last resort** and as **limited** as possible.\n- **Supported decision-making:** the person keeps their rights and chooses supporters to help them understand and make decisions. **Texas** was the first state to recognize supported decision-making agreements in law (2015).\n\n## Treatment decisions\n- Competent adults can accept or refuse treatment (IB-2).\n- Advance directives and medical powers of attorney (IB-6).\n- **Minors:** parents usually consent. Many states, including Texas, allow minors to consent to some services on their own (for example, certain counseling related to suicide prevention, substance use, or abuse, and some medical care). Know the rules where you practice.\n\n## Emancipation and age of consent\n- **Age of majority** is 18 in most states.\n- **Emancipation** (in Texas, \"removal of disabilities of minority\"): a court gives a minor adult legal rights. In Texas, a minor generally must be at least 17, or 16 and living apart from parents and self-supporting.\n- **Age of consent** for sexual activity varies by state (17 in Texas). Sexual activity below that age with an older person may be a crime and a reportable concern.\n\n## Permanency planning\nIn child welfare, **permanency planning** aims to give every child a stable, permanent family as soon as possible. Options in order of usual preference: **reunification** with parents, **adoption**, **permanent guardianship or managing conservatorship by relatives**, and, for older youth, another planned permanent living arrangement (APPLA). Concurrent planning works on reunification and a backup plan at the same time. (The Adoption and Safe Families Act sets timelines; see IB-5 and IIIA.)\n\n## Self-monitoring techniques\nSelf-monitoring helps clients track their own behavior, thoughts or symptoms to increase awareness and self-control:\n- Diaries and logs (mood, sleep, food, spending, cravings, anger triggers)\n- Apps, charts, checklists\n- Rating scales (0 to 10)\nThey support self-determination because the client gathers and interprets the data.\n\n## How this looks in practice\nA 25-year-old with an intellectual disability wants to manage her own SSI money, but her mother wants guardianship. The social worker explains options, including a supported decision-making agreement and a budgeting log the client fills in each week, which keep the client in control with help.\n\n## Exam habits\n- Guardianship is the **least preferred**, most restrictive option.\n- Reunification is usually the first permanency goal.\n- Self-monitoring = the client tracks their own behavior.\n\n## Reflect\nHow are these decisions (guardianship, adoption) handled in Argentina? Which US terms do you need to memorize?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A person appointed by the Social Security Administration to manage benefits for someone unable to do so is a:",
+     "o": [
+      "Guardian ad litem",
+      "Representative payee",
+      "Durable power of attorney"
+     ],
+     "a": 1,
+     "why": "A representative payee manages Social Security or SSI benefits."
+    },
+    {
+     "lvl": "application",
+     "q": "A client wants to reduce impulsive spending. Which self-monitoring technique fits BEST?",
+     "o": [
+      "Keeping a daily log of purchases and feelings before buying",
+      "Giving all her money to her brother",
+      "Avoiding stores completely"
+     ],
+     "a": 0,
+     "why": "Self-monitoring with a spending and feelings log increases awareness and supports self-control while keeping the client in charge."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A family asks a social worker to help them obtain full guardianship of their 19-year-old son with autism, who works part-time and manages most daily tasks. What is the BEST response?",
+     "o": [
+      "Help them file for full guardianship",
+      "Explore the son's wishes and less restrictive options, such as supported decision-making or a limited arrangement",
+      "Tell them guardianship is never appropriate"
+     ],
+     "a": 1,
+     "why": "Guardianship should be the least restrictive option needed. The son's abilities and wishes come first; supported decision-making may meet the family's concerns."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which DSM-5-TR severity level applies to a substance use disorder with 6 or more criteria?",
+   "o": [
+    "Mild",
+    "Moderate",
+    "Severe"
+   ],
+   "a": 2,
+   "why": "Mild is 2 to 3 criteria, moderate 4 to 5, severe 6 or more."
+  },
+  {
+   "lvl": "application",
+   "q": "A school social worker learns that a student's family has been living in a motel since a fire destroyed their home. What should she do?",
+   "o": [
+    "Nothing, because the family has shelter",
+    "Recognize the student as homeless under McKinney-Vento and connect the family with school stability services",
+    "Refer the family to child protective services"
+   ],
+   "a": 1,
+   "why": "Living in a motel due to loss of housing counts as homeless under McKinney-Vento. Poverty or displacement alone is not maltreatment."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which defense mechanism involves attributing one's own unacceptable feelings to another person?",
+   "o": [
+    "Projection",
+    "Sublimation",
+    "Regression"
+   ],
+   "a": 0,
+   "why": "Projection places one's own feelings onto someone else."
+  },
+  {
+   "lvl": "application",
+   "q": "An 8-year-old in a new foster home hoards food in his room. What is the MOST likely explanation?",
+   "o": [
+    "Oppositional behavior",
+    "A response to past food insecurity or neglect",
+    "An eating disorder"
+   ],
+   "a": 1,
+   "why": "Hoarding food is common in children who experienced neglect or hunger; it is a survival response."
+  },
+  {
+   "lvl": "recall",
+   "q": "Erikson's stage for middle adulthood is:",
+   "o": [
+    "Generativity vs. stagnation",
+    "Integrity vs. despair",
+    "Industry vs. inferiority"
+   ],
+   "a": 0,
+   "why": "Generativity vs. stagnation describes the drive to contribute to the next generation."
+  },
+  {
+   "lvl": "application",
+   "q": "A client with depression says he drinks every night to \"turn off my thoughts.\" Which approach is best practice?",
+   "o": [
+    "Treat the depression first, then the drinking",
+    "Integrated treatment that addresses both together",
+    "Refer him only to Alcoholics Anonymous"
+   ],
+   "a": 1,
+   "why": "Co-occurring disorders are best addressed with integrated treatment."
+  },
+  {
+   "lvl": "recall",
+   "q": "In Piaget's theory, understanding that an object still exists when it is out of sight develops during the:",
+   "o": [
+    "Sensorimotor stage",
+    "Preoperational stage",
+    "Concrete operational stage"
+   ],
+   "a": 0,
+   "why": "Object permanence develops in the sensorimotor stage (birth to about 2)."
+  },
+  {
+   "lvl": "application",
+   "q": "A 6-year-old has bruises on his shins and knees. He plays soccer every day. What should the social worker conclude?",
+   "o": [
+    "The bruises strongly suggest abuse",
+    "Bruises on bony areas like shins and knees are typical from active play",
+    "He should be removed from his home"
+   ],
+   "a": 1,
+   "why": "Injuries on bony prominences are common in active children. Concern rises with unusual locations or patterns."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which ACE study finding is MOST accurate?",
+   "o": [
+    "Childhood adversity has little effect on adult health",
+    "More adverse childhood experiences are linked to greater risk of later health problems",
+    "Only sexual abuse affects adult health"
+   ],
+   "a": 1,
+   "why": "The ACE study found a dose-response relationship between ACEs and later health problems."
+  },
+  {
+   "lvl": "application",
+   "q": "A woman says her partner calls her names, checks her phone and threatened to take the children if she leaves. Which tool best describes these tactics?",
+   "o": [
+    "The Duluth Power and Control Wheel",
+    "The genogram",
+    "The Ethical Principles Screen"
+   ],
+   "a": 0,
+   "why": "The Power and Control Wheel describes coercive tactics in abusive relationships."
+  },
+  {
+   "lvl": "recall",
+   "q": "Gottman's research identified which behavior as the strongest predictor of divorce?",
+   "o": [
+    "Criticism",
+    "Contempt",
+    "Stonewalling"
+   ],
+   "a": 1,
+   "why": "Contempt is the strongest predictor among the Four Horsemen."
+  },
+  {
+   "lvl": "application",
+   "q": "A caregiver of a husband with dementia says she is exhausted and has no time for herself. Which service fits BEST?",
+   "o": [
+    "Respite care",
+    "Hospice",
+    "Foster care"
+   ],
+   "a": 0,
+   "why": "Respite care gives caregivers a break."
+  },
+  {
+   "lvl": "recall",
+   "q": "In Cross's model, the stage marked by a secure racial identity and openness to others is:",
+   "o": [
+    "Pre-encounter",
+    "Immersion-emersion",
+    "Internalization"
+   ],
+   "a": 2,
+   "why": "Internalization follows immersion-emersion and reflects a secure identity."
+  },
+  {
+   "lvl": "application",
+   "q": "A 17-year-old girl tells the school social worker she is dating a 25-year-old man. In Texas the age of consent is 17. What should the social worker do?",
+   "o": [
+    "Report it as statutory rape",
+    "Assess the relationship for coercion, exploitation and safety, and provide support",
+    "Ignore it because it is legal"
+   ],
+   "a": 1,
+   "why": "At 17 the relationship is not statutory rape in Texas, but the age gap calls for assessing coercion or exploitation."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which option preserves the MOST decision-making rights for an adult with a disability?",
+   "o": [
+    "Full guardianship",
+    "Supported decision-making agreement",
+    "Limited guardianship"
+   ],
+   "a": 1,
+   "why": "Supported decision-making keeps the person's legal rights while providing help."
+  },
+  {
+   "lvl": "application",
+   "q": "During a biopsychosocial assessment, a refugee client says his faith community has helped him survive. How should this be recorded?",
+   "o": [
+    "As a spiritual strength and support",
+    "As a risk factor",
+    "It should not be recorded"
+   ],
+   "a": 0,
+   "why": "Spiritual and community supports are strengths in the biopsychosocial-spiritual assessment."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A 70-year-old client with no history of memory problems becomes confused and agitated over two days after starting a new medication. Her daughter thinks it is dementia. What should the social worker do FIRST?",
+   "o": [
+    "Begin planning for memory care",
+    "Help arrange an urgent medical evaluation for possible delirium",
+    "Suggest a dementia support group for the daughter"
+   ],
+   "a": 1,
+   "why": "Sudden onset after a medication change suggests delirium, a medical emergency, not dementia."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A mother whose children were placed in foster care because of her substance use has completed treatment and has stable housing. The children's foster parents want to adopt. According to permanency planning, what should the social worker prioritize?",
+   "o": [
+    "Adoption, because the children are settled",
+    "Reunification, since the mother has addressed the reasons for removal",
+    "Long-term foster care"
+   ],
+   "a": 1,
+   "why": "Reunification is usually the first permanency goal when it is safe. Adoption is considered when reunification is not possible."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A teenager posts on social media that she \"won't be around much longer.\" A classmate shows the post to the school social worker. What should the social worker do FIRST?",
+   "o": [
+    "Wait to talk with the student until she returns to school next week",
+    "Assess her immediate safety, contacting her and her parents or emergency services as needed",
+    "Ask the classmate to monitor her posts"
+   ],
+   "a": 1,
+   "why": "A possible suicide threat requires immediate risk assessment and protective action."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A family from Guatemala is referred because the 12-year-old daughter is missing school to care for her younger siblings while both parents work night shifts. The parents fear that contact with the school will lead to immigration problems. What is the BEST approach?",
+   "o": [
+    "Report the parents for educational neglect immediately",
+    "Engage the family with reassurance about confidentiality, explore child care and school supports, and address the parentification",
+    "Tell the family that school attendance is their problem"
+   ],
+   "a": 1,
+   "why": "The situation reflects economic and immigration stress, not willful neglect. Building trust and solving the child care problem protects the child's education."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
