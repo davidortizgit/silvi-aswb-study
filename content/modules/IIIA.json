@@ -1,0 +1,542 @@
+{
+ "code": "IIIA",
+ "name": "Practice concepts",
+ "area": "III. Intervention and practice (32% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIIA-1",
+   "title": "Building and maintaining a helping relationship",
+   "body": "\n## The relationship is the foundation\nResearch on helping shows that the quality of the relationship (often called the **therapeutic alliance**) is one of the strongest predictors of good outcomes, across all methods. The alliance includes agreement on goals, agreement on tasks, and an emotional bond.\n\n## Core conditions (Carl Rogers)\n- **Empathy:** understanding the client's feelings and perspective from their point of view, and communicating that understanding. Empathy is not sympathy (feeling sorry for someone) and not agreement.\n- **Unconditional positive regard (acceptance):** valuing the person regardless of their behavior. You can accept the person without approving of every action.\n- **Genuineness (congruence):** being authentic, not hiding behind a professional role; words match feelings and actions.\n\n## Other building blocks\n- **Rapport:** a sense of connection and trust, built through warmth, respect, listening and reliability.\n- **Respect and nonjudgmental attitude.**\n- **Reliability:** keeping appointments and promises, returning calls.\n- **Clear roles and purpose:** explaining what the worker can and cannot do, confidentiality and its limits.\n- **Cultural humility.**\n- **Appropriate self-disclosure:** brief, for the client's benefit only, and rarely.\n- **Professional boundaries** (IB-1).\n\n## Maintaining the relationship\n- Repair ruptures: if the client is upset with the worker, acknowledge it openly (\"It seems like what I said last week bothered you\").\n- Ask for feedback on how services are going.\n- Be aware of **transference** (client's feelings from past relationships directed at the worker) and **countertransference** (worker's reactions to the client); use supervision.\n\n## How this looks in practice\nA teenager says, \"You don't care, you're just paid to be here.\" The social worker responds genuinely: \"You're right that this is my job, and I also care about what happens to you. It makes sense to be cautious when adults have let you down.\"\n\n## Exam habits\n- Empathy = understanding and communicating the client's feelings.\n- Acceptance of the person is not approval of behavior.\n- When there is a rupture, address it directly.\n\n## Reflect\nRecall a client who trusted you deeply. What did you do that built that trust?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Communicating an understanding of the client's feelings from the client's point of view is:",
+     "o": [
+      "Sympathy",
+      "Empathy",
+      "Confrontation"
+     ],
+     "a": 1,
+     "why": "Empathy means understanding and conveying the client's perspective."
+    },
+    {
+     "lvl": "application",
+     "q": "A client who served time for a violent crime expects the social worker to judge him. Which response BEST shows acceptance?",
+     "o": [
+      "\"What you did was terrible, but I'll help anyway.\"",
+      "\"I'm here to work with you on what you want for your future.\"",
+      "\"Let's not talk about your past at all.\""
+     ],
+     "a": 1,
+     "why": "Acceptance focuses on the person and their goals without judgment or avoidance."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client becomes quiet and distant after the social worker cancels two appointments in a row. What should the social worker do FIRST?",
+     "o": [
+      "Wait for the client to bring it up",
+      "Acknowledge the cancellations and ask how the client felt about them",
+      "Refer the client to another worker"
+     ],
+     "a": 1,
+     "why": "Openly addressing a rupture helps repair the relationship."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-2",
+   "title": "The social worker's role in the problem-solving process",
+   "body": "\n## The generalist helping process\nSocial work follows a planned change or problem-solving process. Common names for the phases:\n1. **Engagement:** building the relationship, clarifying purpose and roles.\n2. **Assessment:** gathering and analyzing information, identifying strengths and problems.\n3. **Planning (contracting):** setting goals and objectives together.\n4. **Implementation (intervention):** carrying out the plan.\n5. **Evaluation:** measuring progress and outcomes.\n6. **Termination:** ending the relationship in a planned way.\n7. **Follow-up:** checking how the client is doing after services end.\n\n**Exam tip:** many questions ask what the social worker should do FIRST or NEXT. Follow the order of the process: **you cannot intervene before you assess.**\n\n## The social worker's role\n- **Facilitator:** guides the process; the client participates and makes decisions.\n- **Not the expert on the client's life:** the client is.\n- **Collaborator:** works with the client rather than doing for them.\n- **Enabler/empowerer:** helps clients build their own problem-solving abilities.\n- Other roles: broker (linking to resources), advocate, educator, mediator, case manager, counselor (within competence), coordinator.\n\n## Common mistakes\n- Jumping to solutions before understanding the problem.\n- Imposing the worker's goals.\n- Doing tasks the client could do (creates dependence).\n- Ignoring evaluation.\n\n## How this looks in practice\nA mother asks the social worker to \"just tell me what to do\" about her son's school problems. The social worker explores the situation first, asks what she has tried, generates options with her, and helps her choose one, so she builds skills she can use again.\n\n## Exam habits\n- Assess before you intervene.\n- The social worker **facilitates**; the client decides.\n- Know the roles: broker, advocate, educator, mediator.\n\n## Reflect\nWhen have you been tempted to solve a problem for a client? What happened?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which phase of the helping process comes right after engagement?",
+     "o": [
+      "Assessment",
+      "Evaluation",
+      "Termination"
+     ],
+     "a": 0,
+     "why": "Engagement is followed by assessment."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker connects a client with a food pantry, a legal aid office and a job program. The role being performed is:",
+     "o": [
+      "Mediator",
+      "Broker",
+      "Educator"
+     ],
+     "a": 1,
+     "why": "Linking clients to resources is the broker role."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "During a first meeting, a client describes several problems and asks the social worker which one to fix first. What should the social worker do?",
+     "o": [
+      "Choose the most serious problem for the client",
+      "Explore each concern and help the client prioritize, while checking for safety issues",
+      "Tell the client to come back when she has decided"
+     ],
+     "a": 1,
+     "why": "The social worker facilitates the client's decision, while ensuring safety risks are addressed first."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-3",
+   "title": "Strengths-based and empowerment strategies and interventions",
+   "body": "\n## Strengths perspective (Saleebey)\nEvery person, group, family and community has strengths. Principles:\n- Trauma, abuse and illness may be harmful but can also be sources of challenge and opportunity.\n- Do not assume you know the upper limits of a client's capacity to grow.\n- Collaborate with clients as experts on their lives.\n- Every environment has resources.\n- Caring and hope matter.\n\n## Empowerment\n**Empowerment** is the process of helping individuals, families, groups and communities increase their personal, interpersonal and political power so they can improve their circumstances. It works at three levels:\n- **Personal:** confidence, sense of control, skills.\n- **Interpersonal:** influencing others, assertive communication.\n- **Political/structural:** collective action, changing policies.\n\n## Strategies\n- Identify and name strengths explicitly (\"You found a way to keep your kids in school even while homeless; that takes determination\").\n- Use **the client's language** and goals.\n- Teach skills rather than do for the client.\n- Share information and power: explain options, rights and how systems work.\n- Encourage **self-advocacy**.\n- Connect clients to **peer support** and groups with others who share their experience.\n- Support collective action (tenant associations, parent groups).\n- **Solution-focused techniques:** exception questions, the \"miracle question\" (\"If you woke up tomorrow and the problem were solved, what would be different?\"), scaling questions, complimenting.\n\n## Strengths-based case management\nUsed in mental health: the client sets goals; the worker meets in the community; the focus is on strengths and natural resources.\n\n## How this looks in practice\nA group of mothers in public housing complains about broken heating. Instead of calling the housing authority for them, the social worker helps them organize, document the problem and present it together at a board meeting.\n\n## Exam habits\n- Focus on strengths, not only deficits.\n- Empowerment = increasing the client's own power, from personal to political.\n- Do with, not for.\n\n## Reflect\nIdentify three strengths you brought from Argentina that have helped you here.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "\"If a miracle happened tonight and your problem were solved, what would be different tomorrow?\" comes from which approach?",
+     "o": [
+      "Solution-focused",
+      "Psychoanalytic",
+      "Behavioral"
+     ],
+     "a": 0,
+     "why": "The miracle question is a solution-focused technique."
+    },
+    {
+     "lvl": "application",
+     "q": "A client with a disability is denied an accommodation at work. Which response BEST reflects empowerment?",
+     "o": [
+      "Call the employer and resolve it for him",
+      "Teach him about his rights and help him prepare to request the accommodation himself",
+      "Tell him to find another job"
+     ],
+     "a": 1,
+     "why": "Empowerment builds the client's knowledge and ability to self-advocate."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker notices that the assessment for a client focuses only on her depression, unemployment and debt. What should she do NEXT to apply a strengths perspective?",
+     "o": [
+      "Add more detail about her problems",
+      "Explore and document her skills, supports and past successes",
+      "Diagnose the depression"
+     ],
+     "a": 1,
+     "why": "A strengths perspective balances problems with strengths and resources."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-4",
+   "title": "Interdisciplinary and intradisciplinary team collaboration",
+   "body": "\n## Teams in social work\nSocial workers often work with other professionals.\n- **Interdisciplinary team:** members from different disciplines (doctors, nurses, teachers, psychologists, therapists, social workers) who work together on a shared plan.\n- **Intradisciplinary:** within social work (for example, co-facilitating a group with another social worker).\n- **Multidisciplinary** teams work side by side, each in their own area; interdisciplinary teams integrate their work more.\n- **Transdisciplinary** teams share roles across disciplines.\n\n## Common team settings\n- **Hospitals:** discharge planning, care conferences.\n- **Schools: the IEP team** (under IDEA). The team includes the parents, at least one general education teacher, one special education teacher, a district representative, someone who can interpret evaluations, and the student when appropriate. A school social worker may contribute social history and services.\n- **Hospice** (IIIA-5): doctor, nurse, social worker, chaplain, aides, volunteers.\n- **Child advocacy centers:** police, CPS, prosecutors, medical, mental health.\n- **Integrated care:** behavioral health in primary care clinics.\n\n## Co-therapy\nTwo workers lead a group or family session together. Benefits: model healthy communication, share observations, support each other. Risks: conflict between leaders; they need planning and debriefing.\n\n## Care conference / case conference\nA meeting of providers (and often the client and family) to review the situation and plan. The social worker often brings the **client's voice**, family and social context, and resources.\n\n## Skills for collaboration\n- Respect each discipline's expertise; understand roles.\n- Communicate clearly, without jargon.\n- Share information only with consent and as needed.\n- Advocate for the client's wishes within the team.\n- Address conflicts professionally (directly with the colleague first).\n\n## How this looks in practice\nAt a hospital care conference, the doctor wants an older woman discharged to a nursing home. The social worker shares that the patient wants to go home and that her daughter can help, and suggests home health services. The team agrees on a trial discharge home with supports.\n\n## Exam habits\n- Know who is on an IEP team (parents are members).\n- The social worker brings the client's voice and social context.\n- Resolve disagreements with colleagues directly and professionally.\n\n## Reflect\nWere you part of interdisciplinary teams in Argentina? How were roles divided?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Under IDEA, which person must be part of a child's IEP team?",
+     "o": [
+      "The child's parents",
+      "The school nurse",
+      "A police officer"
+     ],
+     "a": 0,
+     "why": "Parents are required members of the IEP team."
+    },
+    {
+     "lvl": "application",
+     "q": "At a care conference, a physician recommends a nursing home, but the patient told the social worker she wants to go home. What should the social worker do?",
+     "o": [
+      "Stay silent because the physician decides",
+      "Share the patient's wishes and explore supports that could make going home possible",
+      "Tell the patient she must accept the nursing home"
+     ],
+     "a": 1,
+     "why": "Social workers bring the client's voice to the team and help find options."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker strongly disagrees with a nurse's comments about a client during a team meeting. What is the BEST way to handle this?",
+     "o": [
+      "Argue with the nurse in front of the team",
+      "Discuss the concern with the nurse privately and professionally, and bring it to the team if needed",
+      "Report the nurse to her supervisor immediately"
+     ],
+     "a": 1,
+     "why": "Addressing it directly with the colleague first is professional and respectful."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-5",
+   "title": "End-of-life practice",
+   "body": "\n## Hospice and palliative care in the US\n- **Palliative care:** care focused on comfort and quality of life for people with serious illness. It can start **at any stage**, alongside curative treatment.\n- **Hospice:** comfort care for people with a life expectancy of **about 6 months or less** who are no longer seeking curative treatment. Covered by **Medicare Part A** (the Medicare Hospice Benefit) and most Medicaid and private plans. Usually provided at home; also in nursing homes and hospice facilities. The hospice team includes a social worker by requirement.\n- **Continuity of care:** smooth transitions between hospital, home, nursing home and hospice; consistent communication about the patient's wishes.\n\n## Advance care planning\n- **Advance directives** (living will, medical power of attorney), **DNR** orders, **POLST/MOLST** forms (medical orders for life-sustaining treatment). In Texas, the \"Directive to Physicians and Family or Surrogates\" and an out-of-hospital DNR.\n- The **Patient Self-Determination Act** (1990) requires hospitals and other facilities receiving Medicare/Medicaid to inform patients of their right to make advance directives.\n- Social workers help patients and families discuss wishes, complete forms and communicate with the medical team.\n\n## Stages of dying and grief\n**Kübler-Ross** described five stages: **denial, anger, bargaining, depression, acceptance**. People do not necessarily go through them in order, and not everyone experiences all of them. Other ideas: **anticipatory grief** (grief before a death), **tasks of mourning** (Worden).\n\n## Social work tasks\n- Assess psychosocial and spiritual needs, family dynamics, culture and religion.\n- Support patient and family; facilitate family meetings.\n- Help with practical matters: benefits, funeral planning, guardianship for children.\n- Provide or connect to **bereavement support** (hospices offer it for about 13 months after the death).\n- Respect cultural practices around death (who is told about a diagnosis, rituals, body care).\n- Manage your own grief and use supervision (vicarious grief).\n\n## How this looks in practice\nA man with advanced cancer says he is tired of treatments. The social worker explores his wishes, explains hospice and palliative options, and helps arrange a family meeting with the doctor to discuss his goals.\n\n## Exam habits\n- Hospice = about 6 months or less, comfort-focused; palliative = any stage.\n- Kübler-Ross stages are not linear.\n- The patient's wishes guide care.\n\n## Reflect\nHow are death and dying discussed in Argentine families compared to what you see in the US?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which type of care can begin at any stage of a serious illness, even during curative treatment?",
+     "o": [
+      "Hospice",
+      "Palliative care",
+      "Respite care"
+     ],
+     "a": 1,
+     "why": "Palliative care can start at diagnosis and continue with treatment."
+    },
+    {
+     "lvl": "application",
+     "q": "A dying patient says, \"If I can just live until my granddaughter's wedding, I'll be ready.\" According to Kübler-Ross, this reflects:",
+     "o": [
+      "Denial",
+      "Bargaining",
+      "Acceptance"
+     ],
+     "a": 1,
+     "why": "Bargaining involves trying to negotiate more time."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "The adult children of a dying patient ask the social worker not to tell their mother that her illness is terminal, explaining that in their culture this is protective. The patient has not asked about her prognosis. What is the BEST approach?",
+     "o": [
+      "Tell the patient immediately because she has the right to know",
+      "Explore the family's beliefs, and gently find out from the patient how much she wants to know and who she wants to make decisions",
+      "Agree to hide the information permanently"
+     ],
+     "a": 1,
+     "why": "This balances cultural respect with the patient's self-determination: the patient decides how much information she wants."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-6",
+   "title": "Parenting capacities and skill building",
+   "body": "\n## Assessing parenting capacity\nParenting capacity means the ability to meet a child's needs for safety, care, health, emotional warmth, stimulation, guidance and stability. Social workers assess it in child welfare, family services, schools and health settings. Consider:\n- Knowledge of **child development** (realistic expectations for the child's age).\n- Ability to keep the child **safe** and supervised.\n- **Emotional availability** and attachment.\n- **Discipline** methods.\n- Parent's own stressors: mental health, substance use, domestic violence, poverty, history of trauma, social support.\n- **Protective factors** (from the Strengthening Families framework): parental resilience, social connections, knowledge of parenting and child development, concrete support in times of need, social and emotional competence of children.\n\n## Parenting styles (Baumrind)\n- **Authoritative:** warm and firm, clear rules with explanations. Best outcomes in most research.\n- **Authoritarian:** strict, little warmth, obedience without explanation.\n- **Permissive:** warm but few rules.\n- **Uninvolved (neglectful):** little warmth and few rules.\nRemember that culture shapes parenting norms.\n\n## Building skills\n- **Psychoeducation** on child development and realistic expectations.\n- **Positive discipline:** praise, natural and logical consequences, time-out, routines, rather than physical punishment.\n- **Behavioral techniques:** positive reinforcement, ignoring minor misbehavior, clear commands.\n- **Modeling and role play:** showing and practicing skills.\n- **Evidence-based programs:** Parent-Child Interaction Therapy (PCIT), Triple P, Incredible Years, Nurse-Family Partnership (home visiting for first-time mothers), Parents as Teachers, SafeCare.\n- Address the parent's own needs (depression treatment, substance use services, concrete supports).\n\n## How this looks in practice\nA young mother yells at her 18-month-old for \"not listening.\" The social worker explains what toddlers can understand, models redirecting and praising, and connects her with a home visiting program.\n\n## Exam habits\n- **Authoritative** = warm + firm.\n- Teach realistic expectations based on development.\n- Strengthen protective factors.\n\n## Reflect\nWhich parenting norms from Argentina might differ from what Texas agencies expect? How would you discuss that with a family?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which parenting style, combining warmth with clear rules and explanations, is associated with the best child outcomes in most research?",
+     "o": [
+      "Authoritarian",
+      "Authoritative",
+      "Permissive"
+     ],
+     "a": 1,
+     "why": "Authoritative parenting combines warmth and firm, explained limits."
+    },
+    {
+     "lvl": "application",
+     "q": "A father expects his 2-year-old to sit quietly through a two-hour church service and spanks him when he does not. What should the social worker do FIRST?",
+     "o": [
+      "Report him to CPS for abuse",
+      "Provide education about age-appropriate expectations and alternative discipline",
+      "Tell the father to stop attending church"
+     ],
+     "a": 1,
+     "why": "Unrealistic expectations are a common cause of harsh discipline. Education is the first step, unless there are signs of injury that require a report."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A mother whose children were removed due to neglect is completing parenting classes but remains depressed and isolated. What is the BEST additional intervention?",
+     "o": [
+      "Add more parenting classes",
+      "Connect her to depression treatment and social supports, which are protective factors",
+      "Recommend that her parental rights be terminated"
+     ],
+     "a": 1,
+     "why": "Parenting capacity depends on the parent's well-being and supports, not only knowledge."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-7",
+   "title": "Permanency planning in child welfare",
+   "body": "\n## What permanency means\n**Permanency** means a child has a safe, stable, lasting family relationship. Child welfare in the US aims for **safety, permanency and well-being**. Children should not \"drift\" in foster care.\n\n## Key laws\n- **Adoption Assistance and Child Welfare Act (1980):** requires \"reasonable efforts\" to prevent removal and to reunify families; created permanency planning.\n- **Adoption and Safe Families Act (ASFA, 1997):** emphasizes child safety; requires a **permanency hearing within 12 months** of entering care; generally requires the state to seek **termination of parental rights (TPR)** when a child has been in foster care **15 of the most recent 22 months** (with exceptions); allows **concurrent planning**.\n- **Indian Child Welfare Act (ICWA, 1978):** protections for Native American children: tribal involvement, placement preferences with extended family, tribe and other Native families; \"active efforts\" to keep families together.\n- **Multiethnic Placement Act (MEPA, 1994):** prohibits delaying or denying placement based on race, color or national origin.\n- **Family First Prevention Services Act (2018):** funds prevention services so children can stay safely at home, limits group home placements.\n\n## Permanency options (in general order of preference)\n1. **Reunification** with parents (usually the first goal).\n2. **Adoption** (after TPR).\n3. **Legal guardianship** (often with relatives).\n4. **Permanent placement with a fit and willing relative.**\n5. **Another Planned Permanent Living Arrangement (APPLA):** for older youth only, when other options are ruled out.\n\n## Concurrent planning\nWorking on reunification and an alternative plan (such as adoption by relatives) **at the same time**, so a child does not wait if reunification fails.\n\n## Kinship care\nPlacement with relatives or close family friends is preferred when safe; it maintains connections. In Texas, the agency is the Department of Family and Protective Services (DFPS).\n\n## Youth aging out\nServices under the Chafee program: independent living skills, education and training vouchers; many states extend foster care to 21.\n\n## How this looks in practice\nA 3-year-old enters foster care. The plan is reunification with the mother, who is in substance use treatment; at the same time, the worker identifies the paternal grandmother as a concurrent adoptive placement.\n\n## Exam habits\n- First goal: usually **reunification**.\n- ASFA: permanency hearing at 12 months; TPR at 15 of 22 months.\n- **Concurrent planning** = two plans at once.\n- ICWA applies to Native American children.\n\n## Reflect\nHow does the Argentine child protection system differ from US foster care?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Under ASFA, states generally must file to terminate parental rights when a child has been in foster care for:",
+     "o": [
+      "6 of the last 12 months",
+      "15 of the last 22 months",
+      "24 of the last 36 months"
+     ],
+     "a": 1,
+     "why": "ASFA's timeline is 15 of the most recent 22 months, with exceptions."
+    },
+    {
+     "lvl": "application",
+     "q": "A caseworker works toward returning a child to his parents while also preparing his aunt to adopt him if reunification fails. This is called:",
+     "o": [
+      "Kinship care",
+      "Concurrent planning",
+      "APPLA"
+     ],
+     "a": 1,
+     "why": "Working on two permanency plans at once is concurrent planning."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A child of Cherokee heritage enters foster care. A non-Native foster family wants to adopt her. What should the social worker do FIRST?",
+     "o": [
+      "Proceed with the adoption because the child is attached",
+      "Notify the tribe and follow ICWA placement preferences",
+      "Wait until the child is older to decide"
+     ],
+     "a": 1,
+     "why": "ICWA requires tribal notice and placement preferences for Native American children."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-8",
+   "title": "Policies, procedures, regulations and legislation and their impact on practice",
+   "body": "\n## Why policy matters at every level\nLaws and policies decide who gets services, which services exist, how they are funded and how social workers must act. A social worker who understands policy can help clients access benefits, comply with rules and advocate for change.\n\n## Levels\n- **Federal laws:** Social Security Act (Social Security, SSI, Medicare, Medicaid, TANF), ADA, IDEA, HIPAA, Older Americans Act, Affordable Care Act, McKinney-Vento Homeless Assistance Act.\n- **State laws and regulations:** licensing (Texas BHEC rules, 22 TAC Chapter 781), child abuse reporting (Texas Family Code Chapter 261), Medicaid rules (Texas HHSC), mental health commitment.\n- **Agency policies and procedures:** intake, documentation, confidentiality, safety, eligibility.\n- **Court decisions** (e.g., *Tarasoff* on the duty to protect).\n\n## Some laws you should recognize\n- **Social Security Act (1935):** foundation of US social welfare.\n- **Medicare (1965):** health insurance for people 65+ and some people with disabilities. **Medicaid (1965):** health coverage for low-income people (state and federal).\n- **ADA (1990):** prohibits disability discrimination; reasonable accommodations.\n- **IDEA:** free appropriate public education (FAPE) for children with disabilities in the **least restrictive environment**; IEPs.\n- **Section 504** of the Rehabilitation Act: accommodations (504 plans) in schools for students with disabilities.\n- **McKinney-Vento:** educational rights of homeless children (stay in school of origin, transportation).\n- **Older Americans Act (1965):** Area Agencies on Aging, Meals on Wheels.\n- **PRWORA (1996):** welfare reform that created TANF with time limits (generally 60 months lifetime) and work requirements.\n- **Mental Health Parity:** mental health coverage equal to medical coverage.\n- **ACA (2010):** expanded insurance, Medicaid expansion (Texas did not expand), preexisting conditions protection.\n\n## Impact on practice\n- Eligibility rules can exclude people in need (e.g., immigration status, income limits).\n- Funding determines caseloads and services.\n- Policies may conflict with client interests or ethics: the social worker follows law and policy while advocating to change unjust policies through proper channels.\n\n## How this looks in practice\nA homeless family's child is told she must change schools after moving to a shelter. The school social worker explains the McKinney-Vento rights: she can stay at her school of origin, with transportation provided.\n\n## Exam habits\n- Recognize the main laws and what they do.\n- When a policy harms clients: follow it while **advocating for change** through proper channels.\n- IDEA = IEP and least restrictive environment; 504 = accommodations.\n\n## Reflect\nWhich US laws have you already encountered in your own life since moving? (For example, immigration or health insurance rules.)\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which law protects the right of homeless children to stay in their school of origin?",
+     "o": [
+      "McKinney-Vento Act",
+      "HIPAA",
+      "Older Americans Act"
+     ],
+     "a": 0,
+     "why": "McKinney-Vento protects homeless students' educational rights."
+    },
+    {
+     "lvl": "application",
+     "q": "A student with ADHD who does not need special education services needs extra time on tests. Which plan is MOST appropriate?",
+     "o": [
+      "An IEP under IDEA",
+      "A Section 504 plan",
+      "A safety plan"
+     ],
+     "a": 1,
+     "why": "Section 504 plans provide accommodations for students who do not need specialized instruction."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker believes an agency policy unfairly denies services to clients without a fixed address. What should she do?",
+     "o": [
+      "Ignore the policy and serve the clients anyway",
+      "Follow the policy while documenting its effects and advocating through agency channels to change it",
+      "Tell clients to give a false address"
+     ],
+     "a": 1,
+     "why": "Social workers follow policies while working through proper channels to change unjust ones."
+    }
+   ]
+  },
+  {
+   "id": "IIIA-9",
+   "title": "Community organizing, development and mobilizing community participation",
+   "body": "\n## Macro practice\nSocial work also works with **communities**: neighborhoods, groups sharing an identity, or people facing a common problem. Community practice aims to improve conditions and increase community power.\n\n## Rothman's three models of community practice\n- **Locality development (community development):** broad participation of community members to build capacity, cooperation and self-help. Emphasis on process, consensus and leadership development. Example: residents forming a neighborhood association to improve local services.\n- **Social planning:** experts use data and planning to solve specific problems (housing, health), often with agencies and government. Emphasis on task and technical solutions. Example: a county planning committee analyzing needs and designing a new senior transportation program.\n- **Social action:** organizing disadvantaged groups to demand changes in power, resources or policies; may use conflict and confrontation (protests, campaigns). Example: tenants organizing a rent strike. Associated with Saul Alinsky.\n\n## Steps in community organizing\n1. Enter and learn the community; build relationships.\n2. **Assess** needs and assets (**asset mapping**, community needs assessment, surveys, focus groups, key informants).\n3. Identify and develop **local leaders**.\n4. Choose issues that are **winnable, widely felt and concrete**.\n5. Build coalitions with other groups.\n6. Plan strategies and tactics (from collaboration to campaigns to confrontation).\n7. Act, evaluate and celebrate wins; build long-term capacity.\n\n## Asset-Based Community Development (ABCD)\nKretzmann and McKnight: start from community **assets** (residents' skills, associations, institutions, physical resources, economy) rather than needs only.\n\n## Mobilizing participation\n- Meet people where they are (churches, schools, markets).\n- Use the community's language; involve trusted leaders.\n- Address barriers: child care, transportation, meeting times, interpretation.\n- Give residents real decision-making roles, not token participation.\n\n## How this looks in practice\nAfter a child is hit by a car, parents near a school want a crosswalk. The social worker helps them collect signatures, document traffic data, meet with the city council and invite local media. The parents speak at the meeting.\n\n## Exam habits\n- Know Rothman's three models and examples.\n- Community members lead; the social worker facilitates.\n- Start with assets as well as needs.\n\n## Reflect\nThink of a community you belong to in Texas. What assets does it have?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A model of community practice that relies on experts, data and technical problem solving is:",
+     "o": [
+      "Social action",
+      "Social planning",
+      "Locality development"
+     ],
+     "a": 1,
+     "why": "Social planning emphasizes data and expert planning."
+    },
+    {
+     "lvl": "application",
+     "q": "Residents of a low-income neighborhood organize a protest at city hall to demand that the city repair dangerous housing. This is an example of:",
+     "o": [
+      "Social action",
+      "Social planning",
+      "Case management"
+     ],
+     "a": 0,
+     "why": "Organizing to confront power holders and demand change is social action."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker wants to start a community garden project in an immigrant neighborhood. What should she do FIRST?",
+     "o": [
+      "Design the garden and invite residents to the opening",
+      "Meet residents and local leaders to learn their priorities and assets",
+      "Apply for a grant immediately"
+     ],
+     "a": 1,
+     "why": "Community practice begins with engagement and assessment with the community itself."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which of Rogers' core conditions refers to the worker being authentic and congruent?",
+   "o": [
+    "Genuineness",
+    "Empathy",
+    "Unconditional positive regard"
+   ],
+   "a": 0,
+   "why": "Genuineness means being real and congruent."
+  },
+  {
+   "lvl": "application",
+   "q": "A client tells the social worker, \"Just fix it for me.\" Which response BEST reflects the social worker's role in problem solving?",
+   "o": [
+    "\"OK, I'll call the landlord for you.\"",
+    "\"Let's look at your options together and decide which step you'd like to take.\"",
+    "\"You need to do it all yourself.\""
+   ],
+   "a": 1,
+   "why": "The social worker facilitates and builds the client's capacity."
+  },
+  {
+   "lvl": "recall",
+   "q": "Hospice care generally serves patients with a life expectancy of:",
+   "o": [
+    "About 6 months or less",
+    "About 2 years or less",
+    "Any length, while seeking a cure"
+   ],
+   "a": 0,
+   "why": "Hospice eligibility generally requires a prognosis of about 6 months or less."
+  },
+  {
+   "lvl": "application",
+   "q": "A school social worker is invited to an IEP meeting. Who else must be invited?",
+   "o": [
+    "The child's parents",
+    "The child's pediatrician",
+    "The child's neighbor"
+   ],
+   "a": 0,
+   "why": "Parents are required IEP team members."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which permanency option is usually the first goal when a child enters foster care?",
+   "o": [
+    "Adoption",
+    "Reunification with parents",
+    "APPLA"
+   ],
+   "a": 1,
+   "why": "Reunification is typically the first goal when safe and possible."
+  },
+  {
+   "lvl": "application",
+   "q": "Tenants work with a social worker to identify residents' skills, local churches and businesses before starting a project. This approach is:",
+   "o": [
+    "Asset-based community development",
+    "Social action",
+    "Psychoanalysis"
+   ],
+   "a": 0,
+   "why": "Mapping community strengths is ABCD."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which law requires facilities receiving Medicare or Medicaid funds to inform patients of their right to make advance directives?",
+   "o": [
+    "Patient Self-Determination Act",
+    "ADA",
+    "HIPAA"
+   ],
+   "a": 0,
+   "why": "The Patient Self-Determination Act (1990) requires this."
+  },
+  {
+   "lvl": "application",
+   "q": "A parent believes that hitting is the only way to discipline. Which intervention is MOST consistent with skill building?",
+   "o": [
+    "Teaching and modeling positive discipline techniques",
+    "Telling the parent he is a bad parent",
+    "Closing the case"
+   ],
+   "a": 0,
+   "why": "Teaching and practicing alternatives builds parenting skills."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker does not agree with a team decision about a client's discharge. What should she do?",
+   "o": [
+    "Share her concerns professionally in the team, with the client's wishes in mind",
+    "Tell the client the team is wrong",
+    "Refuse to complete the discharge"
+   ],
+   "a": 0,
+   "why": "Professional disagreement is addressed within the team."
+  },
+  {
+   "lvl": "recall",
+   "q": "Under ICWA, placement preferences for Native American children favor:",
+   "o": [
+    "Any available foster family",
+    "Extended family, tribal members and other Native families",
+    "Group homes"
+   ],
+   "a": 1,
+   "why": "ICWA sets preferences for extended family and tribal placements."
+  },
+  {
+   "lvl": "application",
+   "q": "A woman in hospice keeps saying the doctors are wrong and she will recover soon. According to Kübler-Ross, this is MOST likely:",
+   "o": [
+    "Denial",
+    "Acceptance",
+    "Bargaining"
+   ],
+   "a": 0,
+   "why": "Rejecting the reality of the prognosis is denial."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which act created TANF with time limits and work requirements?",
+   "o": [
+    "PRWORA (1996)",
+    "Social Security Act (1935)",
+    "ADA (1990)"
+   ],
+   "a": 0,
+   "why": "The 1996 welfare reform law created TANF."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A social worker organizing a community meeting notices that only English-speaking residents attend, although half the neighborhood speaks Spanish. What should she do NEXT?",
+   "o": [
+    "Continue, since attendance is voluntary",
+    "Work with Spanish-speaking leaders to hold meetings in Spanish, at accessible times and places",
+    "Translate the minutes afterward only"
+   ],
+   "a": 1,
+   "why": "Mobilizing participation means removing barriers and involving trusted leaders."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client in recovery tells the social worker he relapsed and expects to be \"kicked out\" of services. What is the BEST response to maintain the helping relationship?",
+   "o": [
+    "Express disappointment and warn him of consequences",
+    "Thank him for his honesty, accept him without judgment and explore what happened",
+    "Transfer him to another worker"
+   ],
+   "a": 1,
+   "why": "Acceptance and honesty maintain the alliance; relapse is part of the change process."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A county wants to reduce older adults' isolation. A planning committee analyzes census data and designs a new transportation program with agencies. Which model is this, and what would strengthen it?",
+   "o": [
+    "Social action; add protests",
+    "Social planning; add older adults' participation in the design",
+    "Locality development; remove the agencies"
+   ],
+   "a": 1,
+   "why": "This is social planning. Involving the people affected improves fit and use of the program."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
