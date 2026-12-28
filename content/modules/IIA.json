@@ -2,7 +2,7 @@
  "code": "IIA",
  "name": "Assessment concepts",
  "area": "II. Assessment and planning (33% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -16,8 +16,8 @@
      "q": "Which of these is one of the five domains of the social determinants of health?",
      "o": [
       "Neighborhood and built environment",
-      "Personality type",
-      "Genetic risk"
+      "Genetic risk",
+      "Personality type"
      ],
      "a": 0,
      "why": "The five SDOH domains are economic stability, education, health care, neighborhood and built environment, and social and community context."
@@ -26,22 +26,22 @@
      "lvl": "application",
      "q": "A mother misses three appointments in a row. She works two jobs and relies on buses. What should the social worker do FIRST?",
      "o": [
-      "Close the case for noncompliance",
       "Explore barriers and offer options such as telehealth or different times",
+      "Close the case for noncompliance",
       "Report her for neglect"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Missed appointments often reflect poverty-related barriers. Explore them before drawing conclusions."
     },
     {
      "lvl": "reasoning",
      "q": "A family referred for \"neglect\" has an empty refrigerator, but the children are clean, attend school and are affectionate with their parents. Both parents recently lost their jobs. What is the BEST assessment?",
      "o": [
-      "The children are neglected and should be removed",
       "The family's needs are mainly economic and should be addressed with concrete resources",
-      "The parents are lying about their employment"
+      "The parents are lying about their employment",
+      "The children are neglected and should be removed"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The evidence points to poverty, not neglect. The appropriate response is concrete help (food, benefits, employment services) while monitoring safety."
     }
    ]
@@ -55,33 +55,33 @@
      "lvl": "recall",
      "q": "Repeated interpersonal trauma beginning in childhood, often by caregivers, is called:",
      "o": [
-      "Acute trauma",
       "Complex trauma",
-      "Secondary trauma"
+      "Secondary trauma",
+      "Acute trauma"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Complex trauma is multiple, chronic and interpersonal, typically starting in childhood."
     },
     {
      "lvl": "application",
      "q": "After a school shooting in his town, a 5-year-old begins sucking his thumb again and has nightmares. This is MOST likely:",
      "o": [
-      "A sign of a developmental disability",
       "A common trauma response in young children",
+      "A sign of a developmental disability",
       "Attention-seeking behavior"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Regression and nightmares are typical trauma responses in young children."
     },
     {
      "lvl": "reasoning",
      "q": "A client with four ACEs, including childhood abuse and a parent's addiction, asks why she has so many health problems. What is the BEST response by the social worker?",
      "o": [
-      "Tell her that childhood events do not affect adult health",
       "Explain that research links early adversity to later health problems, while highlighting that support and coping can reduce the effects",
+      "Tell her that childhood events do not affect adult health",
       "Refer her to a doctor without discussing it"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Psychoeducation about ACEs validates her experience; adding hope and resilience avoids fatalism."
     }
    ]
@@ -95,9 +95,9 @@
      "lvl": "recall",
      "q": "Needing more of a substance to get the same effect is called:",
      "o": [
-      "Withdrawal",
+      "Craving",
       "Tolerance",
-      "Craving"
+      "Withdrawal"
      ],
      "a": 1,
      "why": "Tolerance is needing increased amounts for the same effect."
@@ -106,22 +106,22 @@
      "lvl": "application",
      "q": "A client who drinks heavily every day says he plans to stop \"cold turkey\" tomorrow. What should the social worker do FIRST?",
      "o": [
-      "Praise his decision and plan a follow-up next month",
       "Explain the medical risks of alcohol withdrawal and refer him for medical evaluation",
+      "Praise his decision and plan a follow-up next month",
       "Tell him he is not ready to stop"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Alcohol withdrawal can cause seizures and delirium; medical supervision is needed."
     },
     {
      "lvl": "reasoning",
      "q": "A mother of two young children admits she uses methamphetamine on weekends while the children stay with their grandmother. She wants to keep custody and asks for help. What is the BEST first step?",
      "o": [
+      "Tell her that weekend use is not a problem",
       "Report her immediately for child abuse",
-      "Assess the children's safety and her pattern of use, and engage her in treatment planning",
-      "Tell her that weekend use is not a problem"
+      "Assess the children's safety and her pattern of use, and engage her in treatment planning"
      ],
-     "a": 1,
+     "a": 2,
      "why": "The social worker assesses risk to the children and the severity of use, and builds on her motivation. A report is needed if there is reasonable suspicion of abuse or neglect, which the assessment will show."
     }
    ]
@@ -146,22 +146,22 @@
      "lvl": "application",
      "q": "A 3-month-old baby is brought to the clinic with bruises on the back. The father says the baby \"rolled into the crib bars.\" What should the social worker do?",
      "o": [
-      "Accept the explanation because babies are fragile",
       "Report suspected abuse, since bruising in a non-mobile infant is a strong indicator",
+      "Accept the explanation because babies are fragile",
       "Ask the father to bring photos of the crib"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Babies who are not yet mobile rarely bruise. The explanation does not fit, which creates reasonable suspicion."
     },
     {
      "lvl": "reasoning",
      "q": "A 10-year-old disclosed abuse by her stepfather, but a week later she says she \"made it up.\" Her mother is present and says the family is struggling financially without the stepfather at home. What should the social worker consider MOST?",
      "o": [
-      "That the child was lying",
       "That recantation is common and may reflect family pressure",
+      "That the child was lying",
       "That the case should be closed"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Recantation is common, especially under pressure. The social worker shares this information with investigators and continues to assess the child's safety."
     }
    ]
@@ -197,11 +197,11 @@
      "lvl": "reasoning",
      "q": "A family is referred because their 15-year-old daughter is skipping school. In the session, the parents describe her as \"the problem\" and do not want to discuss their own recent separation. What is the BEST approach?",
      "o": [
+      "Refer the daughter to individual therapy",
       "Focus only on the daughter's behavior, as the parents asked",
-      "Assess how the separation and family dynamics may be affecting the daughter",
-      "Refer the daughter to individual therapy"
+      "Assess how the separation and family dynamics may be affecting the daughter"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Family systems thinking sees the daughter's behavior as connected to family changes. The social worker assesses the system, not only the identified patient."
     }
    ]
@@ -215,11 +215,11 @@
      "lvl": "recall",
      "q": "In Tuckman's model, the stage of group development marked by conflict and challenges to the leader is:",
      "o": [
-      "Forming",
       "Storming",
-      "Norming"
+      "Norming",
+      "Forming"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Storming involves conflict and testing; norming follows with cohesion."
     },
     {
@@ -237,9 +237,9 @@
      "lvl": "reasoning",
      "q": "A couple comes for help. During the session, one partner rolls his eyes and mocks the other's feelings repeatedly. According to Gottman's research, which behavior should the social worker be MOST concerned about?",
      "o": [
-      "Defensiveness",
+      "Stonewalling",
       "Contempt",
-      "Stonewalling"
+      "Defensiveness"
      ],
      "a": 1,
      "why": "Mocking and eye-rolling are contempt, which Gottman found to be the strongest predictor of divorce."
@@ -255,11 +255,11 @@
      "lvl": "recall",
      "q": "Hallucinations and delusions in schizophrenia are called:",
      "o": [
-      "Negative symptoms",
       "Positive symptoms",
-      "Mood symptoms"
+      "Mood symptoms",
+      "Negative symptoms"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Positive symptoms are added experiences (hallucinations, delusions); negative symptoms are losses (flat affect, low motivation)."
     },
     {
@@ -295,20 +295,20 @@
      "lvl": "recall",
      "q": "Placement of a child with relatives or close family friends is called:",
      "o": [
-      "Kinship care",
       "Residential treatment",
+      "Kinship care",
       "Respite care"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Kinship care is placement with relatives or fictive kin and is generally preferred."
     },
     {
      "lvl": "application",
      "q": "A 7-year-old in foster care cries after each visit with her mother and has trouble sleeping. The foster parent asks to stop visits. What should the social worker do?",
      "o": [
-      "Stop visits to reduce her distress",
+      "Move the child to a new foster home",
       "Explain that distress after visits is common and work on support around visits",
-      "Move the child to a new foster home"
+      "Stop visits to reduce her distress"
      ],
      "a": 1,
      "why": "Grief after visits is a normal response to separation. Visits support attachment and reunification; the worker helps the child and foster parent cope."
@@ -335,20 +335,20 @@
      "lvl": "recall",
      "q": "A housing approach that provides permanent housing without requiring sobriety or treatment first is called:",
      "o": [
+      "Coordinated entry",
       "Housing First",
-      "Transitional housing",
-      "Coordinated entry"
+      "Transitional housing"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Housing First offers housing without preconditions, with voluntary services."
     },
     {
      "lvl": "application",
      "q": "A family has been staying in a friend's living room since their eviction. Under McKinney-Vento, their school-age children are:",
      "o": [
-      "Not homeless, because they have a roof",
+      "Required to enroll in a new district",
       "Considered homeless and entitled to school stability services",
-      "Required to enroll in a new district"
+      "Not homeless, because they have a roof"
      ],
      "a": 1,
      "why": "McKinney-Vento includes children who are doubled up due to loss of housing."
@@ -386,11 +386,11 @@
      "lvl": "application",
      "q": "A client with social anxiety says she drinks before every social event \"so I can talk to people.\" This pattern is BEST described as:",
      "o": [
-      "Self-medication",
       "Tolerance",
+      "Self-medication",
       "Withdrawal"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Using a substance to manage symptoms of a mental health condition is self-medication."
     },
     {
@@ -398,10 +398,10 @@
      "q": "A client with bipolar disorder and cocaine use is told by a mental health clinic to complete addiction treatment before they will see him. What should the social worker do?",
      "o": [
       "Refer him to addiction treatment and wait",
-      "Advocate for or connect him with integrated co-occurring treatment",
-      "Tell him to stop using cocaine on his own"
+      "Tell him to stop using cocaine on his own",
+      "Advocate for or connect him with integrated co-occurring treatment"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Requiring sequential treatment often leaves clients without care. Integrated treatment is best practice; the worker advocates for it."
     }
    ]
@@ -415,9 +415,9 @@
      "lvl": "recall",
      "q": "Which eating disorder has the highest mortality rate?",
      "o": [
-      "Bulimia nervosa",
+      "Binge-eating disorder",
       "Anorexia nervosa",
-      "Binge-eating disorder"
+      "Bulimia nervosa"
      ],
      "a": 1,
      "why": "Anorexia nervosa has the highest death rate of any mental disorder."
@@ -426,11 +426,11 @@
      "lvl": "application",
      "q": "A teenager of normal weight has eroded tooth enamel and goes to the bathroom right after every meal. This is MOST consistent with:",
      "o": [
+      "Muscle dysmorphia",
       "Anorexia nervosa",
-      "Bulimia nervosa",
-      "Muscle dysmorphia"
+      "Bulimia nervosa"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Dental erosion and bathroom trips after meals suggest purging; people with bulimia are often of normal weight."
     },
     {
@@ -466,9 +466,9 @@
      "lvl": "application",
      "q": "A client's boyfriend controls her money, monitors her phone and has isolated her from friends. He has not been physically violent. This is BEST described as:",
      "o": [
-      "A normal relationship conflict",
+      "Codependency",
       "Coercive control, a form of intimate partner abuse",
-      "Codependency"
+      "A normal relationship conflict"
      ],
      "a": 1,
      "why": "Economic abuse, monitoring and isolation are tactics of power and control, even without physical violence."
@@ -506,22 +506,22 @@
      "lvl": "application",
      "q": "A man caring for his wife with advanced Parkinson's disease says he has not slept a full night in months and is \"losing patience\" with her. What should the social worker do FIRST?",
      "o": [
-      "Tell him to place his wife in a nursing home",
       "Assess his stress and her safety, and explore respite and support options",
-      "Report him for elder abuse"
+      "Report him for elder abuse",
+      "Tell him to place his wife in a nursing home"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Caregiver strain is a risk factor. The social worker assesses both people and offers support. A report is needed only if there is reasonable suspicion of abuse or neglect."
     },
     {
      "lvl": "reasoning",
      "q": "A Mexican American daughter caring for her father with dementia refuses adult day care because \"family takes care of family.\" She is exhausted. What is the BEST approach?",
      "o": [
-      "Insist that she use adult day care for her health",
       "Respect her values and explore forms of support that fit them, such as family meetings to share care or in-home help",
+      "Insist that she use adult day care for her health",
       "Close the case since she refused services"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Culturally responsive practice adapts support to the family's values (familismo). Insisting ignores her beliefs; closing the case leaves her without help."
     }
    ]
@@ -535,33 +535,33 @@
      "lvl": "recall",
      "q": "Threatening to share a young person's sexual images unless they send more images or money is called:",
      "o": [
-      "Sextortion",
       "Grooming",
+      "Sextortion",
       "Cyberbullying"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Sextortion is a form of online sexual exploitation."
     },
     {
      "lvl": "application",
      "q": "An older client's bank statements show large withdrawals by her grandson, who manages her money. She seems confused about where the money went. What should the social worker do?",
      "o": [
-      "Ask the grandson to explain at the next visit",
       "Report suspected financial exploitation to Adult Protective Services",
+      "Ask the grandson to explain at the next visit",
       "Tell her to change banks"
      ],
-     "a": 1,
+     "a": 0,
      "why": "These are signs of financial exploitation of an older adult, which must be reported."
     },
     {
      "lvl": "reasoning",
      "q": "A 14-year-old girl in foster care has a 22-year-old \"boyfriend\" who bought her a phone and asks her to meet his friends. She says she loves him and is fine. What is the BEST response?",
      "o": [
-      "Respect her choice because she says she is fine",
       "Recognize signs of grooming for exploitation, ensure her safety and make the required reports",
+      "Respect her choice because she says she is fine",
       "Wait to see if anything happens"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Age difference, gifts and introductions to friends are classic grooming signs. A minor cannot consent; the worker acts to protect her and reports."
     }
    ]
@@ -575,33 +575,33 @@
      "lvl": "recall",
      "q": "The perspective that sees clients in the context of their environment, central to the biopsychosocial assessment, is called:",
      "o": [
+      "Psychoanalytic model",
       "Person-in-environment",
-      "Medical model",
-      "Psychoanalytic model"
+      "Medical model"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The person-in-environment perspective is core to social work assessment."
     },
     {
      "lvl": "application",
      "q": "During a biopsychosocial assessment, a client mentions he has had headaches and dizziness for weeks. Which domain does this belong to, and what should the social worker do?",
      "o": [
-      "Social; refer to a support group",
       "Biological; encourage a medical evaluation",
-      "Psychological; begin counseling for stress"
+      "Psychological; begin counseling for stress",
+      "Social; refer to a support group"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Physical symptoms are part of the biological domain and need medical evaluation."
     },
     {
      "lvl": "reasoning",
      "q": "A social worker completing an intake assessment learns early on that the client has thought about suicide in the last week. The intake form has many more sections. What should the social worker do FIRST?",
      "o": [
-      "Finish the intake form in order",
       "Assess the suicide risk before continuing",
-      "Make a note for the clinical team to review next week"
+      "Make a note for the clinical team to review next week",
+      "Finish the intake form in order"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Safety comes first. Assessment is flexible; risk must be assessed right away."
     }
    ]
@@ -626,11 +626,11 @@
      "lvl": "application",
      "q": "A social worker meets a client with an intellectual disability and her mother. The mother answers every question. What should the social worker do?",
      "o": [
+      "Ask the mother to wait outside without explanation",
       "Continue speaking with the mother, since she knows best",
-      "Speak directly to the client and invite her to answer, with her mother's help as needed",
-      "Ask the mother to wait outside without explanation"
+      "Speak directly to the client and invite her to answer, with her mother's help as needed"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Speak to the person directly and support her participation, involving the mother as the client wishes."
     },
     {
@@ -638,10 +638,10 @@
      "q": "A 60-year-old man with Down syndrome lives with his 85-year-old mother, who is becoming frail. Neither has made plans for the future. What is the BEST first step?",
      "o": [
       "Arrange a group home placement for the son",
-      "Meet with both to assess needs and wishes and begin future planning together",
-      "Wait until the mother can no longer care for him"
+      "Wait until the mother can no longer care for him",
+      "Meet with both to assess needs and wishes and begin future planning together"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Planning with both people, respecting the son's preferences, prevents a crisis later. Placing him without his input ignores self-determination."
     }
    ]
@@ -655,11 +655,11 @@
      "lvl": "recall",
      "q": "According to Erikson, the central task of adolescence is:",
      "o": [
-      "Industry vs. inferiority",
       "Identity vs. role confusion",
-      "Intimacy vs. isolation"
+      "Intimacy vs. isolation",
+      "Industry vs. inferiority"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Identity vs. role confusion is the adolescent stage."
     },
     {
@@ -667,10 +667,10 @@
      "q": "A 4-year-old believes that a tall thin glass holds more juice than a short wide glass with the same amount. According to Piaget, this is because he is in which stage?",
      "o": [
       "Concrete operational",
-      "Preoperational",
-      "Formal operational"
+      "Formal operational",
+      "Preoperational"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Preoperational children have not yet mastered conservation."
     },
     {
@@ -696,10 +696,10 @@
      "q": "According to Erikson, the central task of late adulthood is:",
      "o": [
       "Generativity vs. stagnation",
-      "Integrity vs. despair",
-      "Intimacy vs. isolation"
+      "Intimacy vs. isolation",
+      "Integrity vs. despair"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Integrity vs. despair is the final stage."
     },
     {
@@ -707,21 +707,21 @@
      "q": "A 75-year-old widower who recently stopped driving has become withdrawn and says, \"I'm just a burden now.\" What should the social worker do FIRST?",
      "o": [
       "Tell him that this is normal for his age",
-      "Assess for depression and suicide risk",
-      "Encourage him to get a new car"
+      "Encourage him to get a new car",
+      "Assess for depression and suicide risk"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Withdrawal and feeling like a burden are warning signs of depression and suicide, especially in older men."
     },
     {
      "lvl": "reasoning",
      "q": "An older woman with mild dementia wants to keep managing her own checkbook. Her son wants to take over all her finances. She has made a few small errors but no losses. What is the BEST approach?",
      "o": [
-      "Support the son taking over completely",
       "Explore supports that keep her involved, such as joint review or automatic bill pay",
-      "Tell the son he has no say in her finances"
+      "Tell the son he has no say in her finances",
+      "Support the son taking over completely"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The least restrictive option that preserves autonomy while reducing risk is best."
     }
    ]
@@ -736,19 +736,19 @@
      "q": "In Cross's model of Black identity development, the stage in which a person has an experience of racism that challenges their previous view is:",
      "o": [
       "Pre-encounter",
-      "Encounter",
-      "Internalization"
+      "Internalization",
+      "Encounter"
      ],
-     "a": 1,
+     "a": 2,
      "why": "The encounter stage is triggered by an experience that forces awareness of race."
     },
     {
      "lvl": "application",
      "q": "A teenager from a strict religious family begins questioning her family's beliefs and wants to explore her own views. According to Fowler, she is moving toward which stage?",
      "o": [
-      "Mythic-literal",
+      "Universalizing",
       "Individuative-reflective",
-      "Universalizing"
+      "Mythic-literal"
      ],
      "a": 1,
      "why": "Questioning and personally examining beliefs marks the move from synthetic-conventional to individuative-reflective faith."
@@ -757,11 +757,11 @@
      "lvl": "reasoning",
      "q": "A young Black man in a support group says he only trusts Black people and that white group members \"can't understand anything.\" What is the MOST appropriate understanding for the social worker?",
      "o": [
-      "He is showing hostility that should be confronted",
       "He may be in a stage of racial identity development, such as immersion, and his experience should be explored",
-      "He should be removed from the group"
+      "He should be removed from the group",
+      "He is showing hostility that should be confronted"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Strong identification with one's group and distrust of the dominant group can reflect a normal identity stage. Exploring his experience, while keeping the group safe for all, is the best approach."
     }
    ]
@@ -775,33 +775,33 @@
      "lvl": "recall",
      "q": "Consciously choosing to put a worry aside until later is called:",
      "o": [
-      "Repression",
       "Suppression",
-      "Denial"
+      "Denial",
+      "Repression"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Suppression is conscious; repression is unconscious."
     },
     {
      "lvl": "application",
      "q": "A woman who is angry at her supervisor comes home and yells at her teenage son for leaving dishes in the sink. This is an example of:",
      "o": [
-      "Projection",
       "Displacement",
-      "Reaction formation"
+      "Reaction formation",
+      "Projection"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Displacement redirects feelings from the real target to a safer one."
     },
     {
      "lvl": "reasoning",
      "q": "A client in early recovery insists that his relapse happened only because his coworkers drink and \"forced\" him to go to a bar. What is the MOST helpful response by the social worker?",
      "o": [
+      "Agree that his coworkers are responsible",
       "Confront him firmly about his rationalization",
-      "Acknowledge the pressures and gently explore his choices and coping options",
-      "Agree that his coworkers are responsible"
+      "Acknowledge the pressures and gently explore his choices and coping options"
      ],
-     "a": 1,
+     "a": 2,
      "why": "He is using rationalization. Harsh confrontation increases defensiveness; a supportive, exploring approach helps him take ownership."
     }
    ]
@@ -826,11 +826,11 @@
      "lvl": "application",
      "q": "A domestic violence survivor who has left her partner says he always seems to know where she is. What should the social worker include in safety planning?",
      "o": [
-      "Advice to change her hairstyle",
       "Checking her phone and accounts for tracking and location sharing",
+      "Advice to change her hairstyle",
       "Telling her to stay home"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Technology-facilitated abuse (GPS, stalkerware, shared accounts) is common. Digital safety is part of safety planning."
     },
     {
@@ -855,9 +855,9 @@
      "lvl": "recall",
      "q": "The process in which wealthier residents move into a lower-income neighborhood, raising costs and displacing long-time residents, is:",
      "o": [
-      "Urbanization",
+      "Globalization",
       "Gentrification",
-      "Globalization"
+      "Urbanization"
      ],
      "a": 1,
      "why": "Gentrification raises housing costs and often displaces existing residents."
@@ -877,11 +877,11 @@
      "lvl": "reasoning",
      "q": "After a hurricane, a social worker at a shelter meets many families with different needs. What should she do FIRST for a family that just arrived?",
      "o": [
+      "Refer them to long-term counseling",
       "Begin a full biopsychosocial assessment",
-      "Make sure their immediate safety and basic needs are met, and provide psychological first aid",
-      "Refer them to long-term counseling"
+      "Make sure their immediate safety and basic needs are met, and provide psychological first aid"
      ],
-     "a": 1,
+     "a": 2,
      "why": "After disasters, immediate safety, basic needs and psychological first aid come first; detailed assessment and long-term services come later."
     }
    ]
@@ -895,33 +895,33 @@
      "lvl": "recall",
      "q": "A person appointed by the Social Security Administration to manage benefits for someone unable to do so is a:",
      "o": [
-      "Guardian ad litem",
       "Representative payee",
+      "Guardian ad litem",
       "Durable power of attorney"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A representative payee manages Social Security or SSI benefits."
     },
     {
      "lvl": "application",
      "q": "A client wants to reduce impulsive spending. Which self-monitoring technique fits BEST?",
      "o": [
+      "Avoiding stores completely",
       "Keeping a daily log of purchases and feelings before buying",
-      "Giving all her money to her brother",
-      "Avoiding stores completely"
+      "Giving all her money to her brother"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Self-monitoring with a spending and feelings log increases awareness and supports self-control while keeping the client in charge."
     },
     {
      "lvl": "reasoning",
      "q": "A family asks a social worker to help them obtain full guardianship of their 19-year-old son with autism, who works part-time and manages most daily tasks. What is the BEST response?",
      "o": [
-      "Help them file for full guardianship",
       "Explore the son's wishes and less restrictive options, such as supported decision-making or a limited arrangement",
-      "Tell them guardianship is never appropriate"
+      "Tell them guardianship is never appropriate",
+      "Help them file for full guardianship"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Guardianship should be the least restrictive option needed. The son's abilities and wishes come first; supported decision-making may meet the family's concerns."
     }
    ]
@@ -932,11 +932,11 @@
    "lvl": "recall",
    "q": "Which DSM-5-TR severity level applies to a substance use disorder with 6 or more criteria?",
    "o": [
-    "Mild",
+    "Severe",
     "Moderate",
-    "Severe"
+    "Mild"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Mild is 2 to 3 criteria, moderate 4 to 5, severe 6 or more."
   },
   {
@@ -954,22 +954,22 @@
    "lvl": "recall",
    "q": "Which defense mechanism involves attributing one's own unacceptable feelings to another person?",
    "o": [
+    "Regression",
     "Projection",
-    "Sublimation",
-    "Regression"
+    "Sublimation"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Projection places one's own feelings onto someone else."
   },
   {
    "lvl": "application",
    "q": "An 8-year-old in a new foster home hoards food in his room. What is the MOST likely explanation?",
    "o": [
+    "An eating disorder",
     "Oppositional behavior",
-    "A response to past food insecurity or neglect",
-    "An eating disorder"
+    "A response to past food insecurity or neglect"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Hoarding food is common in children who experienced neglect or hunger; it is a survival response."
   },
   {
@@ -987,33 +987,33 @@
    "lvl": "application",
    "q": "A client with depression says he drinks every night to \"turn off my thoughts.\" Which approach is best practice?",
    "o": [
-    "Treat the depression first, then the drinking",
     "Integrated treatment that addresses both together",
-    "Refer him only to Alcoholics Anonymous"
+    "Refer him only to Alcoholics Anonymous",
+    "Treat the depression first, then the drinking"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Co-occurring disorders are best addressed with integrated treatment."
   },
   {
    "lvl": "recall",
    "q": "In Piaget's theory, understanding that an object still exists when it is out of sight develops during the:",
    "o": [
-    "Sensorimotor stage",
+    "Concrete operational stage",
     "Preoperational stage",
-    "Concrete operational stage"
+    "Sensorimotor stage"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Object permanence develops in the sensorimotor stage (birth to about 2)."
   },
   {
    "lvl": "application",
    "q": "A 6-year-old has bruises on his shins and knees. He plays soccer every day. What should the social worker conclude?",
    "o": [
+    "He should be removed from his home",
     "The bruises strongly suggest abuse",
-    "Bruises on bony areas like shins and knees are typical from active play",
-    "He should be removed from his home"
+    "Bruises on bony areas like shins and knees are typical from active play"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Injuries on bony prominences are common in active children. Concern rises with unusual locations or patterns."
   },
   {
@@ -1031,11 +1031,11 @@
    "lvl": "application",
    "q": "A woman says her partner calls her names, checks her phone and threatened to take the children if she leaves. Which tool best describes these tactics?",
    "o": [
-    "The Duluth Power and Control Wheel",
     "The genogram",
+    "The Duluth Power and Control Wheel",
     "The Ethical Principles Screen"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The Power and Control Wheel describes coercive tactics in abusive relationships."
   },
   {
@@ -1043,21 +1043,21 @@
    "q": "Gottman's research identified which behavior as the strongest predictor of divorce?",
    "o": [
     "Criticism",
-    "Contempt",
-    "Stonewalling"
+    "Stonewalling",
+    "Contempt"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Contempt is the strongest predictor among the Four Horsemen."
   },
   {
    "lvl": "application",
    "q": "A caregiver of a husband with dementia says she is exhausted and has no time for herself. Which service fits BEST?",
    "o": [
-    "Respite care",
     "Hospice",
+    "Respite care",
     "Foster care"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Respite care gives caregivers a break."
   },
   {
@@ -1065,30 +1065,30 @@
    "q": "In Cross's model, the stage marked by a secure racial identity and openness to others is:",
    "o": [
     "Pre-encounter",
-    "Immersion-emersion",
-    "Internalization"
+    "Internalization",
+    "Immersion-emersion"
    ],
-   "a": 2,
+   "a": 1,
    "why": "Internalization follows immersion-emersion and reflects a secure identity."
   },
   {
    "lvl": "application",
    "q": "A 17-year-old girl tells the school social worker she is dating a 25-year-old man. In Texas the age of consent is 17. What should the social worker do?",
    "o": [
-    "Report it as statutory rape",
     "Assess the relationship for coercion, exploitation and safety, and provide support",
-    "Ignore it because it is legal"
+    "Ignore it because it is legal",
+    "Report it as statutory rape"
    ],
-   "a": 1,
+   "a": 0,
    "why": "At 17 the relationship is not statutory rape in Texas, but the age gap calls for assessing coercion or exploitation."
   },
   {
    "lvl": "recall",
    "q": "Which option preserves the MOST decision-making rights for an adult with a disability?",
    "o": [
-    "Full guardianship",
+    "Limited guardianship",
     "Supported decision-making agreement",
-    "Limited guardianship"
+    "Full guardianship"
    ],
    "a": 1,
    "why": "Supported decision-making keeps the person's legal rights while providing help."
@@ -1097,33 +1097,33 @@
    "lvl": "application",
    "q": "During a biopsychosocial assessment, a refugee client says his faith community has helped him survive. How should this be recorded?",
    "o": [
-    "As a spiritual strength and support",
     "As a risk factor",
-    "It should not be recorded"
+    "It should not be recorded",
+    "As a spiritual strength and support"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Spiritual and community supports are strengths in the biopsychosocial-spiritual assessment."
   },
   {
    "lvl": "reasoning",
    "q": "A 70-year-old client with no history of memory problems becomes confused and agitated over two days after starting a new medication. Her daughter thinks it is dementia. What should the social worker do FIRST?",
    "o": [
+    "Suggest a dementia support group for the daughter",
     "Begin planning for memory care",
-    "Help arrange an urgent medical evaluation for possible delirium",
-    "Suggest a dementia support group for the daughter"
+    "Help arrange an urgent medical evaluation for possible delirium"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Sudden onset after a medication change suggests delirium, a medical emergency, not dementia."
   },
   {
    "lvl": "reasoning",
    "q": "A mother whose children were placed in foster care because of her substance use has completed treatment and has stable housing. The children's foster parents want to adopt. According to permanency planning, what should the social worker prioritize?",
    "o": [
-    "Adoption, because the children are settled",
     "Reunification, since the mother has addressed the reasons for removal",
+    "Adoption, because the children are settled",
     "Long-term foster care"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Reunification is usually the first permanency goal when it is safe. Adoption is considered when reunification is not possible."
   },
   {
@@ -1142,10 +1142,10 @@
    "q": "A family from Guatemala is referred because the 12-year-old daughter is missing school to care for her younger siblings while both parents work night shifts. The parents fear that contact with the school will lead to immigration problems. What is the BEST approach?",
    "o": [
     "Report the parents for educational neglect immediately",
-    "Engage the family with reassurance about confidentiality, explore child care and school supports, and address the parentification",
-    "Tell the family that school attendance is their problem"
+    "Tell the family that school attendance is their problem",
+    "Engage the family with reassurance about confidentiality, explore child care and school supports, and address the parentification"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The situation reflects economic and immigration stress, not willful neglect. Building trust and solving the child care problem protects the child's education."
   }
  ],

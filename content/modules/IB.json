@@ -2,7 +2,7 @@
  "code": "IB",
  "name": "Ethical service delivery",
  "area": "I. Values and ethics (35% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -15,11 +15,11 @@
      "lvl": "recall",
      "q": "A relationship in which a social worker is both a client's counselor and the client's landlord is called a:",
      "o": [
-      "Dual relationship",
       "Boundary crossing that is always acceptable",
+      "Dual relationship",
       "Conflict of values"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Being in more than one role with a client is a dual (or multiple) relationship. It is not automatically acceptable; it is unethical when there is a risk of exploitation or harm."
     },
     {
@@ -27,21 +27,21 @@
      "q": "A client says, \"You probably don't understand what it's like to lose a parent.\" The social worker lost her father last year. What is the BEST response?",
      "o": [
       "Describe her own grief in detail so the client feels understood",
-      "Briefly acknowledge the loss is hard and return the focus to the client's experience",
-      "Tell the client that personal questions are not allowed"
+      "Tell the client that personal questions are not allowed",
+      "Briefly acknowledge the loss is hard and return the focus to the client's experience"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Self-disclosure should be rare, brief and for the client's benefit. A long personal story shifts the focus to the worker; C shuts down the client."
     },
     {
      "lvl": "reasoning",
      "q": "A social worker in a small town learns that a new client is the owner of the only auto repair shop, where the worker takes her car. What should the social worker do FIRST?",
      "o": [
-      "Refer the client to another agency immediately",
       "Discuss the overlapping relationship with the client and set clear boundaries",
+      "Refer the client to another agency immediately",
       "Start taking her car to a shop in another town without telling anyone"
      ],
-     "a": 1,
+     "a": 0,
      "why": "In small communities some overlap cannot be avoided. The first step is to discuss it with the client and agree on boundaries, then consult and document. Referral is an option if the risk of harm is real, but it is not the automatic first step."
     }
    ]
@@ -56,19 +56,19 @@
      "q": "Self-determination may be limited when a client's actions pose a risk that is:",
      "o": [
       "Possible in the future",
-      "Serious, foreseeable and imminent",
-      "Disapproved of by the family"
+      "Disapproved of by the family",
+      "Serious, foreseeable and imminent"
      ],
-     "a": 1,
+     "a": 2,
      "why": "NASW 1.02 allows limits only for serious, foreseeable and imminent risk to self or others."
     },
     {
      "lvl": "application",
      "q": "A client with schizophrenia tells the social worker she stopped her medication because it makes her gain weight. What should the social worker do FIRST?",
      "o": [
-      "Tell her she must restart the medication",
+      "Call her family to make sure she takes it",
       "Explore her concerns and encourage her to discuss the side effects with her prescriber",
-      "Call her family to make sure she takes it"
+      "Tell her she must restart the medication"
      ],
      "a": 1,
      "why": "Explore the reasons and connect her with the prescriber. Ordering her to take it ignores self-determination, and calling family without consent breaches confidentiality."
@@ -78,10 +78,10 @@
      "q": "An 85-year-old man with full decision-making capacity wants to return home after a hip fracture instead of going to a rehabilitation facility. His son wants the facility. What should the social worker do?",
      "o": [
       "Support the son's plan because he is the family caregiver",
-      "Respect the client's decision and plan home supports to make it as safe as possible",
-      "Delay discharge until the client agrees with his son"
+      "Delay discharge until the client agrees with his son",
+      "Respect the client's decision and plan home supports to make it as safe as possible"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A competent adult decides where to live. The social worker respects the choice and reduces risk with supports such as home health and therapy. Delaying discharge to pressure him is coercive."
     }
    ]
@@ -96,10 +96,10 @@
      "q": "The standard for a mandated report of child abuse is:",
      "o": [
       "Proof of abuse",
-      "Reasonable suspicion",
-      "A confession from the parent"
+      "A confession from the parent",
+      "Reasonable suspicion"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Mandated reporters report reasonable suspicion. Investigation is the job of the protective agency."
     },
     {
@@ -118,10 +118,10 @@
      "q": "A client says he is angry at his former boss and \"could kill him,\" then laughs and says he is only venting. He has no history of violence and no plan. What should the social worker do FIRST?",
      "o": [
       "Call the police immediately",
-      "Assess the seriousness of the threat further",
-      "Ignore it because he said he was joking"
+      "Ignore it because he said he was joking",
+      "Assess the seriousness of the threat further"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Before breaking confidentiality, the social worker assesses intent, plan, means and history. If the threat turns out to be serious and imminent, protective action follows. Ignoring it skips the assessment; calling police first may be premature."
     }
    ]
@@ -135,11 +135,11 @@
      "lvl": "recall",
      "q": "In a SOAP note, the \"O\" section contains:",
      "o": [
+      "The plan for the next session",
       "The client's own description of the problem",
-      "Observable facts and what the worker saw",
-      "The plan for the next session"
+      "Observable facts and what the worker saw"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Objective: facts and observations. Subjective is what the client reports; Plan is next steps."
     },
     {
@@ -147,21 +147,21 @@
      "q": "A social worker realizes she wrote the wrong date on a paper case note last week. What should she do?",
      "o": [
       "Use correction fluid and write the right date",
-      "Draw one line through the error, write the correct date, and initial and date the change",
-      "Rewrite the whole page and throw away the original"
+      "Rewrite the whole page and throw away the original",
+      "Draw one line through the error, write the correct date, and initial and date the change"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Corrections must be transparent. Hiding or destroying the original is falsification."
     },
     {
      "lvl": "reasoning",
      "q": "A client's attorney asks the social worker to remove from the record a note in which the client admitted to drinking before a car accident. What is the BEST response?",
      "o": [
-      "Remove the note, since the client's interests come first",
       "Decline to alter the record and discuss the request with the supervisor",
+      "Remove the note, since the client's interests come first",
       "Rewrite the note in vaguer language"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Altering or removing accurate records is falsification, even to help a client. The social worker refuses, consults and documents the request. B protects both the client's long-term interests and the integrity of the record."
     }
    ]
@@ -175,11 +175,11 @@
      "lvl": "recall",
      "q": "Which program is federal health insurance mainly for people aged 65 and older?",
      "o": [
+      "TANF",
       "Medicaid",
-      "Medicare",
-      "TANF"
+      "Medicare"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Medicare serves people 65+ and some people with disabilities. Medicaid is for low-income people; TANF is cash assistance."
     },
     {
@@ -187,21 +187,21 @@
      "q": "A low-income single mother needs health coverage for her 6-year-old. She earns slightly too much for Medicaid. Which program should the social worker explore?",
      "o": [
       "Medicare",
-      "CHIP",
-      "SSDI"
+      "SSDI",
+      "CHIP"
      ],
-     "a": 1,
+     "a": 2,
      "why": "CHIP covers children in families whose income is above Medicaid limits."
     },
     {
      "lvl": "reasoning",
      "q": "Several clients at an agency lost benefits because a new state rule requires online applications, and many lack internet access. What is the social worker's BEST response?",
      "o": [
-      "Help each client apply individually and also document the pattern and advocate for alternative ways to apply",
       "Tell clients the rule is the state's decision and nothing can be done",
+      "Help each client apply individually and also document the pattern and advocate for alternative ways to apply",
       "Complete the applications for clients using their passwords"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The best response meets clients' immediate needs and addresses the policy barrier through advocacy. Using clients' passwords would violate their autonomy and privacy."
     }
    ]
@@ -215,33 +215,33 @@
      "lvl": "recall",
      "q": "Which law requires facilities that receive Medicare or Medicaid to inform patients of their right to make advance directives?",
      "o": [
-      "The Patient Self-Determination Act",
       "HIPAA",
+      "The Patient Self-Determination Act",
       "The Older Americans Act"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The Patient Self-Determination Act (1990) created this requirement."
     },
     {
      "lvl": "application",
      "q": "A patient wants to name her sister to make medical decisions if she becomes unable to. Which document fits BEST?",
      "o": [
-      "A living will",
       "A medical power of attorney",
-      "A financial power of attorney"
+      "A financial power of attorney",
+      "A living will"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A medical (health care) power of attorney names an agent for medical decisions. A living will states treatment wishes; a financial POA covers money."
     },
     {
      "lvl": "reasoning",
      "q": "A terminally ill patient with capacity asks the social worker about stopping dialysis. The social worker's religion opposes this. What is the MOST appropriate response?",
      "o": [
-      "Tell the patient that stopping treatment is wrong",
       "Explore the patient's wishes and provide information about options, including hospice",
-      "Refuse to discuss it and ask a colleague to take the case without telling the patient why"
+      "Refuse to discuss it and ask a colleague to take the case without telling the patient why",
+      "Tell the patient that stopping treatment is wrong"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A competent patient can refuse treatment. The social worker supports an informed decision and does not impose personal beliefs. If personal views interfere, the worker consults and may arrange a respectful transfer, but not by abandoning the patient."
     }
    ]
@@ -255,33 +255,33 @@
      "lvl": "recall",
      "q": "A supervisor being held legally responsible for a supervisee's negligent actions is called:",
      "o": [
-      "Vicarious liability",
       "Countertransference",
+      "Vicarious liability",
       "Informed consent"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Vicarious liability (respondeat superior) makes supervisors share responsibility for supervisees' work."
     },
     {
      "lvl": "application",
      "q": "A supervisor is giving a supervisee a poor performance evaluation. What does ethical practice require?",
      "o": [
-      "Use evaluation criteria that were shared with the supervisee in advance",
+      "Ask the supervisee's coworkers to vote on it",
       "Give the evaluation without explanation",
-      "Ask the supervisee's coworkers to vote on it"
+      "Use evaluation criteria that were shared with the supervisee in advance"
      ],
-     "a": 0,
+     "a": 2,
      "why": "NASW 3.01: evaluations must be fair and respectful, based on clear criteria."
     },
     {
      "lvl": "reasoning",
      "q": "A program director must cut services because of a budget reduction. What is the BEST way to decide which clients keep services?",
      "o": [
+      "Keep services for clients who have been with the agency longest, without telling others",
       "Let each worker decide for their own clients",
-      "Develop clear, nondiscriminatory criteria and apply them consistently",
-      "Keep services for clients who have been with the agency longest, without telling others"
+      "Develop clear, nondiscriminatory criteria and apply them consistently"
      ],
-     "a": 1,
+     "a": 2,
      "why": "NASW 3.07: allocation should be open, fair and consistent. Ad hoc or hidden decisions risk discrimination and are not transparent."
     }
    ]
@@ -295,33 +295,33 @@
      "lvl": "recall",
      "q": "Billing a more expensive service than the one actually provided is called:",
      "o": [
-      "Upcoding",
       "Utilization review",
+      "Upcoding",
       "Preauthorization"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Upcoding is a form of billing fraud. Utilization review and preauthorization are managed care tools."
     },
     {
      "lvl": "application",
      "q": "A client misses a session without calling. The agency's written policy, explained at intake, includes a missed-appointment fee. What may the social worker do?",
      "o": [
+      "Record the session as held",
       "Bill the insurance company for the session",
-      "Charge the client the missed-appointment fee",
-      "Record the session as held"
+      "Charge the client the missed-appointment fee"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A fee disclosed in advance can be charged to the client. Billing insurance or recording a session that did not happen is fraud."
     },
     {
      "lvl": "reasoning",
      "q": "A client's managed care plan denies more sessions, but the social worker believes the client still needs services. What should the social worker do FIRST?",
      "o": [
+      "Change the diagnosis to one that the plan will cover",
       "End services right away",
-      "Discuss the situation with the client and file an appeal with supporting documentation",
-      "Change the diagnosis to one that the plan will cover"
+      "Discuss the situation with the client and file an appeal with supporting documentation"
      ],
-     "a": 1,
+     "a": 2,
      "why": "The social worker advocates through the appeal process and involves the client in planning. Ending abruptly risks abandonment, and changing a diagnosis to get payment is fraud."
     }
    ]
@@ -335,31 +335,31 @@
      "lvl": "recall",
      "q": "When providing services by video, a social worker generally must be licensed in the state where:",
      "o": [
+      "The agency's main office is",
       "The social worker lives",
-      "The client is located at the time of the session",
-      "The agency's main office is"
+      "The client is located at the time of the session"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Licensing follows the client's location at the time of service."
     },
     {
      "lvl": "application",
      "q": "A current client sends the social worker a friend request on a personal social media account. What should the social worker do?",
      "o": [
-      "Accept it to strengthen the relationship",
       "Decline and discuss the agency's social media policy with the client at the next session",
-      "Ignore it and say nothing"
+      "Ignore it and say nothing",
+      "Accept it to strengthen the relationship"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Declining protects boundaries and confidentiality; discussing it explains the reason so the client does not feel rejected."
     },
     {
      "lvl": "reasoning",
      "q": "During a video session, a client says she has taken a large amount of pills. The connection then drops. The social worker verified her location at the start. What should the social worker do FIRST?",
      "o": [
-      "Wait 10 minutes to see whether she reconnects",
+      "Send her an email asking her to call back",
       "Call emergency services for her location",
-      "Send her an email asking her to call back"
+      "Wait 10 minutes to see whether she reconnects"
      ],
      "a": 1,
      "why": "A possible overdose is a medical emergency. Because location was verified, the social worker can send help right away. This is why verifying location and having an emergency plan matter."
@@ -386,11 +386,11 @@
      "lvl": "application",
      "q": "As termination approaches, a client who had been doing well suddenly reports that old problems have returned. This is MOST likely:",
      "o": [
-      "A sign that termination should be cancelled",
       "A common reaction to ending services",
+      "A sign that termination should be cancelled",
       "Proof that the intervention failed"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Regression is a common reaction to ending. The worker explores the feelings about termination before deciding to extend services."
     },
     {
@@ -398,10 +398,10 @@
      "q": "A client has not paid for services in two months. Fees were explained at intake. The client recently disclosed suicidal thoughts. What should the social worker do?",
      "o": [
       "Terminate services because of nonpayment",
-      "Continue services while addressing the payment issue and safety, and explore lower-cost options",
-      "Refer the client to the emergency room and close the case"
+      "Refer the client to the emergency room and close the case",
+      "Continue services while addressing the payment issue and safety, and explore lower-cost options"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Termination for nonpayment is not allowed when the client poses an imminent danger. Safety comes first; the worker addresses payment and continuity without abandoning the client."
     }
    ]
@@ -412,11 +412,11 @@
    "lvl": "recall",
    "q": "Under the NASW Code of Ethics, sexual activity with a current client is:",
    "o": [
-    "Allowed if the client consents",
     "Never allowed",
-    "Allowed after supervisor approval"
+    "Allowed after supervisor approval",
+    "Allowed if the client consents"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Sexual contact with current clients is prohibited under any circumstances."
   },
   {
@@ -424,10 +424,10 @@
    "q": "A client offers to repair the social worker's roof in exchange for sessions, because he cannot pay. What is the BEST response?",
    "o": [
     "Accept, since it helps the client",
-    "Decline the barter and explore sliding-scale fees or other low-cost options",
-    "Accept but ask him not to tell anyone"
+    "Accept but ask him not to tell anyone",
+    "Decline the barter and explore sliding-scale fees or other low-cost options"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Bartering carries a high risk of conflict and exploitation, and the worker carries the burden to show it is not harmful. Sliding scales or referrals solve the payment problem without a dual relationship."
   },
   {
@@ -456,9 +456,9 @@
    "lvl": "recall",
    "q": "Which program provides cash assistance to low-income families with children, with a lifetime limit of 5 years of federal benefits?",
    "o": [
-    "SSI",
+    "Medicare",
     "TANF",
-    "Medicare"
+    "SSI"
    ],
    "a": 1,
    "why": "TANF was created by the 1996 welfare reform law, with work requirements and time limits."
@@ -467,9 +467,9 @@
    "lvl": "application",
    "q": "A hospital patient with capacity refuses surgery that the doctors recommend. What is the social worker's role?",
    "o": [
-    "Convince the patient to accept the surgery",
+    "Ask the family to sign consent instead",
     "Make sure the patient understands the options and consequences, and respect the decision",
-    "Ask the family to sign consent instead"
+    "Convince the patient to accept the surgery"
    ],
    "a": 1,
    "why": "A competent adult may refuse treatment. The social worker supports an informed decision."
@@ -479,8 +479,8 @@
    "q": "A note that records the client's words, the worker's observations, an assessment and a plan follows which format?",
    "o": [
     "SOAP",
-    "IEP",
-    "DSM"
+    "DSM",
+    "IEP"
    ],
    "a": 0,
    "why": "SOAP: Subjective, Objective, Assessment, Plan."
@@ -489,31 +489,31 @@
    "lvl": "application",
    "q": "A social worker providing services by video wants to make sure she can respond to an emergency. At the start of each session she should:",
    "o": [
-    "Confirm the client's identity and current location",
     "Ask the client to keep the camera off",
-    "Record the session without consent"
+    "Record the session without consent",
+    "Confirm the client's identity and current location"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Verifying identity and location lets the worker apply the right laws and send help in an emergency."
   },
   {
    "lvl": "recall",
    "q": "Supervisors evaluating supervisees should:",
    "o": [
-    "Use fair and respectful evaluations based on clear criteria",
     "Keep criteria secret to avoid arguments",
+    "Use fair and respectful evaluations based on clear criteria",
     "Base evaluations on personal friendship"
    ],
-   "a": 0,
+   "a": 1,
    "why": "NASW 3.01 requires fair, respectful evaluations based on clear criteria."
   },
   {
    "lvl": "reasoning",
    "q": "A school social worker's caseload has doubled, and she cannot see all students. Her principal asks her to write that she met with students she only saw in the hallway. What should she do FIRST?",
    "o": [
-    "Write the notes as asked, since the principal is her supervisor",
+    "Stop seeing any students until the caseload is reduced",
     "Decline to falsify records and discuss caseload solutions with the principal",
-    "Stop seeing any students until the caseload is reduced"
+    "Write the notes as asked, since the principal is her supervisor"
    ],
    "a": 1,
    "why": "Falsifying records is never acceptable. She declines and works on solutions (prioritizing high-need students, requesting resources). Stopping all services would abandon students."
@@ -522,11 +522,11 @@
    "lvl": "application",
    "q": "A client's insurance plan denies further sessions. The client still has needs. What is the BEST action?",
    "o": [
-    "Change the diagnosis so the plan will pay",
     "File an appeal and plan with the client for continued care",
-    "End services at the last approved session without discussion"
+    "End services at the last approved session without discussion",
+    "Change the diagnosis so the plan will pay"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Advocate through the appeal and plan for continuity. Changing a diagnosis for payment is fraud; abrupt ending risks abandonment."
   },
   {
@@ -534,21 +534,21 @@
    "q": "Hospice care under Medicare is generally for patients with a prognosis of:",
    "o": [
     "One year or less",
-    "Six months or less",
-    "Three months or less"
+    "Three months or less",
+    "Six months or less"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Hospice eligibility usually requires certification of a prognosis of six months or less if the illness runs its normal course."
   },
   {
    "lvl": "application",
    "q": "A social worker is leaving her agency in one month. What should she do with her current clients?",
    "o": [
+    "Close all cases so the new worker starts fresh",
     "Tell them on her last day",
-    "Tell them promptly, review progress, and help them transfer to another worker",
-    "Close all cases so the new worker starts fresh"
+    "Tell them promptly, review progress, and help them transfer to another worker"
    ],
-   "a": 1,
+   "a": 2,
    "why": "NASW 1.17: when leaving, inform clients promptly and help with the transition, considering their needs and preferences."
   },
   {
@@ -556,19 +556,19 @@
    "q": "A client tells the social worker that his ex-wife \"will get what she deserves\" this weekend and that he bought a gun yesterday. He has a history of domestic violence. What should the social worker do FIRST?",
    "o": [
     "Keep the information confidential",
-    "Take protective action according to state law, such as notifying law enforcement",
-    "Schedule another session next week to explore his anger"
+    "Schedule another session next week to explore his anger",
+    "Take protective action according to state law, such as notifying law enforcement"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A specific threat, an identifiable victim, means, and history show a serious, foreseeable and imminent risk. Confidentiality yields; the social worker takes protective steps allowed by law (in Texas, informing law enforcement or medical personnel)."
   },
   {
    "lvl": "reasoning",
    "q": "A social worker in a rural town is the only provider of a needed service. A new client is her child's soccer coach. What is the MOST appropriate action?",
    "o": [
-    "Refuse to serve the client",
+    "Serve the client and keep the overlap private, even from the supervisor",
     "Serve the client after discussing boundaries, consulting a supervisor and documenting",
-    "Serve the client and keep the overlap private, even from the supervisor"
+    "Refuse to serve the client"
    ],
    "a": 1,
    "why": "When a dual relationship cannot be avoided and referral is not realistic, the social worker sets clear boundaries, consults and documents. Refusing leaves the client without services; hiding it removes safeguards."

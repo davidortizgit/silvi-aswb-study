@@ -2,7 +2,7 @@
  "code": "IIC",
  "name": "Assessment practices",
  "area": "II. Assessment and planning (33% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -15,11 +15,11 @@
      "lvl": "recall",
      "q": "Which program provides food assistance specifically to pregnant women, infants and children under 5?",
      "o": [
+      "TANF",
       "WIC",
-      "SSI",
-      "TANF"
+      "SSI"
      ],
-     "a": 0,
+     "a": 1,
      "why": "WIC serves pregnant and postpartum women, infants and young children."
     },
     {
@@ -27,19 +27,19 @@
      "q": "A social worker refers a client to a clinic that only speaks English, but the client speaks only Vietnamese. Which factor of resource fit was overlooked?",
      "o": [
       "Eligibility",
-      "Accessibility",
-      "Quality"
+      "Quality",
+      "Accessibility"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Language is an accessibility barrier."
     },
     {
      "lvl": "reasoning",
      "q": "A client was referred to a food pantry but did not go. What should the social worker do FIRST?",
      "o": [
-      "Close the referral",
+      "Refer the client to a different pantry",
       "Ask the client what got in the way",
-      "Refer the client to a different pantry"
+      "Close the referral"
      ],
      "a": 1,
      "why": "Exploring barriers comes before choosing another resource."
@@ -55,9 +55,9 @@
      "lvl": "recall",
      "q": "Which of these is a measurable objective?",
      "o": [
-      "Client will improve communication with her son",
+      "Client will feel better about herself",
       "Client will attend four family sessions by May 30",
-      "Client will feel better about herself"
+      "Client will improve communication with her son"
      ],
      "a": 1,
      "why": "Attendance with a number and date can be measured."
@@ -66,11 +66,11 @@
      "lvl": "application",
      "q": "A social worker in an emergency shelter must see three new clients at once. One reports chest pain, one needs a bus pass and one wants help with a job application. Who should be seen FIRST?",
      "o": [
-      "The client with chest pain",
       "The client needing a bus pass",
-      "The client with the job application"
+      "The client with the job application",
+      "The client with chest pain"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Triage puts possible medical emergencies first."
     },
     {
@@ -95,33 +95,33 @@
      "lvl": "recall",
      "q": "Combining the best research evidence with practitioner expertise and client values is called:",
      "o": [
-      "Evidence-based practice",
       "Task-centered practice",
-      "Psychoanalysis"
+      "Psychoanalysis",
+      "Evidence-based practice"
      ],
-     "a": 0,
+     "a": 2,
      "why": "That is the standard definition of evidence-based practice."
     },
     {
      "lvl": "application",
      "q": "A woman reports that her husband hits her and asks for couples counseling to improve their marriage. What is the MOST appropriate response?",
      "o": [
-      "Begin couples counseling right away",
       "Meet with her individually to assess safety and offer domestic violence resources",
-      "Refer both to a group for couples"
+      "Refer both to a group for couples",
+      "Begin couples counseling right away"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Couples work is contraindicated while there is active violence; safety comes first."
     },
     {
      "lvl": "reasoning",
      "q": "A 75-year-old man with mild memory loss feels isolated since his wife died. Which modality is the BEST first choice?",
      "o": [
-      "Intensive individual insight-oriented therapy",
       "A bereavement support group for older adults, with transportation help",
+      "Intensive individual insight-oriented therapy",
       "Family therapy with his adult children"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A group addresses both grief and isolation and fits his life stage; practical support makes it accessible."
     }
    ]
@@ -146,11 +146,11 @@
      "lvl": "application",
      "q": "A client from a collectivist culture says she cannot decide about moving her mother into a nursing home without talking to her brothers. What should the social worker do?",
      "o": [
-      "Tell her it is her decision alone",
       "Respect this and offer a family meeting",
-      "Make the decision for her to save time"
+      "Make the decision for her to save time",
+      "Tell her it is her decision alone"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Respecting the client's preferred decision-making process is culturally responsive practice."
     },
     {
@@ -158,10 +158,10 @@
      "q": "A Muslim client fasting during Ramadan is referred to a daytime cooking class as part of a nutrition plan. What is the BEST response?",
      "o": [
       "Keep the plan as is, since nutrition is important",
-      "Discuss timing with the client and adjust the plan to respect her fasting",
-      "Tell her she should not fast while in treatment"
+      "Tell her she should not fast while in treatment",
+      "Discuss timing with the client and adjust the plan to respect her fasting"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Adapting the plan to the client's religious practice respects culture and keeps her engaged."
     }
    ]
@@ -175,9 +175,9 @@
      "lvl": "recall",
      "q": "Which is the BEST indicator that a client is ready for termination?",
      "o": [
-      "The client has had one good week",
+      "The agency needs to open a spot",
       "The client has met goals and can use new skills independently",
-      "The agency needs to open a spot"
+      "The client has had one good week"
      ],
      "a": 1,
      "why": "Achieved goals and independent use of skills indicate readiness."
@@ -186,22 +186,22 @@
      "lvl": "application",
      "q": "As termination approaches, a client who had been doing well reports that old problems have returned. The social worker should FIRST:",
      "o": [
-      "Cancel termination and continue indefinitely",
       "Explore the client's feelings about ending",
+      "Cancel termination and continue indefinitely",
       "Refer the client to another agency"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Regression near termination is common and often linked to feelings about the ending."
     },
     {
      "lvl": "reasoning",
      "q": "A client has met all goals, but says he is afraid to stop because \"things could go wrong again.\" What is the BEST response?",
      "o": [
-      "Continue weekly services indefinitely",
       "Acknowledge his fear, review his progress and coping plan, and taper sessions with a follow-up option",
+      "Continue weekly services indefinitely",
       "End services immediately to build independence"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Tapering with a relapse plan and a way to return balances independence and support."
     }
    ]
@@ -215,11 +215,11 @@
      "lvl": "recall",
      "q": "Which medication requires regular blood tests because the difference between a helpful and a toxic dose is small?",
      "o": [
-      "Lithium",
       "Sertraline",
+      "Lithium",
       "Buspirone"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Lithium has a narrow therapeutic range and requires blood monitoring."
     },
     {
@@ -227,19 +227,19 @@
      "q": "A client started an antidepressant 10 days ago and says it is not working, so he wants to stop. What should the social worker do?",
      "o": [
       "Agree he should stop",
-      "Explain that these medications often take several weeks, and encourage him to talk with his prescriber before changing anything",
-      "Tell him to double the dose"
+      "Tell him to double the dose",
+      "Explain that these medications often take several weeks, and encourage him to talk with his prescriber before changing anything"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Antidepressants take weeks to work; decisions about medication belong to the prescriber."
     },
     {
      "lvl": "reasoning",
      "q": "An older client taking several medications, including an over-the-counter sleep aid, has become confused and has fallen twice this month. What should the social worker do FIRST?",
      "o": [
-      "Tell her to stop the sleep aid",
+      "Assume the confusion is dementia and refer to memory care",
       "Help arrange a prompt medical and medication review with her doctor or pharmacist",
-      "Assume the confusion is dementia and refer to memory care"
+      "Tell her to stop the sleep aid"
      ],
      "a": 1,
      "why": "Confusion and falls with polypharmacy and sedating OTC drugs need medical review. The social worker does not give medication advice or diagnose."
@@ -252,11 +252,11 @@
    "lvl": "recall",
    "q": "Which number connects people with local health and human services across Texas?",
    "o": [
-    "2-1-1",
     "9-1-1",
+    "2-1-1",
     "4-1-1"
    ],
-   "a": 0,
+   "a": 1,
    "why": "2-1-1 is the information and referral line."
   },
   {
@@ -274,44 +274,44 @@
    "lvl": "recall",
    "q": "Stiffness, tremor and restlessness caused by older antipsychotic medications are called:",
    "o": [
-    "Serotonin syndrome",
     "Extrapyramidal symptoms",
-    "Withdrawal"
+    "Withdrawal",
+    "Serotonin syndrome"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Extrapyramidal symptoms are movement side effects of antipsychotics."
   },
   {
    "lvl": "application",
    "q": "A social worker is planning services for a family from a culture where elders make important decisions. Which action BEST fits culturally responsive planning?",
    "o": [
-    "Ask the family who they would like involved in decisions",
+    "Assume all families from that culture are the same",
     "Exclude the elders to protect the client's independence",
-    "Assume all families from that culture are the same"
+    "Ask the family who they would like involved in decisions"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Asking the family respects their preferences without stereotyping."
   },
   {
    "lvl": "recall",
    "q": "Which is a common reaction as clients approach termination?",
    "o": [
+    "Loss of all skills learned",
     "Temporary regression or return of old problems",
-    "Immediate improvement in all areas",
-    "Loss of all skills learned"
+    "Immediate improvement in all areas"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Regression near termination is common and should be discussed."
   },
   {
    "lvl": "application",
    "q": "A client in a rural area needs counseling, but the nearest clinic is two hours away and she has no car. Which option BEST addresses accessibility?",
    "o": [
-    "Refer her to the distant clinic anyway",
     "Explore telehealth options and transportation assistance",
+    "Refer her to the distant clinic anyway",
     "Tell her counseling is not available"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Telehealth and transportation help address access barriers."
   },
   {
@@ -340,22 +340,22 @@
    "lvl": "recall",
    "q": "In Maslow's hierarchy, which needs must usually be met first?",
    "o": [
-    "Esteem needs",
     "Physiological needs",
-    "Self-actualization"
+    "Self-actualization",
+    "Esteem needs"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Food, water, shelter and other physiological needs form the base."
   },
   {
    "lvl": "application",
    "q": "A client taking alprazolam (Xanax) mentions that he drinks several beers every night. What should the social worker do?",
    "o": [
+    "Tell him to stop the medication",
     "Nothing, since it is a medical issue",
-    "Express concern about the combined risk and encourage him to discuss it with his prescriber",
-    "Tell him to stop the medication"
+    "Express concern about the combined risk and encourage him to discuss it with his prescriber"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Benzodiazepines with alcohol are dangerous; the social worker raises the concern and refers to the prescriber."
   },
   {
@@ -363,21 +363,21 @@
    "q": "A client has met her treatment goals and wants to end services. What should the social worker do?",
    "o": [
     "Insist on continuing for another six months",
-    "Review progress, plan for maintaining gains, and explain how to return if needed",
-    "End services without a final session"
+    "End services without a final session",
+    "Review progress, plan for maintaining gains, and explain how to return if needed"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Planned termination includes review, a maintenance plan and an open door."
   },
   {
    "lvl": "recall",
    "q": "A woman with a 2-year-old and low income would MOST likely be eligible for which program?",
    "o": [
+    "SSDI",
     "Medicare",
-    "WIC",
-    "SSDI"
+    "WIC"
    ],
-   "a": 1,
+   "a": 2,
    "why": "WIC serves low-income women, infants and children under 5."
   },
   {
@@ -385,10 +385,10 @@
    "q": "A homeless client tells the social worker he wants help reconnecting with his estranged daughter. He also reports he has not taken his insulin for a week. What should the social worker do FIRST?",
    "o": [
     "Help him write a letter to his daughter",
-    "Arrange immediate medical care for his diabetes",
-    "Find him permanent housing"
+    "Find him permanent housing",
+    "Arrange immediate medical care for his diabetes"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A possible medical emergency comes first in triage; the client's relational goal remains in the plan."
   },
   {
@@ -396,10 +396,10 @@
    "q": "A Spanish-speaking family's service plan was written in English and they have not completed any tasks. The parents say they agreed in the meeting. What is the MOST likely issue, and the best action?",
    "o": [
     "The family is resistant; report noncompliance",
-    "The plan may not have been fully understood; review it with them in Spanish and confirm understanding",
-    "The tasks are too easy; add more tasks"
+    "The tasks are too easy; add more tasks",
+    "The plan may not have been fully understood; review it with them in Spanish and confirm understanding"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Language barriers often explain unmet tasks. Reviewing the plan in their language with teach-back is the best next step."
   },
   {
@@ -407,10 +407,10 @@
    "q": "A client with schizophrenia says his antipsychotic medication has made him gain 30 pounds and he wants to stop taking it. What is the BEST response?",
    "o": [
     "Tell him the weight gain is not important compared to his symptoms",
-    "Validate his concern, explain the risks of stopping suddenly, and help him bring this to his prescriber, who may have alternatives",
-    "Support his decision to stop"
+    "Support his decision to stop",
+    "Validate his concern, explain the risks of stopping suddenly, and help him bring this to his prescriber, who may have alternatives"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Side effects are a real barrier. The social worker validates, does not give medical advice, and helps him talk with the prescriber."
   }
  ],

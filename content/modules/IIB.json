@@ -2,7 +2,7 @@
  "code": "IIB",
  "name": "Assessment methods and techniques",
  "area": "II. Assessment and planning (33% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -15,33 +15,33 @@
      "lvl": "recall",
      "q": "Which factor is the strongest single predictor of a future suicide attempt?",
      "o": [
-      "A previous suicide attempt",
       "Being married",
+      "A previous suicide attempt",
       "Having a job"
      ],
-     "a": 0,
+     "a": 1,
      "why": "A prior attempt is the strongest predictor of future suicide."
     },
     {
      "lvl": "application",
      "q": "A client says, \"I don't see the point of anything anymore.\" What should the social worker do FIRST?",
      "o": [
-      "Reassure the client that things will get better",
       "Ask directly whether the client is thinking about suicide",
+      "Reassure the client that things will get better",
       "Suggest the client take a vacation"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Statements of hopelessness call for a direct question about suicide."
     },
     {
      "lvl": "reasoning",
      "q": "A client with depression says she has thought about overdosing on her pills and has a full bottle at home, but she says she would never do it because of her children. What is the BEST response?",
      "o": [
-      "Accept her reassurance and end the session",
       "Complete a safety plan with her, including reducing access to the pills, and arrange close follow-up",
+      "Accept her reassurance and end the session",
       "Call 911 immediately"
      ],
-     "a": 1,
+     "a": 0,
      "why": "She has ideation and access to means, with protective factors and no stated intent. A safety plan with means restriction and follow-up fits a moderate level of risk. Emergency services would be needed if risk became imminent."
     }
    ]
@@ -55,33 +55,33 @@
      "lvl": "recall",
      "q": "A social worker says, \"So you've been sleeping only four hours a night since you lost your job.\" This technique is:",
      "o": [
-      "Paraphrasing",
       "Confronting",
+      "Paraphrasing",
       "Reframing"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Restating the content of the client's message is paraphrasing."
     },
     {
      "lvl": "application",
      "q": "A client says he wants to stay sober, but he has gone to bars three times this week. What technique would point this out respectfully?",
      "o": [
-      "Confronting the discrepancy",
+      "Changing the subject",
       "Giving advice",
-      "Changing the subject"
+      "Confronting the discrepancy"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Confronting highlights the gap between goals and actions, within a respectful relationship."
     },
     {
      "lvl": "reasoning",
      "q": "At the start of a first interview, a client sits with arms crossed and answers \"I don't know\" to most questions. What should the social worker do FIRST?",
      "o": [
-      "Ask more closed-ended questions to get the facts",
       "Acknowledge the client's discomfort and explain the purpose of the meeting",
-      "Tell the client that cooperation is required"
+      "Tell the client that cooperation is required",
+      "Ask more closed-ended questions to get the facts"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Engagement comes first: acknowledging feelings and clarifying purpose builds trust. More questions or pressure would increase resistance."
     }
    ]
@@ -95,20 +95,20 @@
      "lvl": "recall",
      "q": "Breaking a large problem into smaller, manageable parts is called:",
      "o": [
-      "Partializing",
       "Generalizing",
-      "Reframing"
+      "Reframing",
+      "Partializing"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Partializing helps clients work on one part at a time."
     },
     {
      "lvl": "application",
      "q": "A school refers a teenager for \"defiance,\" but the teen says the real problem is being bullied. What should the social worker do FIRST?",
      "o": [
-      "Focus on the defiance, as the school requested",
+      "Tell the teen to report bullying to the principal",
       "Explore the teen's concern about bullying",
-      "Tell the teen to report bullying to the principal"
+      "Focus on the defiance, as the school requested"
      ],
      "a": 1,
      "why": "Start where the client is. Exploring the bullying may also explain the behavior."
@@ -135,20 +135,20 @@
      "lvl": "recall",
      "q": "A diagram that shows a family's relationships with outside systems such as school, work and church is a:",
      "o": [
-      "Genogram",
       "Ecomap",
-      "Timeline"
+      "Timeline",
+      "Genogram"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The ecomap shows connections to external systems; the genogram shows family structure across generations."
     },
     {
      "lvl": "application",
      "q": "A social worker wants to understand patterns of alcoholism and divorce across three generations of a client's family. Which tool should she use?",
      "o": [
-      "Ecomap",
+      "PHQ-9",
       "Genogram",
-      "PHQ-9"
+      "Ecomap"
      ],
      "a": 1,
      "why": "A genogram maps family members and intergenerational patterns."
@@ -157,11 +157,11 @@
      "lvl": "reasoning",
      "q": "A client scores high on a depression screening tool (PHQ-9) during intake at a community agency. What should the Bachelors-level social worker do NEXT?",
      "o": [
-      "Tell the client she has major depression",
       "Assess suicide risk and refer for clinical evaluation",
+      "Tell the client she has major depression",
       "Ignore the score because screening tools are often wrong"
      ],
-     "a": 1,
+     "a": 0,
      "why": "A positive screen calls for risk assessment and referral for diagnosis, which is outside the Bachelors scope."
     }
    ]
@@ -175,33 +175,33 @@
      "lvl": "recall",
      "q": "The CAGE questionnaire screens for:",
      "o": [
+      "Anxiety",
       "Depression",
-      "Alcohol problems",
-      "Anxiety"
+      "Alcohol problems"
      ],
-     "a": 1,
+     "a": 2,
      "why": "CAGE asks about Cutting down, Annoyance, Guilt and Eye-openers related to drinking."
     },
     {
      "lvl": "application",
      "q": "A 6-year-old says, \"My uncle does bad things to me.\" What should the social worker say NEXT?",
      "o": [
-      "\"Did he touch your private parts?\"",
       "\"Can you tell me more about that?\"",
+      "\"Did he touch your private parts?\"",
       "\"Your uncle wouldn't do that, would he?\""
      ],
-     "a": 1,
+     "a": 0,
      "why": "Open, non-leading prompts let the child tell in her own words. Leading questions can contaminate a later investigation."
     },
     {
      "lvl": "reasoning",
      "q": "A middle-aged client becomes defensive when asked about alcohol use during an intake for depression. What is the BEST approach?",
      "o": [
-      "Skip the topic to protect rapport",
       "Explain why the question matters for his depression care and normalize it, then ask again in a nonjudgmental way",
-      "Tell him that defensiveness proves he has a problem"
+      "Tell him that defensiveness proves he has a problem",
+      "Skip the topic to protect rapport"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Explaining purpose and normalizing reduces shame. Skipping leaves an important factor unassessed; labeling increases defensiveness."
     }
    ]
@@ -215,22 +215,22 @@
      "lvl": "recall",
      "q": "Making a plan and taking action to change a stressful situation is an example of:",
      "o": [
+      "Avoidant coping",
       "Emotion-focused coping",
-      "Problem-focused coping",
-      "Avoidant coping"
+      "Problem-focused coping"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Problem-focused coping aims to change the situation itself."
     },
     {
      "lvl": "application",
      "q": "A social worker asks a client, \"What has helped you get through difficult times in the past?\" The purpose of this question is to:",
      "o": [
-      "Assess the client's coping strengths and resources",
+      "Confront the client's denial",
       "Test the client's memory",
-      "Confront the client's denial"
+      "Assess the client's coping strengths and resources"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Coping questions identify strengths and resources to build on."
     },
     {
@@ -238,10 +238,10 @@
      "q": "A woman whose husband died suddenly says she copes by going to work every day and keeping busy, but she avoids talking about him and has started drinking every night. What is the BEST assessment?",
      "o": [
       "Her coping is healthy because she keeps working",
-      "She shows some adaptive coping, but avoidance and nightly drinking are risk signs to explore",
-      "She has alcohol use disorder"
+      "She has alcohol use disorder",
+      "She shows some adaptive coping, but avoidance and nightly drinking are risk signs to explore"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Assess the whole picture: work routine is a strength, but avoidance and drinking may be maladaptive. Diagnosis is not the Bachelors role."
     }
    ]
@@ -255,33 +255,33 @@
      "lvl": "recall",
      "q": "In the Transtheoretical Model, a client who is aware of the problem but unsure whether to change is in which stage?",
      "o": [
-      "Precontemplation",
       "Contemplation",
-      "Action"
+      "Action",
+      "Precontemplation"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Contemplation is marked by awareness and ambivalence."
     },
     {
      "lvl": "application",
      "q": "A client says, \"I've already bought nicotine patches and I'll start using them next Monday.\" Which stage is he in?",
      "o": [
-      "Contemplation",
       "Preparation",
+      "Contemplation",
       "Maintenance"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Concrete plans and small steps toward change in the near future indicate preparation."
     },
     {
      "lvl": "reasoning",
      "q": "A court-ordered client says she has no problem with drugs and is only attending \"because the judge said so.\" What is the MOST appropriate approach?",
      "o": [
+      "Report her to the court for noncompliance",
       "Confront her denial firmly",
-      "Build rapport, explore her own goals and provide information without pressure",
-      "Report her to the court for noncompliance"
+      "Build rapport, explore her own goals and provide information without pressure"
      ],
-     "a": 1,
+     "a": 2,
      "why": "She is in precontemplation. Matching the stage means building the relationship and raising awareness, not confronting."
     }
    ]
@@ -295,9 +295,9 @@
      "lvl": "recall",
      "q": "In the mental status exam, the emotion that the social worker observes is called:",
      "o": [
-      "Mood",
+      "Insight",
       "Affect",
-      "Insight"
+      "Mood"
      ],
      "a": 1,
      "why": "Affect is observed; mood is the client's report."
@@ -335,33 +335,33 @@
      "lvl": "recall",
      "q": "Asking a client to explain in their own words what was agreed is called:",
      "o": [
+      "Confronting",
       "Teach-back",
-      "Reflecting",
-      "Confronting"
+      "Reflecting"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Teach-back checks understanding."
     },
     {
      "lvl": "application",
      "q": "A client says \"I'm fine\" while crying and avoiding eye contact. What should the social worker notice?",
      "o": [
-      "The client is fine, as stated",
       "The verbal and nonverbal messages are incongruent",
-      "The client has a hearing problem"
+      "The client has a hearing problem",
+      "The client is fine, as stated"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Incongruence between words and body language is important assessment information to explore gently."
     },
     {
      "lvl": "reasoning",
      "q": "A client who speaks English fluently in conversation keeps missing appointments listed in letters the agency mails him. What should the social worker assess FIRST?",
      "o": [
+      "Whether he has a memory disorder",
       "His motivation for services",
-      "His reading ability and preferred way of receiving information",
-      "Whether he has a memory disorder"
+      "His reading ability and preferred way of receiving information"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Speaking fluency does not guarantee literacy. Checking reading ability and communication preferences addresses a common, often hidden barrier."
     }
    ]
@@ -376,32 +376,32 @@
      "q": "Before requesting a client's medical records from another provider, the social worker must usually obtain:",
      "o": [
       "A court order",
-      "The client's written consent (release of information)",
-      "The supervisor's verbal approval only"
+      "The supervisor's verbal approval only",
+      "The client's written consent (release of information)"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A signed release of information is required in most situations."
     },
     {
      "lvl": "application",
      "q": "A three-year-old psychological evaluation describes a client as \"uncooperative and hostile.\" The client is calm and engaged with the social worker. What should the social worker do?",
      "o": [
-      "Assume the evaluation is correct and the client is hiding hostility",
       "Consider the date and context of the evaluation and integrate it with current observations",
+      "Assume the evaluation is correct and the client is hiding hostility",
       "Ignore the evaluation completely"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Records must be evaluated for age and context and integrated with current information."
     },
     {
      "lvl": "reasoning",
      "q": "A client's records from a previous agency say she has \"no history of substance use,\" but she tells the social worker she used cocaine regularly until last year. How should the social worker handle this?",
      "o": [
-      "Trust the record over the client",
       "Document the client's report, explore the discrepancy respectfully, and include it in the assessment",
+      "Trust the record over the client",
       "Accuse the client of lying to the previous agency"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Clients may disclose more when trust is built. The social worker documents the current report and integrates it; discrepancies are explored, not punished."
     }
    ]
@@ -412,22 +412,22 @@
    "lvl": "recall",
    "q": "Which part of the mental status exam describes whether a client knows the date, place and who they are?",
    "o": [
-    "Orientation",
     "Insight",
+    "Orientation",
     "Affect"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Orientation is part of cognition in the MSE."
   },
   {
    "lvl": "application",
    "q": "A client says, \"I want to quit smoking, but it's the only thing that calms me down.\" The social worker should recognize:",
    "o": [
-    "Denial",
     "Ambivalence typical of the contemplation stage",
-    "Readiness for action"
+    "Readiness for action",
+    "Denial"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Wanting and not wanting to change at the same time is ambivalence, the hallmark of contemplation."
   },
   {
@@ -435,10 +435,10 @@
    "q": "A diagram showing three generations of family members and relationship patterns is a:",
    "o": [
     "Ecomap",
-    "Genogram",
-    "Culturagram"
+    "Culturagram",
+    "Genogram"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The genogram maps family structure and patterns across generations."
   },
   {
@@ -446,8 +446,8 @@
    "q": "A social worker says, \"It sounds like you feel hurt and angry that your sister didn't call.\" This technique is:",
    "o": [
     "Reflecting feelings",
-    "Clarifying",
-    "Summarizing"
+    "Summarizing",
+    "Clarifying"
    ],
    "a": 0,
    "why": "Naming the emotions the client expresses is reflection of feelings."
@@ -457,21 +457,21 @@
    "q": "According to the Transtheoretical Model, a person who has sustained a behavior change for more than six months is in the:",
    "o": [
     "Action stage",
-    "Maintenance stage",
-    "Preparation stage"
+    "Preparation stage",
+    "Maintenance stage"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Maintenance begins after about six months of sustained change."
   },
   {
    "lvl": "application",
    "q": "A social worker needs to know whether a client can read a medication schedule. What is the BEST method?",
    "o": [
-    "Assume she can because she speaks English well",
     "Ask about her reading preferences and use teach-back with the written schedule",
-    "Give her the schedule and move on"
+    "Give her the schedule and move on",
+    "Assume she can because she speaks English well"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Asking and using teach-back checks understanding respectfully."
   },
   {
@@ -479,8 +479,8 @@
    "q": "Which of these is recommended in suicide prevention instead of a \"no-suicide contract\"?",
    "o": [
     "A safety plan",
-    "A behavior chart",
-    "A termination letter"
+    "A termination letter",
+    "A behavior chart"
    ],
    "a": 0,
    "why": "Safety plans are evidence-informed; no-suicide contracts are not recommended."
@@ -489,22 +489,22 @@
    "lvl": "application",
    "q": "A client reports her mood as \"great,\" but she cries throughout the interview. In the MSE, her affect is described as:",
    "o": [
-    "Congruent with mood",
     "Incongruent with mood",
+    "Congruent with mood",
     "Flat"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Affect that does not match the stated mood is incongruent."
   },
   {
    "lvl": "application",
    "q": "A client's teacher calls the social worker asking about the student's family situation. There is no release on file. What should the social worker do?",
    "o": [
+    "Ignore the call",
     "Share general information to help the teacher",
-    "Explain that she cannot share information without consent and offer to ask the family for a release",
-    "Ignore the call"
+    "Explain that she cannot share information without consent and offer to ask the family for a release"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Without consent, the social worker cannot share information but can seek a release."
   },
   {
@@ -512,21 +512,21 @@
    "q": "Changing the situation by solving the problem directly is called:",
    "o": [
     "Emotion-focused coping",
-    "Problem-focused coping",
-    "Sublimation"
+    "Sublimation",
+    "Problem-focused coping"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Problem-focused coping acts on the stressor itself."
   },
   {
    "lvl": "application",
    "q": "A child begins to disclose abuse to a school social worker. Who should conduct the detailed interview?",
    "o": [
-    "The school social worker, as soon as possible",
     "A trained forensic interviewer, often at a Child Advocacy Center",
-    "The child's teacher"
+    "The child's teacher",
+    "The school social worker, as soon as possible"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Forensic interviews by trained specialists avoid repeated, leading interviews."
   },
   {
@@ -545,21 +545,21 @@
    "q": "A client says he has been thinking about hurting his ex-wife and owns a gun, but he \"would never actually do it.\" What should the social worker do FIRST?",
    "o": [
     "Accept his statement and continue the session",
-    "Assess the threat further (plan, intent, history, means) and consult about duty-to-protect steps",
-    "Call the ex-wife without further assessment"
+    "Call the ex-wife without further assessment",
+    "Assess the threat further (plan, intent, history, means) and consult about duty-to-protect steps"
    ],
-   "a": 1,
+   "a": 2,
    "why": "A threat toward an identifiable person with access to a gun requires further assessment and consultation. Protective action follows if the risk is serious."
   },
   {
    "lvl": "reasoning",
    "q": "An adolescent client says, \"My counselor before you just told me what to do. I'm not doing that again.\" What is the BEST way to involve him in planning?",
    "o": [
+    "Let him skip planning entirely",
     "Tell him the plan is required by the agency",
-    "Ask what he would like to change and build the goals with him",
-    "Let him skip planning entirely"
+    "Ask what he would like to change and build the goals with him"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Collaborative goal-setting respects self-determination and increases engagement."
   },
   {
@@ -567,10 +567,10 @@
    "q": "A refugee client scores high on a PTSD screening tool, but says that in his culture, talking about the past is harmful and he only wants help finding a job. What should the social worker do?",
    "o": [
     "Insist on trauma counseling first",
-    "Respect his priority, help with employment, and keep the door open for trauma support later",
-    "Close the case"
+    "Close the case",
+    "Respect his priority, help with employment, and keep the door open for trauma support later"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Start where the client is and respect cultural beliefs; meeting his stated need builds trust, and trauma support can be offered again."
   }
  ],

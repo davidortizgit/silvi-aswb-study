@@ -14,20 +14,20 @@
      "lvl": "recall",
      "q": "According to the NASW Code of Ethics, a social worker's primary responsibility is to:",
      "o": [
-      "The employing agency",
       "The well-being of clients",
+      "The employing agency",
       "The social work profession"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Standard 1.01: the primary responsibility is to promote the well-being of clients. The agency and the profession matter, but they come after clients, and legal duties can sometimes override client loyalty."
     },
     {
      "lvl": "application",
      "q": "A hospital social worker hears a nurse discussing a patient's diagnosis in the cafeteria. What should the social worker do FIRST?",
      "o": [
-      "Report the nurse to the state board of nursing",
+      "Ignore it because the nurse belongs to another profession",
       "Speak privately with the nurse about confidentiality",
-      "Ignore it because the nurse belongs to another profession"
+      "Report the nurse to the state board of nursing"
      ],
      "a": 1,
      "why": "With colleagues, the usual first step is a direct, private conversation. A board report is premature, and ignoring a confidentiality breach is not acceptable even when it involves another discipline."
@@ -37,10 +37,10 @@
      "q": "A social worker learns from a client that a colleague at the agency has been meeting the client socially and borrowing money from the client. What should the social worker do FIRST?",
      "o": [
       "Talk with the colleague and suggest they stop",
-      "Inform the supervisor so the agency can protect the client",
-      "Advise the client to stop lending money"
+      "Advise the client to stop lending money",
+      "Inform the supervisor so the agency can protect the client"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Talking to a colleague first fits ordinary concerns, but here a client is being exploited, which is a serious violation with an ongoing risk to the client. The protective step is to bring it to the supervisor through agency channels. Advising the client alone leaves the exploitation unaddressed."
     }
    ]
@@ -54,9 +54,9 @@
      "lvl": "recall",
      "q": "Which of these is NOT a required part of informed consent?",
      "o": [
-      "The client's right to withdraw consent",
+      "The limits of confidentiality",
       "The social worker's personal religious beliefs",
-      "The limits of confidentiality"
+      "The client's right to withdraw consent"
      ],
      "a": 1,
      "why": "Informed consent covers purpose, risks, limits (including confidentiality), costs, alternatives, the right to refuse or withdraw and the time frame. Personal beliefs are not part of it."
@@ -65,20 +65,20 @@
      "lvl": "application",
      "q": "A social worker plans to have an MSW student observe a session from behind a one-way mirror. What must the social worker do?",
      "o": [
-      "Get the client's informed consent before the session",
       "Tell the client after the session",
-      "Nothing, because students are bound by confidentiality"
+      "Nothing, because students are bound by confidentiality",
+      "Get the client's informed consent before the session"
      ],
-     "a": 0,
+     "a": 2,
      "why": "NASW 1.03 requires consent before recording or third-party observation. Telling the client afterwards does not respect the client's right to decide."
     },
     {
      "lvl": "reasoning",
      "q": "A court orders a parent to attend parenting classes. At intake, the parent says, \"I don't have a choice, so just tell me where to sign.\" What is the social worker's BEST response?",
      "o": [
-      "Have the parent sign the forms to avoid conflict",
+      "Tell the parent that court-ordered clients have no rights to refuse",
       "Explain the services, what will be reported to the court, and the consequences of declining",
-      "Tell the parent that court-ordered clients have no rights to refuse"
+      "Have the parent sign the forms to avoid conflict"
      ],
      "a": 1,
      "why": "Involuntary clients still receive informed consent: what the services are, what information goes to the referring party, and the extent of their right to refuse, including its consequences. A signature without understanding is not informed consent, and C is false."
@@ -105,20 +105,20 @@
      "lvl": "application",
      "q": "A client's adult son calls asking how his father is doing in treatment. There is no release on file. What should the social worker do?",
      "o": [
+      "Ask the son to come to the next session",
       "Share general progress, since he is family",
-      "Neither confirm nor deny that the father is a client",
-      "Ask the son to come to the next session"
+      "Neither confirm nor deny that the father is a client"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Without a release, even the fact that someone is a client is confidential. Family members are not an exception."
     },
     {
      "lvl": "reasoning",
      "q": "A social worker receives a subpoena from an attorney requesting a client's full record. The client has not been told. What should the social worker do FIRST?",
      "o": [
-      "Send only the most recent notes",
+      "Ignore the subpoena because it is not a court order",
       "Contact the client and consult a supervisor or legal counsel",
-      "Ignore the subpoena because it is not a court order"
+      "Send only the most recent notes"
      ],
      "a": 1,
      "why": "A subpoena is not a court order, but it cannot be ignored either. The social worker informs the client, asserts privilege on the client's behalf and gets advice. Sending any records first would breach confidentiality."
@@ -134,11 +134,11 @@
      "lvl": "recall",
      "q": "Under the Ethical Principles Screen, which principle ranks HIGHEST?",
      "o": [
-      "Privacy and confidentiality",
+      "Protection of life",
       "Autonomy and freedom",
-      "Protection of life"
+      "Privacy and confidentiality"
      ],
-     "a": 2,
+     "a": 0,
      "why": "Protection of life is first; autonomy and freedom is third and privacy and confidentiality sixth."
     },
     {
@@ -156,9 +156,9 @@
      "lvl": "reasoning",
      "q": "An 82-year-old client with mild memory problems wants to keep living alone. His daughter insists he move to assisted living. He has had no falls or safety incidents. What should the social worker do FIRST?",
      "o": [
-      "Arrange the move, since the daughter is the main caregiver",
+      "Tell the daughter the decision belongs only to her father",
       "Assess the client's capacity and safety needs with him",
-      "Tell the daughter the decision belongs only to her father"
+      "Arrange the move, since the daughter is the main caregiver"
      ],
      "a": 1,
      "why": "Before deciding between self-determination and protection, the social worker assesses capacity and safety. If he has capacity, his choice is respected with supports in place. A ignores self-determination; C skips the assessment and shuts out the family."
@@ -186,10 +186,10 @@
      "q": "A client in a shelter decides to return to a partner who has been violent. What should the social worker do?",
      "o": [
       "Close the case, since the client is not following the plan",
-      "Respect the decision and help the client develop a safety plan",
-      "Call the partner to warn against further violence"
+      "Call the partner to warn against further violence",
+      "Respect the decision and help the client develop a safety plan"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Respecting self-determination while supporting safety reflects the dignity and worth of the person. Closing the case punishes the client; calling the partner breaches confidentiality and may increase danger."
     },
     {
@@ -255,8 +255,8 @@
      "q": "In 2021, NASW revised the purpose of the Code of Ethics to emphasize that:",
      "o": [
       "Professional self-care is paramount for competent and ethical practice",
-      "Social workers must work at least 40 hours a week",
-      "Self-care is a private matter outside ethics"
+      "Self-care is a private matter outside ethics",
+      "Social workers must work at least 40 hours a week"
      ],
      "a": 0,
      "why": "The 2021 revision added that professional self-care is paramount for competent and ethical practice."
@@ -265,22 +265,22 @@
      "lvl": "application",
      "q": "A new social worker regularly answers client texts on her personal phone late at night. Which self-care principle should she apply?",
      "o": [
-      "Set boundaries by using agency systems and set work hours",
+      "Turn off her phone during the workday instead",
       "Answer faster so messages don't pile up",
-      "Turn off her phone during the workday instead"
+      "Set boundaries by using agency systems and set work hours"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Boundaries between work and personal life are part of self-care and of professional practice. Clients should reach the agency through agency systems."
     },
     {
      "lvl": "reasoning",
      "q": "Several social workers on the same team report exhaustion from caseloads far above agency standards. What is the BEST response by the supervisor?",
      "o": [
-      "Recommend that each worker start an exercise routine",
       "Advocate for a caseload review and provide regular supervision",
+      "Recommend that each worker start an exercise routine",
       "Remind staff that stress is part of the job"
      ],
-     "a": 1,
+     "a": 0,
      "why": "When many staff are affected, the cause is organizational. Individual self-care helps but does not solve the cause, and C dismisses a real problem."
     }
    ]
@@ -294,9 +294,9 @@
      "lvl": "recall",
      "q": "Evidence-based practice combines the best available research with:",
      "o": [
-      "The agency's budget only",
+      "What the supervisor prefers",
       "The practitioner's expertise and the client's values and preferences",
-      "What the supervisor prefers"
+      "The agency's budget only"
      ],
      "a": 1,
      "why": "Evidence-based practice integrates research evidence, clinical expertise, and client values and preferences."
@@ -305,11 +305,11 @@
      "lvl": "application",
      "q": "A social worker is assigned a client with an eating disorder but has no training in this area. What should the social worker do FIRST?",
      "o": [
+      "Tell the client the problem is not serious",
       "Start working with the client and read about it later",
-      "Seek consultation, training and supervision, or refer the client",
-      "Tell the client the problem is not serious"
+      "Seek consultation, training and supervision, or refer the client"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Practice within competence: get training and supervision first, or refer if that is not possible in time."
     },
     {
@@ -317,10 +317,10 @@
      "q": "A rural agency has no specialist for a growing number of clients who are refugees. A social worker wants to help. What is the BEST approach?",
      "o": [
       "Decline all refugee referrals",
-      "Seek training and consultation on refugee trauma and culture while serving clients under supervision",
-      "Serve the clients the same way as other clients, since good practice is universal"
+      "Serve the clients the same way as other clients, since good practice is universal",
+      "Seek training and consultation on refugee trauma and culture while serving clients under supervision"
      ],
-     "a": 1,
+     "a": 2,
      "why": "In areas without established resources, social workers take responsible steps to ensure competence: training, consultation and supervision. Declining leaves clients unserved; ignoring cultural and trauma factors is not competent practice."
     }
    ]
@@ -342,19 +342,19 @@
    "lvl": "reasoning",
    "q": "A social worker receives a subpoena for a client's records. What should the social worker do FIRST?",
    "o": [
-    "Send the records to the attorney",
     "Consult a supervisor or legal counsel and protect the client's privilege",
-    "Destroy the progress notes"
+    "Destroy the progress notes",
+    "Send the records to the attorney"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A subpoena is not a court order. Protect confidentiality, claim privilege for the client and get advice. Destroying records is illegal."
   },
   {
    "q": "A non-English-speaking client arrives with their 10-year-old child to interpret. What is BEST?",
    "o": [
-    "Use the child to avoid delay",
+    "Reschedule until the client learns English",
     "Arrange a qualified interpreter",
-    "Reschedule until the client learns English"
+    "Use the child to avoid delay"
    ],
    "a": 1,
    "why": "Informed consent and accurate assessment need a qualified interpreter, not a child.",
@@ -364,19 +364,19 @@
    "q": "A social worker notices a colleague often smells of alcohol and has missed appointments. What should the social worker do FIRST?",
    "o": [
     "Report the colleague to the licensing board",
-    "Talk with the colleague about the concern",
-    "Tell the colleague's clients to request another worker"
+    "Tell the colleague's clients to request another worker",
+    "Talk with the colleague about the concern"
    ],
-   "a": 1,
+   "a": 2,
    "why": "NASW 2.08: when feasible, first discuss impairment with the colleague.",
    "lvl": "application"
   },
   {
    "q": "A social worker has nightmares about a client's description of an assault. This is MOST likely:",
    "o": [
-    "Burnout",
+    "Countertransference",
     "Secondary traumatic stress",
-    "Countertransference"
+    "Burnout"
    ],
    "a": 1,
    "why": "Trauma symptoms from hearing a client's trauma are secondary traumatic stress.",
@@ -385,22 +385,22 @@
   {
    "q": "The NASW core value that MOST directly supports a client's right to make their own choices is:",
    "o": [
+    "Competence",
     "Dignity and worth of the person",
-    "Service",
-    "Competence"
+    "Service"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Self-determination is part of the principle for dignity and worth of the person.",
    "lvl": "recall"
   },
   {
    "q": "A supervisor asks a new social worker to run a family therapy group the worker was never trained for. What should the worker do?",
    "o": [
-    "Run the group and learn as it goes",
     "Explain the lack of training and ask for training and supervision first",
-    "Refuse and file a complaint"
+    "Refuse and file a complaint",
+    "Run the group and learn as it goes"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Practice within competence; new areas need training and supervision.",
    "lvl": "application"
   },
@@ -418,11 +418,11 @@
   {
    "q": "Which law gives clients the right to see their health records and receive a notice of privacy practices?",
    "o": [
-    "FERPA",
     "HIPAA",
-    "The Americans with Disabilities Act"
+    "The Americans with Disabilities Act",
+    "FERPA"
    ],
-   "a": 1,
+   "a": 0,
    "why": "HIPAA covers PHI held by covered entities.",
    "lvl": "recall"
   },
@@ -430,8 +430,8 @@
    "q": "A social worker feels exhausted, cynical about clients and ineffective. These are signs of:",
    "o": [
     "Burnout",
-    "Vicarious trauma",
-    "Compassion satisfaction"
+    "Compassion satisfaction",
+    "Vicarious trauma"
    ],
    "a": 0,
    "why": "Exhaustion, depersonalization and low accomplishment are the three parts of burnout.",
@@ -440,11 +440,11 @@
   {
    "q": "A client with a cognitive disability cannot fully understand a service agreement, and the guardian signs consent. What should the social worker ALSO do?",
    "o": [
-    "Nothing more",
     "Explain the services in a way the client understands and seek assent",
+    "Nothing more",
     "Have the client sign too so it is valid"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The social worker still informs the client and respects their wishes where possible.",
    "lvl": "application"
   },
@@ -452,9 +452,9 @@
    "lvl": "reasoning",
    "q": "A client who has been depressed tells the social worker he has been giving away his belongings and asks the social worker to keep this confidential. What should the social worker do FIRST?",
    "o": [
-    "Respect his request, since he has a right to confidentiality",
+    "Ask his family whether they have noticed anything",
     "Assess his risk of suicide",
-    "Ask his family whether they have noticed anything"
+    "Respect his request, since he has a right to confidentiality"
    ],
    "a": 1,
    "why": "Giving away possessions is a warning sign of suicide. Protection of life comes first, and the first step is to assess risk directly. Confidentiality has limits when there is serious, foreseeable and imminent harm; contacting family comes after assessment."
@@ -473,11 +473,11 @@
   {
    "q": "An agency's staff are all reporting high stress from caseloads well above the norm. The BEST response by the agency is to:",
    "o": [
+    "Tell staff that stress is part of the job",
     "Offer a single self-care workshop",
-    "Review workloads and provide regular supervision and support",
-    "Tell staff that stress is part of the job"
+    "Review workloads and provide regular supervision and support"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Organizational causes need organizational solutions.",
    "lvl": "reasoning"
   },
@@ -498,5 +498,5 @@
   "application": "Application",
   "reasoning": "Reasoning"
  },
- "version": 2
+ "version": 3
 }

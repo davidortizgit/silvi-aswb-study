@@ -2,7 +2,7 @@
  "code": "IIIA",
  "name": "Practice concepts",
  "area": "III. Intervention and practice (32% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -15,11 +15,11 @@
      "lvl": "recall",
      "q": "Communicating an understanding of the client's feelings from the client's point of view is:",
      "o": [
-      "Sympathy",
       "Empathy",
-      "Confrontation"
+      "Confrontation",
+      "Sympathy"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Empathy means understanding and conveying the client's perspective."
     },
     {
@@ -37,11 +37,11 @@
      "lvl": "reasoning",
      "q": "A client becomes quiet and distant after the social worker cancels two appointments in a row. What should the social worker do FIRST?",
      "o": [
-      "Wait for the client to bring it up",
       "Acknowledge the cancellations and ask how the client felt about them",
-      "Refer the client to another worker"
+      "Refer the client to another worker",
+      "Wait for the client to bring it up"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Openly addressing a rupture helps repair the relationship."
     }
    ]
@@ -55,11 +55,11 @@
      "lvl": "recall",
      "q": "Which phase of the helping process comes right after engagement?",
      "o": [
-      "Assessment",
       "Evaluation",
-      "Termination"
+      "Termination",
+      "Assessment"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Engagement is followed by assessment."
     },
     {
@@ -67,19 +67,19 @@
      "q": "A social worker connects a client with a food pantry, a legal aid office and a job program. The role being performed is:",
      "o": [
       "Mediator",
-      "Broker",
-      "Educator"
+      "Educator",
+      "Broker"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Linking clients to resources is the broker role."
     },
     {
      "lvl": "reasoning",
      "q": "During a first meeting, a client describes several problems and asks the social worker which one to fix first. What should the social worker do?",
      "o": [
-      "Choose the most serious problem for the client",
+      "Tell the client to come back when she has decided",
       "Explore each concern and help the client prioritize, while checking for safety issues",
-      "Tell the client to come back when she has decided"
+      "Choose the most serious problem for the client"
      ],
      "a": 1,
      "why": "The social worker facilitates the client's decision, while ensuring safety risks are addressed first."
@@ -95,11 +95,11 @@
      "lvl": "recall",
      "q": "\"If a miracle happened tonight and your problem were solved, what would be different tomorrow?\" comes from which approach?",
      "o": [
-      "Solution-focused",
       "Psychoanalytic",
-      "Behavioral"
+      "Behavioral",
+      "Solution-focused"
      ],
-     "a": 0,
+     "a": 2,
      "why": "The miracle question is a solution-focused technique."
     },
     {
@@ -107,10 +107,10 @@
      "q": "A client with a disability is denied an accommodation at work. Which response BEST reflects empowerment?",
      "o": [
       "Call the employer and resolve it for him",
-      "Teach him about his rights and help him prepare to request the accommodation himself",
-      "Tell him to find another job"
+      "Tell him to find another job",
+      "Teach him about his rights and help him prepare to request the accommodation himself"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Empowerment builds the client's knowledge and ability to self-advocate."
     },
     {
@@ -135,31 +135,31 @@
      "lvl": "recall",
      "q": "Under IDEA, which person must be part of a child's IEP team?",
      "o": [
-      "The child's parents",
       "The school nurse",
+      "The child's parents",
       "A police officer"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Parents are required members of the IEP team."
     },
     {
      "lvl": "application",
      "q": "At a care conference, a physician recommends a nursing home, but the patient told the social worker she wants to go home. What should the social worker do?",
      "o": [
-      "Stay silent because the physician decides",
       "Share the patient's wishes and explore supports that could make going home possible",
-      "Tell the patient she must accept the nursing home"
+      "Tell the patient she must accept the nursing home",
+      "Stay silent because the physician decides"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Social workers bring the client's voice to the team and help find options."
     },
     {
      "lvl": "reasoning",
      "q": "A social worker strongly disagrees with a nurse's comments about a client during a team meeting. What is the BEST way to handle this?",
      "o": [
-      "Argue with the nurse in front of the team",
+      "Report the nurse to her supervisor immediately",
       "Discuss the concern with the nurse privately and professionally, and bring it to the team if needed",
-      "Report the nurse to her supervisor immediately"
+      "Argue with the nurse in front of the team"
      ],
      "a": 1,
      "why": "Addressing it directly with the colleague first is professional and respectful."
@@ -175,31 +175,31 @@
      "lvl": "recall",
      "q": "Which type of care can begin at any stage of a serious illness, even during curative treatment?",
      "o": [
-      "Hospice",
       "Palliative care",
+      "Hospice",
       "Respite care"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Palliative care can start at diagnosis and continue with treatment."
     },
     {
      "lvl": "application",
      "q": "A dying patient says, \"If I can just live until my granddaughter's wedding, I'll be ready.\" According to Kübler-Ross, this reflects:",
      "o": [
-      "Denial",
       "Bargaining",
-      "Acceptance"
+      "Acceptance",
+      "Denial"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Bargaining involves trying to negotiate more time."
     },
     {
      "lvl": "reasoning",
      "q": "The adult children of a dying patient ask the social worker not to tell their mother that her illness is terminal, explaining that in their culture this is protective. The patient has not asked about her prognosis. What is the BEST approach?",
      "o": [
-      "Tell the patient immediately because she has the right to know",
+      "Agree to hide the information permanently",
       "Explore the family's beliefs, and gently find out from the patient how much she wants to know and who she wants to make decisions",
-      "Agree to hide the information permanently"
+      "Tell the patient immediately because she has the right to know"
      ],
      "a": 1,
      "why": "This balances cultural respect with the patient's self-determination: the patient decides how much information she wants."
@@ -215,33 +215,33 @@
      "lvl": "recall",
      "q": "Which parenting style, combining warmth with clear rules and explanations, is associated with the best child outcomes in most research?",
      "o": [
-      "Authoritarian",
       "Authoritative",
-      "Permissive"
+      "Permissive",
+      "Authoritarian"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Authoritative parenting combines warmth and firm, explained limits."
     },
     {
      "lvl": "application",
      "q": "A father expects his 2-year-old to sit quietly through a two-hour church service and spanks him when he does not. What should the social worker do FIRST?",
      "o": [
-      "Report him to CPS for abuse",
       "Provide education about age-appropriate expectations and alternative discipline",
+      "Report him to CPS for abuse",
       "Tell the father to stop attending church"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Unrealistic expectations are a common cause of harsh discipline. Education is the first step, unless there are signs of injury that require a report."
     },
     {
      "lvl": "reasoning",
      "q": "A mother whose children were removed due to neglect is completing parenting classes but remains depressed and isolated. What is the BEST additional intervention?",
      "o": [
+      "Recommend that her parental rights be terminated",
       "Add more parenting classes",
-      "Connect her to depression treatment and social supports, which are protective factors",
-      "Recommend that her parental rights be terminated"
+      "Connect her to depression treatment and social supports, which are protective factors"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Parenting capacity depends on the parent's well-being and supports, not only knowledge."
     }
    ]
@@ -255,31 +255,31 @@
      "lvl": "recall",
      "q": "Under ASFA, states generally must file to terminate parental rights when a child has been in foster care for:",
      "o": [
-      "6 of the last 12 months",
       "15 of the last 22 months",
-      "24 of the last 36 months"
+      "24 of the last 36 months",
+      "6 of the last 12 months"
      ],
-     "a": 1,
+     "a": 0,
      "why": "ASFA's timeline is 15 of the most recent 22 months, with exceptions."
     },
     {
      "lvl": "application",
      "q": "A caseworker works toward returning a child to his parents while also preparing his aunt to adopt him if reunification fails. This is called:",
      "o": [
-      "Kinship care",
       "Concurrent planning",
+      "Kinship care",
       "APPLA"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Working on two permanency plans at once is concurrent planning."
     },
     {
      "lvl": "reasoning",
      "q": "A child of Cherokee heritage enters foster care. A non-Native foster family wants to adopt her. What should the social worker do FIRST?",
      "o": [
-      "Proceed with the adoption because the child is attached",
+      "Wait until the child is older to decide",
       "Notify the tribe and follow ICWA placement preferences",
-      "Wait until the child is older to decide"
+      "Proceed with the adoption because the child is attached"
      ],
      "a": 1,
      "why": "ICWA requires tribal notice and placement preferences for Native American children."
@@ -295,33 +295,33 @@
      "lvl": "recall",
      "q": "Which law protects the right of homeless children to stay in their school of origin?",
      "o": [
-      "McKinney-Vento Act",
+      "Older Americans Act",
       "HIPAA",
-      "Older Americans Act"
+      "McKinney-Vento Act"
      ],
-     "a": 0,
+     "a": 2,
      "why": "McKinney-Vento protects homeless students' educational rights."
     },
     {
      "lvl": "application",
      "q": "A student with ADHD who does not need special education services needs extra time on tests. Which plan is MOST appropriate?",
      "o": [
-      "An IEP under IDEA",
       "A Section 504 plan",
+      "An IEP under IDEA",
       "A safety plan"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Section 504 plans provide accommodations for students who do not need specialized instruction."
     },
     {
      "lvl": "reasoning",
      "q": "A social worker believes an agency policy unfairly denies services to clients without a fixed address. What should she do?",
      "o": [
-      "Ignore the policy and serve the clients anyway",
       "Follow the policy while documenting its effects and advocating through agency channels to change it",
-      "Tell clients to give a false address"
+      "Tell clients to give a false address",
+      "Ignore the policy and serve the clients anyway"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Social workers follow policies while working through proper channels to change unjust ones."
     }
    ]
@@ -336,21 +336,21 @@
      "q": "A model of community practice that relies on experts, data and technical problem solving is:",
      "o": [
       "Social action",
-      "Social planning",
-      "Locality development"
+      "Locality development",
+      "Social planning"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Social planning emphasizes data and expert planning."
     },
     {
      "lvl": "application",
      "q": "Residents of a low-income neighborhood organize a protest at city hall to demand that the city repair dangerous housing. This is an example of:",
      "o": [
-      "Social action",
+      "Case management",
       "Social planning",
-      "Case management"
+      "Social action"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Organizing to confront power holders and demand change is social action."
     },
     {
@@ -372,20 +372,20 @@
    "lvl": "recall",
    "q": "Which of Rogers' core conditions refers to the worker being authentic and congruent?",
    "o": [
+    "Unconditional positive regard",
     "Genuineness",
-    "Empathy",
-    "Unconditional positive regard"
+    "Empathy"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Genuineness means being real and congruent."
   },
   {
    "lvl": "application",
    "q": "A client tells the social worker, \"Just fix it for me.\" Which response BEST reflects the social worker's role in problem solving?",
    "o": [
-    "\"OK, I'll call the landlord for you.\"",
+    "\"You need to do it all yourself.\"",
     "\"Let's look at your options together and decide which step you'd like to take.\"",
-    "\"You need to do it all yourself.\""
+    "\"OK, I'll call the landlord for you.\""
    ],
    "a": 1,
    "why": "The social worker facilitates and builds the client's capacity."
@@ -394,44 +394,44 @@
    "lvl": "recall",
    "q": "Hospice care generally serves patients with a life expectancy of:",
    "o": [
+    "Any length, while seeking a cure",
     "About 6 months or less",
-    "About 2 years or less",
-    "Any length, while seeking a cure"
+    "About 2 years or less"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Hospice eligibility generally requires a prognosis of about 6 months or less."
   },
   {
    "lvl": "application",
    "q": "A school social worker is invited to an IEP meeting. Who else must be invited?",
    "o": [
-    "The child's parents",
     "The child's pediatrician",
-    "The child's neighbor"
+    "The child's neighbor",
+    "The child's parents"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Parents are required IEP team members."
   },
   {
    "lvl": "recall",
    "q": "Which permanency option is usually the first goal when a child enters foster care?",
    "o": [
-    "Adoption",
     "Reunification with parents",
-    "APPLA"
+    "APPLA",
+    "Adoption"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Reunification is typically the first goal when safe and possible."
   },
   {
    "lvl": "application",
    "q": "Tenants work with a social worker to identify residents' skills, local churches and businesses before starting a project. This approach is:",
    "o": [
-    "Asset-based community development",
+    "Psychoanalysis",
     "Social action",
-    "Psychoanalysis"
+    "Asset-based community development"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Mapping community strengths is ABCD."
   },
   {
@@ -439,8 +439,8 @@
    "q": "Which law requires facilities receiving Medicare or Medicaid funds to inform patients of their right to make advance directives?",
    "o": [
     "Patient Self-Determination Act",
-    "ADA",
-    "HIPAA"
+    "HIPAA",
+    "ADA"
    ],
    "a": 0,
    "why": "The Patient Self-Determination Act (1990) requires this."
@@ -461,8 +461,8 @@
    "q": "A social worker does not agree with a team decision about a client's discharge. What should she do?",
    "o": [
     "Share her concerns professionally in the team, with the client's wishes in mind",
-    "Tell the client the team is wrong",
-    "Refuse to complete the discharge"
+    "Refuse to complete the discharge",
+    "Tell the client the team is wrong"
    ],
    "a": 0,
    "why": "Professional disagreement is addressed within the team."
@@ -493,11 +493,11 @@
    "lvl": "recall",
    "q": "Which act created TANF with time limits and work requirements?",
    "o": [
-    "PRWORA (1996)",
+    "ADA (1990)",
     "Social Security Act (1935)",
-    "ADA (1990)"
+    "PRWORA (1996)"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The 1996 welfare reform law created TANF."
   },
   {
@@ -515,22 +515,22 @@
    "lvl": "reasoning",
    "q": "A client in recovery tells the social worker he relapsed and expects to be \"kicked out\" of services. What is the BEST response to maintain the helping relationship?",
    "o": [
-    "Express disappointment and warn him of consequences",
     "Thank him for his honesty, accept him without judgment and explore what happened",
+    "Express disappointment and warn him of consequences",
     "Transfer him to another worker"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Acceptance and honesty maintain the alliance; relapse is part of the change process."
   },
   {
    "lvl": "reasoning",
    "q": "A county wants to reduce older adults' isolation. A planning committee analyzes census data and designs a new transportation program with agencies. Which model is this, and what would strengthen it?",
    "o": [
-    "Social action; add protests",
     "Social planning; add older adults' participation in the design",
-    "Locality development; remove the agencies"
+    "Locality development; remove the agencies",
+    "Social action; add protests"
    ],
-   "a": 1,
+   "a": 0,
    "why": "This is social planning. Involving the people affected improves fit and use of the program."
   }
  ],

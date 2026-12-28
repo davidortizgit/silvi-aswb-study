@@ -2,7 +2,7 @@
  "code": "IC",
  "name": "Diversity and social justice",
  "area": "I. Values and ethics (35% of the exam)",
- "version": 1,
+ "version": 2,
  "minMinutes": 10,
  "pass": 0.8,
  "steps": [
@@ -15,9 +15,9 @@
      "lvl": "recall",
      "q": "Agency policies that produce unequal outcomes for racial groups, even without intent, are an example of:",
      "o": [
-      "Individual racism",
+      "Internalized racism",
       "Institutional racism",
-      "Internalized racism"
+      "Individual racism"
      ],
      "a": 1,
      "why": "Institutional racism comes from the policies and practices of organizations."
@@ -26,22 +26,22 @@
      "lvl": "application",
      "q": "A social worker realizes that her agency's requirement to show a photo ID excludes many undocumented clients from services. What is the BEST anti-oppressive response?",
      "o": [
+      "Help clients get fake IDs",
       "Follow the policy since it applies to everyone",
-      "Raise the issue and advocate for alternative ways to verify identity",
-      "Help clients get fake IDs"
+      "Raise the issue and advocate for alternative ways to verify identity"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Anti-oppressive practice examines how policies exclude groups and works to change them through proper channels. Treating everyone \"the same\" can still be unfair; illegal actions are never acceptable."
     },
     {
      "lvl": "reasoning",
      "q": "A white social worker is told by a Black client, \"You can't understand what I go through.\" What is the MOST appropriate response?",
      "o": [
-      "Insist that she understands because she has worked with many Black clients",
       "Acknowledge the difference in experience and invite the client to share what it is like for him",
-      "Refer the client to a Black social worker immediately"
+      "Refer the client to a Black social worker immediately",
+      "Insist that she understands because she has worked with many Black clients"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Cultural humility means acknowledging the limits of one's experience and letting the client be the expert. Insisting dismisses the client; referring may be an option if the client wants it, but not as an automatic first step."
     }
    ]
@@ -56,21 +56,21 @@
      "q": "Giving each person what they need to reach a fair outcome, rather than the same resources for everyone, describes:",
      "o": [
       "Equality",
-      "Equity",
-      "Assimilation"
+      "Assimilation",
+      "Equity"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Equity adjusts for different needs and barriers; equality treats everyone the same."
     },
     {
      "lvl": "application",
      "q": "A community near a waste incinerator has high rates of respiratory illness. Residents are mostly low-income immigrants. This situation is MOST related to:",
      "o": [
-      "Environmental justice",
       "Procedural justice",
+      "Environmental justice",
       "Distributive justice only"
      ],
-     "a": 0,
+     "a": 1,
      "why": "The unfair concentration of pollution in poor and minority communities is an environmental justice issue."
     },
     {
@@ -78,10 +78,10 @@
      "q": "A social worker at a food bank sees the same working families returning every month because their wages do not cover rent and food. What is the BEST way to address economic justice here?",
      "o": [
       "Limit visits so more families can be served",
-      "Continue food assistance while joining advocacy for higher wages and affordable housing",
-      "Teach families to budget better"
+      "Teach families to budget better",
+      "Continue food assistance while joining advocacy for higher wages and affordable housing"
      ],
-     "a": 1,
+     "a": 2,
      "why": "The pattern points to structural causes (low wages, high rents). The best response meets immediate needs and works for policy change. Budgeting help alone treats a structural problem as an individual failure."
     }
    ]
@@ -106,9 +106,9 @@
      "lvl": "application",
      "q": "A new client's intake form lists a female name, but the client introduces himself as Daniel and uses he/him pronouns. What should the social worker do?",
      "o": [
-      "Use the name on the form until it is legally changed",
+      "Ask the client to explain why he changed his name",
       "Use the name Daniel and he/him pronouns",
-      "Ask the client to explain why he changed his name"
+      "Use the name on the form until it is legally changed"
      ],
      "a": 1,
      "why": "Respect the client's identity by using his name and pronouns. Records can note the legal name where required."
@@ -118,10 +118,10 @@
      "q": "A Mexican American mother says she must consult her husband and her mother-in-law before agreeing to a service plan for her child. What is the BEST response by the social worker?",
      "o": [
       "Explain that, in the US, the parent who comes to the office decides",
-      "Respect the family's decision-making process and offer to meet with the family members she chooses",
-      "Assume she is being controlled and screen for domestic violence first"
+      "Assume she is being controlled and screen for domestic violence first",
+      "Respect the family's decision-making process and offer to meet with the family members she chooses"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Collective decision-making is a valid cultural value, and the client chose it. The social worker adapts to the family's process. Assuming abuse based on culture is stereotyping, though the worker stays alert to real signs of risk."
     }
    ]
@@ -135,11 +135,11 @@
      "lvl": "recall",
      "q": "Which law requires agencies receiving federal funds to provide meaningful access to people with limited English proficiency?",
      "o": [
-      "Title VI of the Civil Rights Act",
+      "FERPA",
       "The Patient Self-Determination Act",
-      "FERPA"
+      "Title VI of the Civil Rights Act"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Title VI bans national origin discrimination, which includes failing to provide language access."
     },
     {
@@ -147,8 +147,8 @@
      "q": "When working with an interpreter, the social worker should:",
      "o": [
       "Speak directly to the client",
-      "Speak to the interpreter in the third person (\"Ask him...\")",
-      "Summarize long statements to save time"
+      "Summarize long statements to save time",
+      "Speak to the interpreter in the third person (\"Ask him...\")"
      ],
      "a": 0,
      "why": "Speak to the client directly, in the first person, so the client remains the focus."
@@ -158,10 +158,10 @@
      "q": "An autistic adult arrives for an intake appointment, covers his ears in the busy waiting room, and seems distressed. What should the social worker do FIRST?",
      "o": [
       "Begin the intake right away so he can leave sooner",
-      "Offer a quieter space and ask what would help him feel comfortable",
-      "Call his caregiver to calm him down"
+      "Call his caregiver to calm him down",
+      "Offer a quieter space and ask what would help him feel comfortable"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Adjusting the environment and asking the client about his needs respects him as the expert on himself. Rushing ignores the distress; calling a caregiver without asking treats him as unable to speak for himself."
     }
    ]
@@ -175,20 +175,20 @@
      "lvl": "recall",
      "q": "Which approach focuses on repairing harm and relationships rather than only punishing the offender?",
      "o": [
+      "Retributive justice",
       "Restorative justice",
-      "Zero tolerance",
-      "Retributive justice"
+      "Zero tolerance"
      ],
-     "a": 0,
+     "a": 1,
      "why": "Restorative justice centers the needs of those harmed and accountability for repair."
     },
     {
      "lvl": "application",
      "q": "A Native American family is reluctant to work with a child welfare social worker and says, \"Your agency took our grandparents' generation away.\" What is the BEST response?",
      "o": [
-      "Explain that the agency has changed and the family has nothing to fear",
+      "Document the family as uncooperative",
       "Acknowledge the history and its impact, and explain the family's rights, including under the Indian Child Welfare Act",
-      "Document the family as uncooperative"
+      "Explain that the agency has changed and the family has nothing to fear"
      ],
      "a": 1,
      "why": "Acknowledging historical trauma builds trust; informing the family of ICWA rights respects tribal protections. Dismissing the history or labeling the family harms engagement."
@@ -197,9 +197,9 @@
      "lvl": "reasoning",
      "q": "After a racist incident at a high school, the principal asks the school social worker to help the school respond. What is the MOST appropriate approach?",
      "o": [
-      "Suspend the students involved and avoid discussing it",
+      "Hold a single assembly about kindness",
       "Facilitate restorative processes that include those harmed, while supporting school-wide policy and education efforts",
-      "Hold a single assembly about kindness"
+      "Suspend the students involved and avoid discussing it"
      ],
      "a": 1,
      "why": "A restorative response gives voice to those harmed and holds people accountable, and school-wide changes address the climate. Silence or a one-time assembly does not repair harm."
@@ -215,22 +215,22 @@
      "lvl": "recall",
      "q": "Under US federal law, commercial sex involving a person under 18 is:",
      "o": [
-      "Trafficking only if force is used",
       "Trafficking regardless of force, fraud or coercion",
-      "Not trafficking if the minor agreed"
+      "Not trafficking if the minor agreed",
+      "Trafficking only if force is used"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Any commercial sex act involving a minor is sex trafficking under the TVPA, regardless of consent or force."
     },
     {
      "lvl": "application",
      "q": "An older client tells the social worker that her nephew has been withdrawing money from her account and pressuring her to sign over her house. What should the social worker do?",
      "o": [
+      "Wait until she has lost money before acting",
       "Tell her to talk to her nephew",
-      "Report suspected financial exploitation to Adult Protective Services",
-      "Wait until she has lost money before acting"
+      "Report suspected financial exploitation to Adult Protective Services"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Financial exploitation of an older adult is reportable to Adult Protective Services."
     },
     {
@@ -238,10 +238,10 @@
      "q": "A man who works on a farm comes to a clinic with injuries. His supervisor waits in the room and answers for him. He seems afraid. What should the social worker do FIRST?",
      "o": [
       "Ask the supervisor about the working conditions",
-      "Find a way to speak with the man privately, with an interpreter if needed",
-      "Call immigration authorities to check his status"
+      "Call immigration authorities to check his status",
+      "Find a way to speak with the man privately, with an interpreter if needed"
      ],
-     "a": 1,
+     "a": 2,
      "why": "These are warning signs of labor trafficking. Speaking with him alone and safely is the first step. Questioning the supervisor alerts a possible trafficker; calling immigration could endanger the victim and discourage help-seeking."
     }
    ]
@@ -266,22 +266,22 @@
      "lvl": "application",
      "q": "A client tells the social worker that a comment she made in the last session felt racist. What should the social worker do?",
      "o": [
-      "Explain that she did not mean it that way",
       "Acknowledge the impact, apologize and invite the client to say more",
-      "Change the subject to the client's goals"
+      "Change the subject to the client's goals",
+      "Explain that she did not mean it that way"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Impact matters more than intent. Acknowledging and repairing protects the relationship."
     },
     {
      "lvl": "reasoning",
      "q": "A child welfare unit notices that its workers rate Black parents as \"high risk\" more often than white parents with similar case facts. What is the BEST response?",
      "o": [
-      "Tell workers to be more careful",
       "Review the data, provide bias training and adopt structured decision-making tools",
-      "Stop recording race in case files"
+      "Stop recording race in case files",
+      "Tell workers to be more careful"
      ],
-     "a": 1,
+     "a": 0,
      "why": "Implicit bias is best reduced by awareness plus structured tools and clear criteria. Hiding race data removes the ability to see the problem."
     }
    ]
@@ -295,20 +295,20 @@
      "lvl": "recall",
      "q": "When members of an oppressed group come to believe negative stereotypes about their own group, it is called:",
      "o": [
-      "Internalized racial inferiority",
+      "Acculturation",
       "Implicit bias of the worker",
-      "Acculturation"
+      "Internalized racial inferiority"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Internalized racial inferiority (internalized racism) is accepting negative societal messages about one's own group."
     },
     {
      "lvl": "application",
      "q": "At intake, a Black client says very little and agrees with everything the white social worker suggests. What should the social worker consider FIRST?",
      "o": [
-      "That the client is unmotivated",
+      "That the client has a communication disorder",
       "That the power differential may make the client hesitant to speak openly",
-      "That the client has a communication disorder"
+      "That the client is unmotivated"
      ],
      "a": 1,
      "why": "The power gap, increased by racial difference, can lead clients to comply on the surface. The worker addresses it by being transparent and inviting the client's views."
@@ -317,11 +317,11 @@
      "lvl": "reasoning",
      "q": "A Mexican American father says his son should avoid speaking Spanish at school so he will \"be taken seriously like the white kids.\" The son is ashamed of his heritage. What is the BEST response by the school social worker?",
      "o": [
-      "Agree that English-only will help the boy succeed",
       "Explore the father's experiences and goals, and support both school success and pride in the family's language and culture",
-      "Tell the father that his beliefs are racist"
+      "Tell the father that his beliefs are racist",
+      "Agree that English-only will help the boy succeed"
      ],
-     "a": 1,
+     "a": 0,
      "why": "The father's view likely reflects internalized messages and real experiences of discrimination. Exploring with empathy and supporting a bicultural identity respects the family and helps the child. Labeling the father would shut down the conversation."
     }
    ]
@@ -335,11 +335,11 @@
      "lvl": "recall",
      "q": "A person who applies for protection after arriving in the US, because of fear of persecution at home, is a:",
      "o": [
+      "Lawful permanent resident",
       "Refugee",
-      "Asylum seeker",
-      "Lawful permanent resident"
+      "Asylum seeker"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Asylum seekers ask for protection in the US or at the border; refugees are approved before arrival."
     },
     {
@@ -347,19 +347,19 @@
      "q": "A 12-year-old regularly interprets for her immigrant parents at medical and school meetings, and is falling behind in school. What should the school social worker do?",
      "o": [
       "Praise her for helping her family",
-      "Arrange qualified interpreters for the family and explore the stress the role is causing her",
-      "Tell the parents to learn English"
+      "Tell the parents to learn English",
+      "Arrange qualified interpreters for the family and explore the stress the role is causing her"
      ],
-     "a": 1,
+     "a": 2,
      "why": "Language brokering can overload children. The social worker provides proper interpreters and addresses the child's stress."
     },
     {
      "lvl": "reasoning",
      "q": "A refugee family from Afghanistan seems withdrawn and refuses a referral for mental health counseling. They attend their mosque regularly. What is the BEST next step?",
      "o": [
-      "Insist that counseling is necessary for trauma",
+      "Close the case because they refused services",
       "Explore the family's own ways of coping and consider involving trusted community or faith supports",
-      "Close the case because they refused services"
+      "Insist that counseling is necessary for trauma"
      ],
      "a": 1,
      "why": "Respecting self-determination and cultural strengths, the social worker learns how the family copes and builds on trusted supports. Counseling can be offered again later; pressuring or closing the case ignores their needs."
@@ -373,8 +373,8 @@
    "q": "Who introduced the term \"intersectionality\"?",
    "o": [
     "Kimberlé Crenshaw",
-    "Derald Wing Sue",
-    "Peggy McIntosh"
+    "Peggy McIntosh",
+    "Derald Wing Sue"
    ],
    "a": 0,
    "why": "Crenshaw coined intersectionality (1989); Sue wrote on microaggressions; McIntosh on white privilege."
@@ -384,10 +384,10 @@
    "q": "A social worker notices that her agency's office hours (9 to 5 on weekdays) make it hard for working immigrant families to attend. What is the BEST action?",
    "o": [
     "Tell families to take time off work",
-    "Advocate for evening or weekend hours and other flexible options",
-    "Accept that some families will miss services"
+    "Accept that some families will miss services",
+    "Advocate for evening or weekend hours and other flexible options"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Cultural and practical access includes hours that fit clients' lives. Advocating for change addresses an institutional barrier."
   },
   {
@@ -405,11 +405,11 @@
    "lvl": "application",
    "q": "A Deaf client requests services. What should the social worker arrange?",
    "o": [
-    "A family member who knows some signs",
     "A certified ASL interpreter, after asking the client's preferred communication method",
-    "Written notes only, to save cost"
+    "Written notes only, to save cost",
+    "A family member who knows some signs"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Ask about the client's preference and provide a qualified ASL interpreter. Family members and notes are not adequate for complex communication."
   },
   {
@@ -427,22 +427,22 @@
    "lvl": "application",
    "q": "A 15-year-old in foster care has an older \"boyfriend\" who buys her expensive gifts and has asked her to \"go on dates\" with his friends for money. What should the social worker do?",
    "o": [
+    "Ask the boyfriend about his intentions",
     "Talk with her about healthy relationships at the next visit",
-    "Treat this as suspected sex trafficking and make the required reports",
-    "Ask the boyfriend about his intentions"
+    "Treat this as suspected sex trafficking and make the required reports"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Commercial sex involving a minor is trafficking. Foster youth are at high risk. The social worker reports and acts on safety right away."
   },
   {
    "lvl": "recall",
    "q": "The unfair concentration of pollution and environmental hazards in low-income communities and communities of color is the focus of:",
    "o": [
+    "Assimilation",
     "Environmental justice",
-    "Procedural justice",
-    "Assimilation"
+    "Procedural justice"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Environmental justice addresses unequal exposure to environmental harm."
   },
   {
@@ -460,11 +460,11 @@
    "lvl": "recall",
    "q": "A process that publicly documents past injustices, listens to survivors and works toward repair is called:",
    "o": [
+    "Case management",
     "Truth and reconciliation",
-    "Utilization review",
-    "Case management"
+    "Utilization review"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Truth and reconciliation commissions do this, as in South Africa and Canada."
   },
   {
@@ -472,21 +472,21 @@
    "q": "A school is considering expelling two students who fought. The school social worker suggests a restorative circle. What is the main goal of this approach?",
    "o": [
     "To find out who was more at fault",
-    "To repair the harm and relationships, with accountability",
-    "To avoid any consequences"
+    "To avoid any consequences",
+    "To repair the harm and relationships, with accountability"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Restorative practices focus on repairing harm and taking responsibility, not on punishment or avoiding consequences."
   },
   {
    "lvl": "recall",
    "q": "Unearned advantages that people receive because of their group membership are called:",
    "o": [
+    "Entitlements",
     "Privilege",
-    "Equity",
-    "Entitlements"
+    "Equity"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Privilege is unearned group-based advantage."
   },
   {
@@ -504,33 +504,33 @@
    "lvl": "reasoning",
    "q": "A social worker who grew up in a wealthy family notices she feels impatient with clients who miss appointments because of transportation problems. What should she do FIRST?",
    "o": [
-    "Close cases for clients who miss appointments",
     "Reflect on how her own background may be shaping her reaction and discuss it in supervision",
-    "Tell clients to plan better"
+    "Tell clients to plan better",
+    "Close cases for clients who miss appointments"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Self-awareness about privilege and bias is the first step. Then she can address barriers (bus passes, telehealth) rather than blame clients."
   },
   {
    "lvl": "reasoning",
    "q": "Members of a Native American community distrust a new county health program and few attend. What is the MOST effective way to increase participation?",
    "o": [
-    "Increase advertising in the local newspaper",
     "Partner with tribal leaders and community members to shape the program and how it is offered",
+    "Increase advertising in the local newspaper",
     "Require attendance for families receiving benefits"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Respecting sovereignty and involving the community builds trust and makes services culturally relevant. Mandates and more advertising ignore the root cause of distrust."
   },
   {
    "lvl": "reasoning",
    "q": "A young woman tells a clinic social worker that her employer keeps her passport \"for safekeeping,\" she cannot leave the house where she works, and she has not been paid in months. She is afraid of the police. What is the BEST response?",
    "o": [
-    "Tell her she must call the police right away",
     "Assess her immediate safety, explain her options and connect her with specialized trafficking services, respecting her choices",
-    "Advise her to ask her employer politely for her passport"
+    "Advise her to ask her employer politely for her passport",
+    "Tell her she must call the police right away"
    ],
-   "a": 1,
+   "a": 0,
    "why": "These are signs of labor trafficking. A trauma-informed response focuses on safety, information and specialized help, and respects an adult victim's decisions about law enforcement. Confronting the employer could put her in danger."
   }
  ],
