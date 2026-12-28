@@ -1,0 +1,487 @@
+{
+ "code": "TX",
+ "name": "Texas jurisprudence",
+ "area": "Texas licensing (not part of the ASWB exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "TX-1",
+   "title": "What the jurisprudence exam is",
+   "body": "\n## A required step for the Texas license\nBefore an LBSW license is issued, Texas requires the **Social Work Jurisprudence Exam**, in addition to the ASWB Bachelors exam. It tests knowledge of Texas laws and rules for social workers, not social work theory.\n\n## Format\n- **Online, open-book and no-fail.** You can look up answers in the rules while you take it.\n- Delivered by an outside vendor for the **Behavioral Health Executive Council (BHEC)**; there is a fee.\n- About **two hours**, with no strict time limit; it can be paused.\n- When you finish, a **completion certificate** (PDF) is emailed to you.\n\n## Timing rule\nThe certificate must be dated **no more than six months before** the license application is submitted (22 TAC §882.5). Plan it close to the application, not a year in advance.\n\n## What it covers\n- The **Social Work Practice Act** (Texas Occupations Code Chapter 505).\n- Board rules in **22 TAC Chapter 781** (State Board of Social Worker Examiners).\n- BHEC rules in **22 TAC Chapters 881 to 884** (applications, licensing, complaints, fees).\n\n## How to study\nEven though it is open-book, knowing the main rules saves time and avoids mistakes in practice. The next steps cover the rules that matter most: scope of LBSW practice, the code of conduct, relationships with clients, sexual misconduct, confidentiality and reporting, records, and renewing the license. Keep the rulebook open while you take the real exam.\n\n## Exam habits\n- Open-book, no-fail, but required.\n- Certificate valid for applications submitted within **6 months**.\n\n## Reflect\nWhen do you plan to submit your license application? Count back six months to find the window for this exam.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which statement about the Texas Social Work Jurisprudence Exam is TRUE?",
+     "o": [
+      "It replaces the ASWB exam",
+      "It is a timed, closed-book exam at a testing center",
+      "It is open-book and no-fail"
+     ],
+     "a": 2,
+     "why": "The jurisprudence exam is online, open-book and no-fail; it does not replace the ASWB exam."
+    },
+    {
+     "lvl": "application",
+     "q": "Silvi completes the jurisprudence exam in January and submits her license application in October of the same year. What problem may occur?",
+     "o": [
+      "She must retake the ASWB exam",
+      "The certificate is more than six months old and may not be accepted",
+      "None, the certificate never expires"
+     ],
+     "a": 1,
+     "why": "§882.5 requires the certificate to be dated no more than six months before the application."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "Since the jurisprudence exam is open-book and no-fail, what is the BEST reason to study its content anyway?",
+     "o": [
+      "The rules govern everyday practice, and knowing them prevents violations once licensed",
+      "It counts toward the ASWB score",
+      "There is no reason to study it"
+     ],
+     "a": 0,
+     "why": "The rules apply to daily practice; studying them protects clients and the license."
+    }
+   ]
+  },
+  {
+   "id": "TX-2",
+   "title": "Who licenses social workers in Texas",
+   "body": "\n## The licensing bodies\n- The **Texas State Board of Social Worker Examiners** sets standards for social work practice and rules in 22 TAC Chapter 781.\n- Since 2020 it is a member board of the **Behavioral Health Executive Council (BHEC)**, which also oversees counselors, marriage and family therapists and psychologists. BHEC handles applications, license issuance, fees, complaints and enforcement.\n\n## License types\n- **LBSW** (Licensed Baccalaureate Social Worker): bachelor's degree in social work (from a CSWE-accredited program or an approved equivalent), the ASWB Bachelors exam and the jurisprudence exam.\n- **LMSW** (Licensed Master Social Worker).\n- **LMSW-AP** (Advanced Practitioner): advanced non-clinical practice.\n- **LCSW** (Licensed Clinical Social Worker): clinical practice, including diagnosis and psychotherapy.\n- Recognition for **independent practice** (IPR) is available for LBSW and LMSW (non-clinical).\n\n## Foreign degrees\nApplicants with a degree from another country submit an evaluation from an approved service (22 TAC §882.11 lists NACES or AICE members, or the CSWE International Social Work Degree Recognition and Evaluation Service).\n\n## Practice location\nTexas practice happens whenever the **client is located in Texas**, including by **telehealth** (§882.23). A Texas-licensed worker serving a client located in another state must follow that state's rules.\n\n## Exam habits\n- BHEC = the umbrella council; the Social Work Board sets the profession's rules.\n- Location of the **client** decides which state's license is needed.\n\n## Reflect\nWhich steps of the license application have you already completed? Which are left?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which council handles applications, licenses and complaints for Texas social workers?",
+     "o": [
+      "The Behavioral Health Executive Council (BHEC)",
+      "The Texas Medical Board",
+      "NASW Texas"
+     ],
+     "a": 0,
+     "why": "BHEC administers licensing for the Social Work Board and other behavioral health boards."
+    },
+    {
+     "lvl": "application",
+     "q": "A Texas LBSW provides telehealth case management to a client who has moved to Oklahoma. Which rule matters MOST?",
+     "o": [
+      "Only Texas rules apply because the worker is in Texas",
+      "Practice is defined by the client's location, so Oklahoma's rules must be checked",
+      "No license is needed for telehealth"
+     ],
+     "a": 1,
+     "why": "Practice occurs where the client is located; the worker must follow that state's requirements."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An applicant with a social work degree from Argentina wants a Texas LBSW. What should she submit with her application to show her degree is equivalent?",
+     "o": [
+      "Nothing, foreign degrees are accepted automatically",
+      "A letter from her former professor",
+      "An evaluation from an approved credential evaluation service"
+     ],
+     "a": 2,
+     "why": "§882.11 requires an evaluation from an approved service for degrees from outside the US."
+    }
+   ]
+  },
+  {
+   "id": "TX-3",
+   "title": "What an LBSW may do",
+   "body": "\n## Scope of LBSW practice (§781.302)\nThe LBSW provides **generalist, non-clinical** social work. This includes:\n- Interviewing and **assessment** of needs and strengths.\n- Planning, intervention and **case management**.\n- **Supportive counseling** (not psychotherapy).\n- Information and **referral**, **advocacy**, community organizing, policy and program work.\n- Use of evidence-based methods within competence.\n\n## What an LBSW may NOT do\n- **Clinical practice**: diagnosing and treating mental, emotional and behavioral disorders, and providing psychotherapy. That is reserved for the **LCSW** (or an LMSW under clinical supervision toward the LCSW).\n\n## Where an LBSW practices\n- Usually **in an agency** or under contract with an agency.\n- To practice **independently** (private practice), an LBSW needs **independent practice recognition (LBSW-IPR)**, which requires supervised experience, or must work under an approved **supervision plan**. Even with IPR, practice remains non-clinical.\n\n## Competence\nPractice only within the limits of education, training and supervised experience. Seek supervision and training when taking on new areas.\n\n## Exam habits\n- LBSW = non-clinical, generalist, usually agency-based.\n- Diagnosis and psychotherapy = LCSW.\n- Independent practice requires IPR or a supervision plan.\n\n## Reflect\nWhich job settings in Texas fit LBSW practice best (for example, DFPS, hospitals, schools, aging services)?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which activity is outside the scope of an LBSW in Texas?",
+     "o": [
+      "Case management",
+      "Information and referral",
+      "Diagnosing a mental disorder"
+     ],
+     "a": 2,
+     "why": "Diagnosis and treatment of mental disorders is clinical practice, reserved for LCSWs."
+    },
+    {
+     "lvl": "application",
+     "q": "An LBSW at a hospital is asked by a patient to provide weekly psychotherapy for PTSD. What should she do?",
+     "o": [
+      "Refuse to see the patient at all",
+      "Provide psychotherapy, since she knows trauma well",
+      "Explain her role and refer the patient to a clinical provider, while continuing supportive services"
+     ],
+     "a": 2,
+     "why": "Psychotherapy is clinical practice; the LBSW refers and continues non-clinical support."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An LBSW without independent practice recognition wants to start a private case management business. What is the BEST next step?",
+     "o": [
+      "Open the business; LBSWs may bill clients directly",
+      "Get a city business license only",
+      "Obtain LBSW-IPR or work under an approved supervision plan before practicing independently"
+     ],
+     "a": 2,
+     "why": "§781.302 requires IPR or a supervision plan for independent LBSW practice."
+    }
+   ]
+  },
+  {
+   "id": "TX-4",
+   "title": "The code of conduct",
+   "body": "\n## Main rules (§781.301)\nA Texas social worker must:\n- **Not refuse services** because of age, gender, race, color, religion, national origin, disability, sexual orientation, gender identity or expression, or political affiliation.\n- **Practice within competence** (education, training, experience).\n- Base services on an **assessment**; provide services the client needs and that are likely to help.\n- **Describe services, fees and billing** to the client at the start.\n- Keep **professional boundaries**.\n- **Not practice while impaired** by alcohol, drugs, or a physical or mental condition.\n- **Not exploit** a client's trust, financially, sexually or emotionally.\n- **Refer** when the social worker cannot help, and **terminate** when services no longer benefit the client.\n- Be honest in advertising, credentials, billing and records.\n- Cooperate with Council investigations.\n\n## Relationship to the NASW Code\nThe NASW Code of Ethics (studied in IA and IB) is the profession's ethical guide. The Texas rules are **law**: violating them can lead to discipline (reprimand, suspension, revocation, fines). Most rules match the NASW Code; when Texas rules are stricter or more specific, follow them.\n\n## Exam habits\n- Non-discrimination, competence, honesty, no exploitation, no impairment.\n- Refer or terminate when services no longer help.\n\n## Reflect\nCompare one Texas rule with the Argentine code of ethics you studied. Are they similar?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Under the Texas code of conduct, a social worker may NOT refuse services because of a client's:",
+     "o": [
+      "Request for services outside the worker's competence",
+      "Lack of need for services",
+      "Political affiliation"
+     ],
+     "a": 2,
+     "why": "Refusing services based on political affiliation (and other listed characteristics) is prohibited."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker has been drinking heavily at lunch and has afternoon home visits. What does the code of conduct require?",
+     "o": [
+      "She should drink coffee and go",
+      "She may continue if she feels fine",
+      "She must not practice while impaired and should arrange for the visits to be rescheduled or covered"
+     ],
+     "a": 2,
+     "why": "§781.301 prohibits practicing while impaired."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client has met all goals, but the social worker wants to keep seeing her because the agency is paid per visit. What does the code of conduct require?",
+     "o": [
+      "Plan termination, because services that no longer benefit the client should end",
+      "Ask the client to find a new problem",
+      "Continue, since the agency needs the funding"
+     ],
+     "a": 0,
+     "why": "Continuing services for financial reasons alone exploits the client; the rule is to terminate when services no longer serve the client."
+    }
+   ]
+  },
+  {
+   "id": "TX-5",
+   "title": "Relationships with clients",
+   "body": "\n## Written information at the start (§781.304)\nTell prospective clients **in writing** about fees and payment, the nature of services, and **after-hours** coverage (what to do in an emergency outside office hours).\n\n## Dual relationships\n- Avoid **dual or multiple relationships** that could impair judgment or risk exploitation.\n- Do not provide services to **family members, friends, business associates** or others with whom objectivity is compromised.\n- In small communities where some overlap cannot be avoided, set clear boundaries and seek supervision.\n\n## Money\n- **No commissions, rebates or payments for referrals** (fee splitting is prohibited).\n- **Gifts:** a social worker may not give or accept a gift to or from a client worth more than **$25**, or the employer's stricter limit.\n- Bill only for services actually provided.\n\n## Exam habits\n- **$25 gift limit** (or stricter employer policy).\n- No services to friends or family.\n- No referral fees.\n\n## Reflect\nIn Argentine culture, small gifts to helpers are common. How will you explain the $25 rule kindly to a client?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Under Texas rules, what is the maximum value of a gift a social worker may accept from a client, if the employer has no stricter policy?",
+     "o": [
+      "$50",
+      "$100",
+      "$25"
+     ],
+     "a": 2,
+     "why": "§781.304 sets a $25 limit."
+    },
+    {
+     "lvl": "application",
+     "q": "A neighbor asks the social worker to provide case management for her mother through the worker's agency. What should the social worker do?",
+     "o": [
+      "Take the case but not tell her supervisor",
+      "Decline to serve her and arrange a referral to a colleague",
+      "Take the case because she knows the family well"
+     ],
+     "a": 1,
+     "why": "Serving friends or neighbors creates a dual relationship; the worker refers."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A home health company offers a social worker $50 for each client she refers to them. What should she do?",
+     "o": [
+      "Accept, as long as the company is good",
+      "Accept and give the money to the clients",
+      "Decline, because payment for referrals is prohibited"
+     ],
+     "a": 2,
+     "why": "§781.304 prohibits commissions, rebates or other payments for referrals."
+    }
+   ]
+  },
+  {
+   "id": "TX-6",
+   "title": "Sexual misconduct",
+   "body": "\n## The rule (§781.305)\nA social worker must **never** engage in sexual contact, sexual exploitation or sexual harassment with:\n- A current **client**.\n- A **former client**, with **no time limit** after services end. It is no defense that services had ended or that the client consented.\n- A **supervisee** or **student**.\n- Sexual contact also includes sexual comments, requests and inappropriate touching.\nThis is stricter than some other codes and states that allow relationships after a set number of years.\n\n## Reporting sexual exploitation by another provider\nIf a social worker has reason to believe a client was sexually exploited by another mental health services provider, the social worker must:\n1. **Inform the victim** of the report and ask whether they want to remain anonymous.\n2. **Report within 30 days** to the **county prosecutor** (district attorney) of the county where the exploitation occurred **and** to the Council (and the licensing board of the other provider).\nTexas Civil Practice and Remedies Code Chapter 81 also addresses this.\n\n## Exam habits\n- Former clients: **never**, no time limit.\n- Report exploitation by another provider within **30 days**, after informing the victim.\n\n## Reflect\nHow would you respond if a former client invited you to dinner years later?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "According to Texas rules, when may a social worker have a sexual relationship with a former client?",
+     "o": [
+      "After five years",
+      "Never",
+      "After two years"
+     ],
+     "a": 1,
+     "why": "§781.305 has no time limit; it is never allowed."
+    },
+    {
+     "lvl": "application",
+     "q": "A client tells her social worker that her previous therapist had sex with her during treatment. What should the social worker do?",
+     "o": [
+      "Tell the client a report will be made, ask about anonymity, and report within 30 days",
+      "Call the therapist to confront him",
+      "Keep it confidential, since it happened in the past"
+     ],
+     "a": 0,
+     "why": "§781.305 requires informing the client and reporting within 30 days to the prosecutor and the Council."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "Four years after services ended, a former client and social worker meet by chance and the former client suggests dating. The worker is single and attracted to him. What is the BEST action?",
+     "o": [
+      "Decline, because Texas prohibits sexual relationships with former clients at any time",
+      "Date him, since the relationship ended long ago",
+      "Wait one more year"
+     ],
+     "a": 0,
+     "why": "There is no time limit in Texas; consent and time do not change the rule."
+    }
+   ]
+  },
+  {
+   "id": "TX-7",
+   "title": "Confidentiality and reporting",
+   "body": "\n## Confidentiality (§781.311)\nDisclose client information only as **Texas law and HIPAA** allow. Clients are told about the limits of confidentiality at the start.\n\n## Written release of information\nA valid release must:\n- Be **dated** and **signed** by the client (or legal representative).\n- Name the **purpose**, the **recipient** and the **time period**.\n- Be kept in the record and **reviewed at least every 12 months**.\n\n## Mandatory reports\n- **Child abuse or neglect** (Texas Family Code Chapter 261): professionals must report **within 48 hours** to DFPS (Texas Abuse Hotline) or law enforcement; the duty cannot be delegated.\n- **Abuse, neglect or exploitation of older adults (65+) or adults with disabilities** (Human Resources Code Chapter 48): report to DFPS Adult Protective Services.\n- Abuse in certain facilities.\n- **Sexual exploitation** by a mental health provider (TX-6).\n\n## Threats of harm: permission, not duty\nWhen there is a probability of **imminent physical injury** to the client or others, the social worker **MAY** disclose to **medical or law enforcement personnel** (Texas Health and Safety Code §611.004). Texas courts have held there is **no duty to warn** the potential victim directly (*Thapar v. Zezulka*, 1999). This differs from states that follow *Tarasoff*.\n\n## Exam habits\n- Release: dated, signed, purpose, recipient, time period, review every 12 months.\n- Child abuse: report within 48 hours; cannot delegate.\n- Texas: **may** inform medical or law enforcement; no duty to warn.\n\n## Reflect\nSave the Texas Abuse Hotline number (1-800-252-5400) and the website texasabusehotline.org in your phone.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "How often must a client's written release of information be reviewed under Texas rules?",
+     "o": [
+      "Only when the client asks",
+      "At least every 12 months",
+      "Every 3 years"
+     ],
+     "a": 1,
+     "why": "§781.311 requires review at least every twelve months."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says he plans to shoot his brother tonight and has a gun. What do Texas rules allow the social worker to do?",
+     "o": [
+      "Only call the brother directly",
+      "Inform medical or law enforcement personnel",
+      "Nothing without a signed release"
+     ],
+     "a": 1,
+     "why": "Texas permits disclosure to medical or law enforcement personnel when imminent physical injury is likely."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A school social worker suspects child abuse and tells the principal, who says he will make the report. What should the social worker do?",
+     "o": [
+      "Wait to see if the abuse continues",
+      "Make the report herself within 48 hours, because the duty cannot be delegated",
+      "Let the principal report, since he is in charge"
+     ],
+     "a": 1,
+     "why": "Under Family Code Chapter 261, professionals must make the report personally; they cannot delegate it."
+    }
+   ]
+  },
+  {
+   "id": "TX-8",
+   "title": "Client records",
+   "body": "\n## What records must include (§781.309)\nRecords must be **accurate, legible and current**, and include:\n- Dates and types of services.\n- **Case notes** for each contact.\n- **Intake assessment** and **treatment or service plan**.\n- **Billing** records.\n- Releases, consents and correspondence.\n\n## How long to keep records\n- **Adults:** at least **7 years after services end**.\n- **Minors:** **5 years after the client turns 18** or **7 years after services end**, **whichever is longer**.\n- Agency policies or other laws may require longer.\n\n## Security and access\n- Store paper and electronic records securely; protect passwords and devices.\n- Clients generally have the right to access their records, with limited exceptions (for example, when access would harm the client), following Texas law and HIPAA.\n- Destroy records securely after the retention period (shredding, secure deletion).\n- Plan for records if the social worker leaves practice or dies (a custodian of records).\n\n## Exam habits\n- Adults: **7 years**; minors: **5 years past 18 or 7 years, whichever is longer**.\n\n## Reflect\nPractice: a client was 10 when services ended in 2026. Until what year must the record be kept?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "How long must an adult client's records be kept after services end?",
+     "o": [
+      "7 years",
+      "3 years",
+      "5 years"
+     ],
+     "a": 0,
+     "why": "§781.309: seven years after services end for adults."
+    },
+    {
+     "lvl": "application",
+     "q": "Services for a 16-year-old ended in 2026. What is the earliest year the record may be destroyed?",
+     "o": [
+      "2031",
+      "2028",
+      "2033 (7 years after services end)"
+     ],
+     "a": 2,
+     "why": "She turns 18 in 2028; 5 years later is 2033. Seven years after services is also 2033. The longer period applies."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker is closing her private practice. What is the MOST appropriate action regarding her client records?",
+     "o": [
+      "Arrange secure storage and a custodian so records are kept for the required period and clients can access them",
+      "Shred all records immediately",
+      "Give each client their full record and keep nothing"
+     ],
+     "a": 0,
+     "why": "Retention rules still apply after a practice closes; records must be stored securely and remain accessible."
+    }
+   ]
+  },
+  {
+   "id": "TX-9",
+   "title": "Keeping the license",
+   "body": "\n## Renewal (§781.501)\n- Licenses are renewed every **two years**.\n- **30 hours of continuing education (CE)** per renewal period, including **6 hours in ethics** and **3 hours in cultural competency** (diversity, cultural humility).\n- Up to **10 extra hours** may carry over to the next period.\n- Keep certificates of completion; the Council may audit.\n\n## Keeping information current\n- Update your **contact information** (address, email, phone) online within **30 days** of a change (§882.32).\n- **Display the license** where services are provided, or give clients written notice of the license number and how to verify it (§882.30).\n- Report certain criminal convictions and disciplinary actions as required.\n\n## Exam attempts\nEach licensing exam (such as the ASWB) allows **three attempts** before the application is denied (§882.6). This is another reason to prepare well before the first attempt.\n\n## Complaints\nAnyone can file a complaint with BHEC. Sanctions range from reprimand to revocation and fines. Cooperate with investigations and seek legal advice if needed.\n\n## Exam habits\n- 30 CE hours every 2 years: 6 ethics, 3 cultural competency.\n- Update contact information within 30 days.\n- Three exam attempts.\n\n## Reflect\nFind two Texas CE providers you could use after you are licensed.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "How many continuing education hours must a Texas social worker complete each two-year renewal period?",
+     "o": [
+      "40",
+      "30",
+      "20"
+     ],
+     "a": 1,
+     "why": "§781.501 requires 30 hours."
+    },
+    {
+     "lvl": "application",
+     "q": "Silvi moves to a new apartment after getting her license. What must she do?",
+     "o": [
+      "Apply for a new license",
+      "Update her contact information with the Council within 30 days",
+      "Nothing until renewal"
+     ],
+     "a": 1,
+     "why": "§882.32 requires updating contact details within 30 days."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker completed 30 CE hours, but only 2 were in ethics and none in cultural competency. What is the problem?",
+     "o": [
+      "She must complete 60 hours",
+      "She must complete 6 ethics hours and 3 cultural competency hours within the 30",
+      "None, 30 hours is enough"
+     ],
+     "a": 1,
+     "why": "The 30 hours must include 6 in ethics and 3 in cultural competency."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "A client gives a social worker a holiday gift. What is the most a licensee may accept, if the employer has no stricter policy?",
+   "o": [
+    "$50",
+    "$25",
+    "Nothing at all"
+   ],
+   "a": 1,
+   "why": "§781.304 caps gifts to or from a client at $25, unless the employer's policy is stricter."
+  },
+  {
+   "lvl": "recall",
+   "q": "How long must records of an adult client be kept after services end?",
+   "o": [
+    "3 years",
+    "7 years",
+    "5 years"
+   ],
+   "a": 1,
+   "why": "§781.309: seven years after services end for adults."
+  },
+  {
+   "lvl": "application",
+   "q": "A 15-year-old client ends services. How long must the record be kept?",
+   "o": [
+    "5 years past age 18, or 7 years after services end, whichever is longer",
+    "5 years after services end",
+    "Until the client turns 18"
+   ],
+   "a": 0,
+   "why": "For minors, the rule is 5 years past 18 or 7 years after services end, whichever is longer."
+  },
+  {
+   "lvl": "application",
+   "q": "A client says they plan to seriously hurt a coworker tomorrow. What do Texas rules allow?",
+   "o": [
+    "The social worker must warn the coworker directly",
+    "The social worker may inform medical or law enforcement personnel",
+    "The social worker may not disclose anything without a release"
+   ],
+   "a": 1,
+   "why": "§781.311 permits informing medical or law enforcement personnel. Texas gives permission to disclose, not a duty to warn."
+  },
+  {
+   "lvl": "recall",
+   "q": "A social worker learns that a client was sexually exploited by a previous counselor. Within how many days must this be reported?",
+   "o": [
+    "30 days",
+    "90 days",
+    "10 days"
+   ],
+   "a": 0,
+   "why": "§781.305: within 30 days, to the county prosecutor and the Council, after telling the client and asking about anonymity."
+  },
+  {
+   "lvl": "application",
+   "q": "Three years after closing a case, a former client asks the social worker on a date. What applies?",
+   "o": [
+    "Never allowed",
+    "Allowed after two years",
+    "Allowed if the client is no longer dependent"
+   ],
+   "a": 0,
+   "why": "§781.305 bans sexual contact with former clients at any time."
+  },
+  {
+   "lvl": "application",
+   "q": "An LBSW without independent practice recognition wants to open a private practice. What is required?",
+   "o": [
+    "Only a business license",
+    "Nothing, an LBSW may bill clients directly",
+    "Recognition for independent practice (LBSW-IPR) or a formal supervision plan"
+   ],
+   "a": 2,
+   "why": "§781.302: an LBSW practices in an agency unless recognized for independent practice or under a supervision plan."
+  },
+  {
+   "lvl": "recall",
+   "q": "How many continuing education hours are needed at each two-year renewal, and how many in ethics?",
+   "o": [
+    "40 hours, 6 in ethics",
+    "20 hours, 3 in ethics",
+    "30 hours, 6 in ethics"
+   ],
+   "a": 2,
+   "why": "§781.501: 30 hours, including 6 in ethics and 3 in cultural competency."
+  },
+  {
+   "lvl": "recall",
+   "q": "How often must a signed release of information be reviewed?",
+   "o": [
+    "At least every 12 months",
+    "Only when the client asks",
+    "Every 6 months"
+   ],
+   "a": 0,
+   "why": "§781.311: review it at least every twelve months."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "Silvi passed the ASWB exam and plans to apply for her license in about three months. When is the BEST time to take the jurisprudence exam?",
+   "o": [
+    "She should have taken it a year ago",
+    "After the license is issued",
+    "Now or soon, so the certificate is dated within six months of the application"
+   ],
+   "a": 2,
+   "why": "§882.5: the certificate must be dated no more than six months before the application."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}

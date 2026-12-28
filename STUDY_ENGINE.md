@@ -20,7 +20,7 @@
 - `content/exam-skills.json` is the shared "Exam skills" step shown before step 1 in every module.
 - When a module's JSON is ready, add its code to `PAGES` in `index.html` so the board links to it, and tick it in the GitHub issue.
 
-Done: IA, IB, IC, IIA, IIB, IIC, IIIA, IIIB, IIIC, IIID. The `.md` file beside each JSON is the earlier draft and question bank; the JSON is what the site uses.
+Done: IA, IB, IC, IIA, IIB, IIC, IIIA, IIIB, IIIC, IIID, TX. The `.md` file beside each JSON is the earlier draft and question bank; the JSON is what the site uses.
 
 ---
 
