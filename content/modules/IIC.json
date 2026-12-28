@@ -1,0 +1,422 @@
+{
+ "code": "IIC",
+ "name": "Assessment practices",
+ "area": "II. Assessment and planning (33% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIC-1",
+   "title": "Assessing the availability of and determining appropriate community resources",
+   "body": "\n## Why resources matter\nMany client problems (hunger, housing, health care, child care, transportation, legal status) cannot be solved by counseling alone. A core Bachelors skill is knowing **what resources exist**, whether the client is **eligible**, whether the resource is **accessible**, and whether it is a **good fit**.\n\n## Common US community resources\n- **Food:** SNAP (food stamps), WIC (pregnant women, infants, children under 5), school meals, food banks and pantries.\n- **Health:** Medicaid, CHIP, Medicare, federally qualified health centers (sliding-scale fees), community mental health centers (in Texas, Local Mental Health Authorities).\n- **Income:** TANF, SSI, SSDI, unemployment insurance, EITC.\n- **Housing:** public housing, Section 8 Housing Choice Vouchers, emergency shelters, rapid rehousing, the local Continuum of Care.\n- **Information and referral:** **2-1-1** (in Texas, 2-1-1 Texas connects people with local services).\n- **Crisis:** 988 Suicide and Crisis Lifeline, domestic violence hotlines and shelters.\n- **Aging:** Area Agencies on Aging, Meals on Wheels, Adult Protective Services.\n- **Legal:** legal aid organizations, immigration legal services.\n- **Faith-based and mutual aid** groups, which may be more trusted in some communities.\n\n## Assessing fit: questions to ask\n1. **Need:** what exactly does the client need?\n2. **Eligibility:** income limits, age, residency, immigration status, documents required.\n3. **Availability:** waiting lists, hours, capacity.\n4. **Accessibility:** location, transportation, cost, language, disability access, child care.\n5. **Acceptability:** cultural fit, client preferences, stigma, past experiences.\n6. **Quality:** reputation, licensing, outcomes.\n\n## Making a good referral\n- Explain the resource and why it fits.\n- Give specific information (name, address, phone, what to bring).\n- Help with barriers (forms, transportation, a warm handoff by phone).\n- Get consent before sharing information.\n- **Follow up** to confirm the connection worked.\n\n## Gaps in resources\nWhen a needed resource does not exist or is not accessible, document the gap, inform the agency and advocate for change (IIIB advocacy, IIIA community organizing).\n\n## How this looks in practice\nA mother with two small children and no car needs food. The social worker checks eligibility for SNAP and WIC, finds a pantry on her bus line, helps her complete the SNAP application online and calls back a week later.\n\n## Exam habits\n- Check **eligibility and accessibility** before referring.\n- **Follow up** after referral.\n- 2-1-1 is the general information and referral line.\n\n## Reflect\nLook up 2-1-1 Texas and find three resources near your home. How easy were they to find?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which program provides food assistance specifically to pregnant women, infants and children under 5?",
+     "o": [
+      "WIC",
+      "SSI",
+      "TANF"
+     ],
+     "a": 0,
+     "why": "WIC serves pregnant and postpartum women, infants and young children."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker refers a client to a clinic that only speaks English, but the client speaks only Vietnamese. Which factor of resource fit was overlooked?",
+     "o": [
+      "Eligibility",
+      "Accessibility",
+      "Quality"
+     ],
+     "a": 1,
+     "why": "Language is an accessibility barrier."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client was referred to a food pantry but did not go. What should the social worker do FIRST?",
+     "o": [
+      "Close the referral",
+      "Ask the client what got in the way",
+      "Refer the client to a different pantry"
+     ],
+     "a": 1,
+     "why": "Exploring barriers comes before choosing another resource."
+    }
+   ]
+  },
+  {
+   "id": "IIC-2",
+   "title": "Factors and processes in goal planning, treatment planning, triage and service plans",
+   "body": "\n## From assessment to plan\nThe plan translates the assessment into action. It should be **collaborative**, **based on the assessment**, **prioritized**, **measurable** and **realistic**.\n\n## Prioritizing: triage\n**Triage** means deciding which needs come first, especially in crisis, emergency or high-volume settings. A common order:\n1. **Safety and life-threatening risks** (suicide, abuse, medical emergencies).\n2. **Basic needs** (food, shelter, medical care), following **Maslow's hierarchy**: physiological, safety, belonging, esteem, self-actualization.\n3. Then other goals (relationships, education, personal growth).\nAlso consider what the client sees as most urgent and what is most likely to succeed quickly (early success builds motivation).\n\n## Parts of a plan\n- **Problem or need statement** (from the assessment, in clear terms).\n- **Goals:** broad desired outcomes (\"Maria will have stable housing\").\n- **Objectives:** specific, measurable steps toward the goal (\"Maria will submit two housing applications by March 15\").\n- **Interventions and tasks:** who does what (client, worker, others).\n- **Time frames.**\n- **Measures** of progress.\n- **Review date.**\n\n## SMART objectives\nSpecific, Measurable, Achievable, Relevant, Time-bound.\n- Not SMART: \"Improve parenting.\"\n- SMART: \"Ana will attend 8 of 10 parenting classes by June 1 and use time-out instead of spanking, as reported weekly.\"\n\n## Types of plans\n- **Service plan** (case management, child welfare): services and supports to obtain.\n- **Treatment plan** (clinical settings): symptoms and treatment goals.\n- **Safety plan:** steps to stay safe.\n- **Family service plan** in child welfare: what parents must do for reunification.\n- **Discharge plan:** what is needed after leaving a hospital or program.\n\n## Factors that shape the plan\nClient priorities and values, strengths, culture, readiness for change, resources, agency mission and funding, legal requirements (court orders), insurance or funding limits, and the involvement of other systems.\n\n## Reviewing plans\nPlans are living documents: review regularly and when circumstances change.\n\n## How this looks in practice\nA man arrives at a shelter intake: he has not eaten in two days, has diabetes and has no insulin, and wants help finding work. The worker first arranges medical care and food, then housing, then employment services.\n\n## Exam habits\n- **Safety first**, then basic needs (Maslow).\n- Goals are broad; **objectives are measurable**.\n- Plans are **collaborative** and reviewed.\n\n## Reflect\nRewrite this goal as SMART: \"Client will feel less depressed.\"\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which of these is a measurable objective?",
+     "o": [
+      "Client will improve communication with her son",
+      "Client will attend four family sessions by May 30",
+      "Client will feel better about herself"
+     ],
+     "a": 1,
+     "why": "Attendance with a number and date can be measured."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker in an emergency shelter must see three new clients at once. One reports chest pain, one needs a bus pass and one wants help with a job application. Who should be seen FIRST?",
+     "o": [
+      "The client with chest pain",
+      "The client needing a bus pass",
+      "The client with the job application"
+     ],
+     "a": 0,
+     "why": "Triage puts possible medical emergencies first."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client says her top priority is getting her GED, but she is being evicted next week. What is the BEST approach to planning?",
+     "o": [
+      "Focus only on the GED, since it is her priority",
+      "Explain the urgency of the eviction, address housing first together, and include the GED as a later goal",
+      "Ignore the GED until all other problems are solved"
+     ],
+     "a": 1,
+     "why": "Basic needs and urgent risks come first, while still respecting and including the client's goals."
+    }
+   ]
+  },
+  {
+   "id": "IIC-3",
+   "title": "Criteria for selecting intervention and treatment modalities",
+   "body": "\n## Modality and approach\nA **modality** is the format of service: individual, couple, family, group, community. An **approach** is the method (CBT, case management, crisis intervention, psychoeducation, task-centered). Social workers choose based on the client, the problem and the evidence.\n\n## Criteria for selection\n- **Nature of the problem:** a crisis needs crisis intervention; family conflict may call for family work; isolation may call for a group.\n- **Client's goals and preferences:** self-determination applies to the type of service too.\n- **Developmental level and age:** play-based methods for young children; concrete, short tasks for people with cognitive limits; life review for older adults.\n- **Abilities:** cognitive capacity, literacy, language, physical and sensory abilities.\n- **Life stage and roles:** students, new parents, retirees.\n- **Culture:** values about family, individualism vs. collectivism, help-seeking, gender roles (IIC-4).\n- **Readiness for change:** stage of change (IIB-7).\n- **Evidence:** what research shows works for this problem and population (evidence-based practice combines research, practitioner expertise and client values).\n- **Resources:** time, cost, insurance coverage, availability, transportation.\n- **Agency mission and the worker's competence:** do not use methods outside your training. A Bachelors social worker does not provide psychotherapy; they refer.\n- **Safety:** couple or family sessions are not appropriate when there is active domestic violence; individual safety planning comes first.\n\n## Group vs. individual\nGroups help with isolation, shared problems, peer learning and support (for example grief, parenting, substance use). Individual work suits private, crisis or complex individual issues, or clients not ready for groups.\n\n## How this looks in practice\nAn 8-year-old who witnessed violence is referred. The social worker considers age (play and art are suitable), safety (is the abuser still at home?), the mother's role, and refers to a trauma-focused therapist (TF-CBT) while providing case management for the family.\n\n## Exam habits\n- Match the modality to **age, ability, culture and problem**.\n- No couples counseling with active domestic violence.\n- Stay within your **competence**.\n\n## Reflect\nWhich modalities did your training in Argentina emphasize? Which are more common in Texas agencies?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Combining the best research evidence with practitioner expertise and client values is called:",
+     "o": [
+      "Evidence-based practice",
+      "Task-centered practice",
+      "Psychoanalysis"
+     ],
+     "a": 0,
+     "why": "That is the standard definition of evidence-based practice."
+    },
+    {
+     "lvl": "application",
+     "q": "A woman reports that her husband hits her and asks for couples counseling to improve their marriage. What is the MOST appropriate response?",
+     "o": [
+      "Begin couples counseling right away",
+      "Meet with her individually to assess safety and offer domestic violence resources",
+      "Refer both to a group for couples"
+     ],
+     "a": 1,
+     "why": "Couples work is contraindicated while there is active violence; safety comes first."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 75-year-old man with mild memory loss feels isolated since his wife died. Which modality is the BEST first choice?",
+     "o": [
+      "Intensive individual insight-oriented therapy",
+      "A bereavement support group for older adults, with transportation help",
+      "Family therapy with his adult children"
+     ],
+     "a": 1,
+     "why": "A group addresses both grief and isolation and fits his life stage; practical support makes it accessible."
+    }
+   ]
+  },
+  {
+   "id": "IIC-4",
+   "title": "Cultural considerations in the creation of an intervention plan",
+   "body": "\n## Culture shapes every plan\nA plan that ignores culture is less likely to work. Culture influences how people define problems, what solutions they accept, who makes decisions, and whom they trust.\n\n## Areas to consider\n- **Definition of the problem:** a family may see a child's behavior as disrespect rather than a mental health issue; symptoms may be described physically (headaches, fatigue) rather than emotionally.\n- **Help-seeking:** some groups first seek help from family, elders, clergy or traditional healers. Stigma about mental illness may be strong.\n- **Decision-making:** in **collectivist** cultures, decisions may involve the extended family or elders; in **individualistic** cultures, the individual decides. Respect who the client wants involved.\n- **Family roles and gender:** who speaks for the family, expectations for women and men.\n- **Language:** plans and materials in the client's preferred language; qualified interpreters.\n- **Religion and spirituality:** a source of strength and coping; may affect medical choices (for example, blood transfusions, diet, fasting).\n- **Time orientation and communication style:** past, present or future focus; direct or indirect speech.\n- **Immigration and acculturation:** status, fears of deportation, differences between generations, **acculturative stress**.\n- **History of oppression and mistrust** of institutions (for example, Native American boarding schools, medical experimentation on Black Americans).\n\n## Practices\n- Ask, do not assume: \"How would your family handle this?\" \"Who should be part of this decision?\"\n- Use **cultural humility**: the client is the expert on their culture.\n- Include **natural supports** and cultural resources (churches, community centers, traditional healers if the client wishes).\n- Adapt evidence-based interventions when culturally adapted versions exist.\n- Avoid stereotyping: there is great variation within any group.\n- Check the plan's acceptability with the client.\n\n## How this looks in practice\nA Mexican-American family is asked to set goals for their teenage son. The parents want the grandmother, who lives with them, present. The social worker invites her, frames goals around family respect and the son's education, and connects them with a bilingual counselor at their parish.\n\n## Exam habits\n- Ask the client about cultural preferences; involve the people they choose.\n- Use cultural strengths and natural supports.\n- Avoid stereotypes.\n\n## Reflect\nWhich aspects of Argentine culture would you want a social worker in Texas to understand if you were the client?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A culture that emphasizes group and family needs over individual needs is described as:",
+     "o": [
+      "Individualistic",
+      "Collectivist",
+      "Assimilated"
+     ],
+     "a": 1,
+     "why": "Collectivist cultures prioritize the group."
+    },
+    {
+     "lvl": "application",
+     "q": "A client from a collectivist culture says she cannot decide about moving her mother into a nursing home without talking to her brothers. What should the social worker do?",
+     "o": [
+      "Tell her it is her decision alone",
+      "Respect this and offer a family meeting",
+      "Make the decision for her to save time"
+     ],
+     "a": 1,
+     "why": "Respecting the client's preferred decision-making process is culturally responsive practice."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A Muslim client fasting during Ramadan is referred to a daytime cooking class as part of a nutrition plan. What is the BEST response?",
+     "o": [
+      "Keep the plan as is, since nutrition is important",
+      "Discuss timing with the client and adjust the plan to respect her fasting",
+      "Tell her she should not fast while in treatment"
+     ],
+     "a": 1,
+     "why": "Adapting the plan to the client's religious practice respects culture and keeps her engaged."
+    }
+   ]
+  },
+  {
+   "id": "IIC-5",
+   "title": "Indicators of client readiness for termination",
+   "body": "\n## Termination is planned from the start\nTermination is the planned ending of the professional relationship. It is discussed early (in the contract), prepared for, and done with care. See also IB-10 for ethical rules about ending services.\n\n## Indicators that a client is ready\n- **Goals achieved**, or objectives substantially met.\n- **Stable improvement** over time, not just one good week.\n- Client can **use new skills independently** (coping, problem solving).\n- **Support systems** are in place (family, community, other services).\n- Client expresses readiness (\"I think I can handle it now\").\n- Fewer crises; reduced need for contact.\n- Client can describe a plan for handling future problems (relapse prevention).\n\n## Other reasons for termination\n- Services are no longer helping, or the client needs a different level of care (refer).\n- Client chooses to end (self-determination).\n- Agency or funding limits, worker leaving the agency.\n- Safety concerns (for example, threats against the worker), after appropriate steps.\n- **Never** abandon a client: provide notice, referrals and continuity.\n\n## Reactions to termination\nClients may feel pride, sadness, loss, anxiety, or anger. Some **regress** (old problems return temporarily), bring up new problems, or miss sessions. These are common and should be discussed. People with histories of abandonment may find endings harder.\n\n## Tasks of termination\n- Review progress and what helped.\n- Discuss feelings about ending.\n- Plan for maintaining gains and handling setbacks.\n- Make referrals or follow-up plans; explain how to return if needed.\n- Gradually reduce contact (tapering) when appropriate.\n- Document the termination summary.\n\n## How this looks in practice\nA client who has met her goals of stable housing and a job begins canceling sessions. The social worker discusses termination, reviews her progress, notes her new support network, and schedules a final session and a follow-up call in a month.\n\n## Exam habits\n- Readiness = goals met + independent skills + supports in place.\n- Regression near termination is common; discuss it, do not simply extend services.\n- Provide referrals and follow-up; never abandon.\n\n## Reflect\nHow did you end with clients in Argentina? What did you do to help them feel ready?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which is the BEST indicator that a client is ready for termination?",
+     "o": [
+      "The client has had one good week",
+      "The client has met goals and can use new skills independently",
+      "The agency needs to open a spot"
+     ],
+     "a": 1,
+     "why": "Achieved goals and independent use of skills indicate readiness."
+    },
+    {
+     "lvl": "application",
+     "q": "As termination approaches, a client who had been doing well reports that old problems have returned. The social worker should FIRST:",
+     "o": [
+      "Cancel termination and continue indefinitely",
+      "Explore the client's feelings about ending",
+      "Refer the client to another agency"
+     ],
+     "a": 1,
+     "why": "Regression near termination is common and often linked to feelings about the ending."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client has met all goals, but says he is afraid to stop because \"things could go wrong again.\" What is the BEST response?",
+     "o": [
+      "Continue weekly services indefinitely",
+      "Acknowledge his fear, review his progress and coping plan, and taper sessions with a follow-up option",
+      "End services immediately to build independence"
+     ],
+     "a": 1,
+     "why": "Tapering with a relapse plan and a way to return balances independence and support."
+    }
+   ]
+  },
+  {
+   "id": "IIC-6",
+   "title": "Use and side effects of common prescription, over-the-counter and alternative medications",
+   "body": "\n## Why social workers need this\nBachelors social workers do not prescribe or give medical advice, but they often see clients who take medications. They need basic knowledge to **notice side effects**, **support adherence**, **recognize risks** (overdose, interactions, misuse) and **refer** to the prescriber or pharmacist.\n\n## Main psychiatric medication groups\n- **Antidepressants:** SSRIs (fluoxetine/Prozac, sertraline/Zoloft, escitalopram/Lexapro), SNRIs (venlafaxine, duloxetine), bupropion. Take **2 to 6 weeks** to work. Side effects: nausea, sleep changes, sexual problems. Warning: an increase in suicidal thoughts in young people early in treatment; **energy may return before mood improves**. Do not stop suddenly.\n- **Mood stabilizers:** **lithium** (narrow range between helpful and toxic; requires blood tests; toxicity signs include tremor, vomiting, confusion; dehydration raises levels), valproate, lamotrigine (rash).\n- **Antipsychotics:** older (haloperidol) can cause **extrapyramidal symptoms** (stiffness, tremor, restlessness) and **tardive dyskinesia** (involuntary movements of face and tongue); newer ones (risperidone, olanzapine, quetiapine, aripiprazole) can cause **weight gain, diabetes and high cholesterol** (metabolic syndrome). Clozapine requires blood monitoring.\n- **Anti-anxiety:** **benzodiazepines** (alprazolam/Xanax, lorazepam/Ativan, clonazepam) work quickly but cause sedation and **dependence**; dangerous with alcohol or opioids; withdrawal can cause seizures. Buspirone is non-addictive.\n- **Stimulants** for ADHD (methylphenidate/Ritalin, amphetamine/Adderall): reduced appetite, sleep problems; potential misuse.\n- **Opioids** (pain): overdose risk; **naloxone (Narcan)** reverses overdose and is available without prescription. Medications for opioid use disorder: methadone, buprenorphine, naltrexone.\n\n## Over-the-counter and alternative\n- **Acetaminophen** (Tylenol): liver damage in overdose, especially with alcohol.\n- **Antihistamines** (diphenhydramine/Benadryl): sedation, confusion in older adults.\n- **St. John's wort:** interacts with many medications, including antidepressants (risk of **serotonin syndrome**) and birth control.\n- Herbal supplements are not regulated like drugs; clients should tell their doctor about them.\n\n## Older adults\nMore sensitive to side effects; **polypharmacy** (many medications) increases falls and confusion. A medication review with the doctor or pharmacist helps.\n\n## Social work role\n- Ask about all medications, including OTC and herbal.\n- Notice and report side effects; encourage the client to talk with the prescriber.\n- Address barriers to adherence: cost, side effects, beliefs, memory, stigma.\n- **Never** tell a client to stop or change a medication.\n\n## Exam habits\n- Antidepressants take weeks; monitor suicide risk early.\n- Lithium = blood levels; antipsychotics = movement and metabolic side effects.\n- Benzodiazepines + alcohol = dangerous.\n- Refer medical questions to the prescriber.\n\n## Reflect\nBrand names differ between Argentina and the US. Make a list of US brand names for common medications.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which medication requires regular blood tests because the difference between a helpful and a toxic dose is small?",
+     "o": [
+      "Lithium",
+      "Sertraline",
+      "Buspirone"
+     ],
+     "a": 0,
+     "why": "Lithium has a narrow therapeutic range and requires blood monitoring."
+    },
+    {
+     "lvl": "application",
+     "q": "A client started an antidepressant 10 days ago and says it is not working, so he wants to stop. What should the social worker do?",
+     "o": [
+      "Agree he should stop",
+      "Explain that these medications often take several weeks, and encourage him to talk with his prescriber before changing anything",
+      "Tell him to double the dose"
+     ],
+     "a": 1,
+     "why": "Antidepressants take weeks to work; decisions about medication belong to the prescriber."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An older client taking several medications, including an over-the-counter sleep aid, has become confused and has fallen twice this month. What should the social worker do FIRST?",
+     "o": [
+      "Tell her to stop the sleep aid",
+      "Help arrange a prompt medical and medication review with her doctor or pharmacist",
+      "Assume the confusion is dementia and refer to memory care"
+     ],
+     "a": 1,
+     "why": "Confusion and falls with polypharmacy and sedating OTC drugs need medical review. The social worker does not give medication advice or diagnose."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which number connects people with local health and human services across Texas?",
+   "o": [
+    "2-1-1",
+    "9-1-1",
+    "4-1-1"
+   ],
+   "a": 0,
+   "why": "2-1-1 is the information and referral line."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker writes: \"Client will reduce panic attacks from five per week to one per week within two months, as recorded in her log.\" This is an example of:",
+   "o": [
+    "A broad goal",
+    "A measurable objective",
+    "A problem statement"
+   ],
+   "a": 1,
+   "why": "It is specific, measurable and time-bound."
+  },
+  {
+   "lvl": "recall",
+   "q": "Stiffness, tremor and restlessness caused by older antipsychotic medications are called:",
+   "o": [
+    "Serotonin syndrome",
+    "Extrapyramidal symptoms",
+    "Withdrawal"
+   ],
+   "a": 1,
+   "why": "Extrapyramidal symptoms are movement side effects of antipsychotics."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker is planning services for a family from a culture where elders make important decisions. Which action BEST fits culturally responsive planning?",
+   "o": [
+    "Ask the family who they would like involved in decisions",
+    "Exclude the elders to protect the client's independence",
+    "Assume all families from that culture are the same"
+   ],
+   "a": 0,
+   "why": "Asking the family respects their preferences without stereotyping."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which is a common reaction as clients approach termination?",
+   "o": [
+    "Temporary regression or return of old problems",
+    "Immediate improvement in all areas",
+    "Loss of all skills learned"
+   ],
+   "a": 0,
+   "why": "Regression near termination is common and should be discussed."
+  },
+  {
+   "lvl": "application",
+   "q": "A client in a rural area needs counseling, but the nearest clinic is two hours away and she has no car. Which option BEST addresses accessibility?",
+   "o": [
+    "Refer her to the distant clinic anyway",
+    "Explore telehealth options and transportation assistance",
+    "Tell her counseling is not available"
+   ],
+   "a": 1,
+   "why": "Telehealth and transportation help address access barriers."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which over-the-counter medication can cause serious liver damage in overdose, especially with heavy drinking?",
+   "o": [
+    "Acetaminophen",
+    "Loratadine",
+    "Calcium carbonate"
+   ],
+   "a": 0,
+   "why": "Acetaminophen overdose damages the liver."
+  },
+  {
+   "lvl": "application",
+   "q": "A school social worker is choosing an approach for a 6-year-old with anxiety. Which factor is MOST important in the choice?",
+   "o": [
+    "The child's developmental level",
+    "The social worker's favorite technique",
+    "What works for adults"
+   ],
+   "a": 0,
+   "why": "Developmental level is a key criterion for selecting interventions with children."
+  },
+  {
+   "lvl": "recall",
+   "q": "In Maslow's hierarchy, which needs must usually be met first?",
+   "o": [
+    "Esteem needs",
+    "Physiological needs",
+    "Self-actualization"
+   ],
+   "a": 1,
+   "why": "Food, water, shelter and other physiological needs form the base."
+  },
+  {
+   "lvl": "application",
+   "q": "A client taking alprazolam (Xanax) mentions that he drinks several beers every night. What should the social worker do?",
+   "o": [
+    "Nothing, since it is a medical issue",
+    "Express concern about the combined risk and encourage him to discuss it with his prescriber",
+    "Tell him to stop the medication"
+   ],
+   "a": 1,
+   "why": "Benzodiazepines with alcohol are dangerous; the social worker raises the concern and refers to the prescriber."
+  },
+  {
+   "lvl": "application",
+   "q": "A client has met her treatment goals and wants to end services. What should the social worker do?",
+   "o": [
+    "Insist on continuing for another six months",
+    "Review progress, plan for maintaining gains, and explain how to return if needed",
+    "End services without a final session"
+   ],
+   "a": 1,
+   "why": "Planned termination includes review, a maintenance plan and an open door."
+  },
+  {
+   "lvl": "recall",
+   "q": "A woman with a 2-year-old and low income would MOST likely be eligible for which program?",
+   "o": [
+    "Medicare",
+    "WIC",
+    "SSDI"
+   ],
+   "a": 1,
+   "why": "WIC serves low-income women, infants and children under 5."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A homeless client tells the social worker he wants help reconnecting with his estranged daughter. He also reports he has not taken his insulin for a week. What should the social worker do FIRST?",
+   "o": [
+    "Help him write a letter to his daughter",
+    "Arrange immediate medical care for his diabetes",
+    "Find him permanent housing"
+   ],
+   "a": 1,
+   "why": "A possible medical emergency comes first in triage; the client's relational goal remains in the plan."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A Spanish-speaking family's service plan was written in English and they have not completed any tasks. The parents say they agreed in the meeting. What is the MOST likely issue, and the best action?",
+   "o": [
+    "The family is resistant; report noncompliance",
+    "The plan may not have been fully understood; review it with them in Spanish and confirm understanding",
+    "The tasks are too easy; add more tasks"
+   ],
+   "a": 1,
+   "why": "Language barriers often explain unmet tasks. Reviewing the plan in their language with teach-back is the best next step."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client with schizophrenia says his antipsychotic medication has made him gain 30 pounds and he wants to stop taking it. What is the BEST response?",
+   "o": [
+    "Tell him the weight gain is not important compared to his symptoms",
+    "Validate his concern, explain the risks of stopping suddenly, and help him bring this to his prescriber, who may have alternatives",
+    "Support his decision to stop"
+   ],
+   "a": 1,
+   "why": "Side effects are a real barrier. The social worker validates, does not give medical advice, and helps him talk with the prescriber."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
