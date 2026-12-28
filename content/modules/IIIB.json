@@ -1,0 +1,1357 @@
+{
+ "code": "IIIB",
+ "name": "Intervention methods and techniques",
+ "area": "III. Intervention and practice (32% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIIB-1",
+   "title": "Principles of active listening and observation",
+   "body": "\n## Active listening\nActive listening means giving full attention to the client and showing that you understand, both in content and feeling. It is not waiting for your turn to talk.\n\n## Components\n- **Attending:** eye contact (culturally appropriate), open posture, leaning in, facing the client (SOLER), calm voice, no distractions (phone away).\n- **Following:** minimal encouragers (\"mm-hmm,\" \"go on\"), nodding, staying on the client's topic.\n- **Reflecting:** paraphrasing content and reflecting feelings.\n- **Clarifying:** asking for more detail when something is unclear.\n- **Summarizing:** pulling together main points.\n- **Tolerating silence:** allowing the client time to think and feel.\n- **Withholding judgment and advice** while listening.\n\n## Observation\nObserve what the client **does**, not only what they say:\n- Appearance, posture, facial expression, eye contact, gestures, tone of voice, pace of speech.\n- Changes in body language when certain topics come up (e.g., looking away when the father is mentioned).\n- **Congruence** between words and nonverbal behavior.\n- In home visits: the environment (safety, cleanliness, who is present, interactions).\n- Observation is information to **explore**, not a conclusion (\"I notice you looked away when we talked about your father. What's happening for you right now?\").\n\n## Barriers to listening\nThinking of what to say next, distractions, fatigue, strong personal reactions (countertransference), assumptions, cultural misunderstandings, language barriers.\n\n## How this looks in practice\nA client says, \"Everything's fine at home,\" while tightly gripping her purse and avoiding eye contact. The social worker gently says, \"You said things are fine, and I notice you seem tense. What's it really like at home?\"\n\n## Exam habits\n- Active listening = attending + reflecting + clarifying + summarizing.\n- Observations are explored, not assumed.\n- Silence can be therapeutic.\n\n## Reflect\nIn which situations do you find it hardest to listen fully in English? What helps you?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Saying \"mm-hmm\" and nodding to encourage the client to continue is called:",
+     "o": [
+      "Minimal encouragers",
+      "Interpretation",
+      "Confrontation"
+     ],
+     "a": 0,
+     "why": "Minimal encouragers show attention and invite the client to continue."
+    },
+    {
+     "lvl": "application",
+     "q": "A client becomes quiet after describing her son's arrest. What should the social worker do?",
+     "o": [
+      "Change the subject to something easier",
+      "Fill the silence with a new question",
+      "Allow the silence and wait for her to continue"
+     ],
+     "a": 2,
+     "why": "Silence lets the client process feelings; filling it too fast can cut off important material."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "During a home visit, a social worker notices that a child flinches when his father raises his voice. What should she do with this observation?",
+     "o": [
+      "Note it, explore it further and assess safety",
+      "Conclude that the father is abusive and remove the child",
+      "Ignore it, because children flinch for many reasons"
+     ],
+     "a": 0,
+     "why": "An observation is important data to explore and assess, not a conclusion."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-2",
+   "title": "Verbal and nonverbal communication",
+   "body": "\n## Two channels\nCommunication is **verbal** (words, content) and **nonverbal** (body language, facial expression, gestures, posture, tone, volume, pace, silence, distance, touch). A large part of emotional meaning is carried nonverbally.\n\n## Congruence\n**Congruence** means the verbal and nonverbal messages match. Incongruence (\"I'm fine\" while crying) is a signal to explore gently. The social worker's own communication should also be congruent: saying \"I'm listening\" while checking a phone sends a mixed message.\n\n## Culture and nonverbal communication\n- **Eye contact:** direct eye contact can be respectful in some cultures and disrespectful in others (for example, some Native American, Asian and other cultures).\n- **Personal space (proxemics):** comfortable distance varies.\n- **Touch:** generally avoid, especially without consent; be aware of cultural and trauma considerations.\n- **Gestures** can mean very different things across cultures.\n- **Silence:** may mean respect or thinking, not resistance.\n\n## Giving feedback\n**Feedback** is information about how the client's behavior is perceived. Effective feedback is:\n- **Specific** and **descriptive**, not judgmental (\"You raised your voice when your daughter spoke\" rather than \"You were rude\").\n- About **behavior that can change.**\n- **Timely** and given with care.\n- Balanced: include strengths.\n- Checked for understanding (\"How does that sound to you?\").\n\n## \"I\" statements\nTeaching clients to say \"I feel ___ when ___ because ___\" helps communicate needs without blaming (\"I feel worried when you come home late without calling\").\n\n## How this looks in practice\nIn a family session, the mother says \"I'm not angry\" with crossed arms and a tight jaw. The social worker says, \"Your words say you're not angry, and your body looks tense. Can you tell us more about what you're feeling?\"\n\n## Exam habits\n- Incongruence is explored, not ignored.\n- Eye contact norms vary by culture.\n- Good feedback is **specific and descriptive**.\n\n## Reflect\nWhat nonverbal habits from Argentina (touch, greetings, distance) might be interpreted differently by clients in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When a client's words match her tone and body language, her communication is described as:",
+     "o": [
+      "Congruent",
+      "Incongruent",
+      "Ambivalent"
+     ],
+     "a": 0,
+     "why": "Matching verbal and nonverbal messages are congruent."
+    },
+    {
+     "lvl": "application",
+     "q": "Which statement is the BEST example of effective feedback?",
+     "o": [
+      "\"When your son was speaking, you interrupted him three times.\"",
+      "\"You always ruin our sessions.\"",
+      "\"You're a bad listener.\""
+     ],
+     "a": 0,
+     "why": "Specific, descriptive feedback about behavior is effective."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A Navajo client avoids eye contact throughout the interview. What should the social worker conclude?",
+     "o": [
+      "The client is depressed",
+      "The client is being dishonest",
+      "Eye contact may have a different meaning in the client's culture; avoid assumptions"
+     ],
+     "a": 2,
+     "why": "Eye contact norms vary across cultures; the worker should not assume deceit or pathology."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-3",
+   "title": "Trauma-informed care",
+   "body": "\n## What trauma-informed care means\n**Trauma-informed care (TIC)** is an approach that recognizes how common trauma is and how it affects people, and organizes services to avoid **retraumatization**. SAMHSA describes the \"4 Rs\": **Realize** the impact of trauma, **Recognize** signs and symptoms, **Respond** by integrating knowledge into policies and practices, **Resist** retraumatization.\n\n## SAMHSA's six principles\n1. **Safety** (physical and emotional)\n2. **Trustworthiness and transparency**\n3. **Peer support**\n4. **Collaboration and mutuality**\n5. **Empowerment, voice and choice**\n6. **Cultural, historical and gender issues**\n\n## Types of trauma\n- **Acute:** a single event (accident, assault, disaster).\n- **Chronic:** repeated over time (ongoing abuse).\n- **Complex trauma:** repeated, interpersonal trauma, often in childhood and from caregivers; affects attachment, emotional regulation, identity and relationships.\n- **Historical and intergenerational trauma:** collective trauma passed across generations (for example, Native American communities, descendants of enslaved people, Holocaust survivors).\n- **Vicarious (secondary) trauma:** trauma reactions in helpers from hearing clients' trauma stories. Related: **compassion fatigue** and **burnout**. Protect yourself with supervision, self-care, manageable caseloads and peer support.\n\n## Practices\n- Ask \"What happened to you?\" rather than \"What's wrong with you?\"\n- Explain what will happen and why; ask permission; offer choices.\n- Allow the client to control the pace of disclosure.\n- Avoid unnecessary physical restraint, crowded or loud spaces, and repeated retelling.\n- Watch for **triggers** and signs of hyperarousal or dissociation; use grounding techniques (5-4-3-2-1 senses, breathing).\n- Refer to evidence-based trauma treatments (TF-CBT, CPT, PE, EMDR) provided by trained clinicians.\n\n## How this looks in practice\nA woman who survived sexual assault needs a medical exam. The social worker explains each step, asks whether she prefers a female provider, lets her bring a support person, and reminds her she can stop at any time.\n\n## Exam habits\n- **Safety, choice and control** for the client.\n- Complex trauma = repeated, interpersonal, often early.\n- Vicarious trauma affects workers; use supervision.\n\n## Reflect\nWhat signs of vicarious trauma would you want to notice in yourself?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Trauma reactions that develop in helpers from repeated exposure to clients' trauma stories are called:",
+     "o": [
+      "Countertransference",
+      "Vicarious trauma",
+      "Complex trauma"
+     ],
+     "a": 1,
+     "why": "Vicarious (secondary) trauma affects helping professionals."
+    },
+    {
+     "lvl": "application",
+     "q": "Which practice BEST reflects trauma-informed care at intake?",
+     "o": [
+      "Seating the client facing the door with staff behind her",
+      "Requiring a full trauma history at the first meeting",
+      "Explaining the process, offering choices and letting the client decide what to share"
+     ],
+     "a": 2,
+     "why": "Transparency, choice and control are core TIC principles."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client begins breathing fast and stares blankly while describing an assault. What should the social worker do FIRST?",
+     "o": [
+      "Ask for more details about the assault",
+      "Help the client ground herself in the present, using breathing and her senses",
+      "End the session immediately and leave"
+     ],
+     "a": 1,
+     "why": "Signs of dissociation or panic call for grounding and safety before continuing."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-4",
+   "title": "Limit and boundary setting techniques",
+   "body": "\n## Why limits matter\nClear limits and boundaries protect clients and workers, create predictability and safety, and model healthy relationships. They are especially important with clients who have experienced chaos or who test limits (for example, adolescents, clients with some personality traits, or clients in crisis).\n\n## Principles\n- Set limits **early and clearly** (in the contract: session length, contact hours, lateness policy, behavior rules in groups).\n- Be **consistent**: apply the same rules every time.\n- State limits **calmly and respectfully**, without anger or shaming.\n- **Explain the reason** for the limit.\n- Focus on **behavior**, not the person.\n- Offer **choices** within the limit when possible (\"You can talk about your anger here, and you cannot throw things. Do you want to take a short break or keep talking?\").\n- State **consequences** and follow through.\n- Use **empathy**: acknowledge the feeling behind the behavior.\n\n## Common situations\n- Client calls the worker's personal phone or late at night: restate contact hours and crisis options (988, crisis line).\n- Client becomes verbally aggressive: set a limit on behavior, offer a break, follow agency safety policy.\n- Client gives gifts, asks for friendship on social media: explain the professional relationship (IB-1).\n- In groups: ground rules made with members (confidentiality, respect, one person speaks at a time).\n\n## Safety\nIf a client becomes threatening, the priority is safety: keep a path to the door, use de-escalation (calm voice, space, validation), get help, and follow agency protocols.\n\n## How this looks in practice\nA teen keeps using his phone during sessions. The social worker says, \"I notice it's hard to put the phone away. We agreed phones go in the basket so we can focus. Would you like to put it there now, or take two minutes to finish your text first?\"\n\n## Exam habits\n- Limits are **clear, consistent, calm**, with explanation.\n- Focus on behavior and offer choices.\n- With aggression, **safety first**.\n\n## Reflect\nWhat limits did you have to set in your past work? Which were hardest to keep?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which is a key principle of effective limit setting?",
+     "o": [
+      "Changing the rules often to keep clients alert",
+      "Applying limits consistently and calmly",
+      "Applying limits only when the worker is upset"
+     ],
+     "a": 1,
+     "why": "Consistency and calm make limits predictable and effective."
+    },
+    {
+     "lvl": "application",
+     "q": "A client repeatedly texts the social worker late at night. What should the social worker do?",
+     "o": [
+      "Answer every message to show she cares",
+      "Restate contact hours and give crisis resources for after-hours needs",
+      "Block the client's number without explanation"
+     ],
+     "a": 1,
+     "why": "Clear limits with alternatives for emergencies protect the relationship and the client."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "During a group session, a member starts shouting insults at another member. What should the group leader do FIRST?",
+     "o": [
+      "Remove both members from the group permanently",
+      "Let the members work it out themselves",
+      "Calmly stop the behavior, restate the group rules and ensure everyone's safety"
+     ],
+     "a": 2,
+     "why": "The leader intervenes promptly and calmly to protect safety and the group's norms."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-5",
+   "title": "Case management techniques",
+   "body": "\n## What case management is\nCase management coordinates services for clients with multiple needs, so care is accessible, efficient and connected. It is a major role for Bachelors social workers (in child welfare, aging, health, mental health, homelessness, HIV, disability services).\n\n## Core functions\n1. **Intake and engagement**\n2. **Assessment** of needs and strengths\n3. **Service planning** with the client\n4. **Linking** (brokering) to services\n5. **Coordination** among providers\n6. **Monitoring** progress and service delivery\n7. **Advocacy** when services are not provided\n8. **Reassessment and closure**\n\n## Case recording and documentation\n- Document **promptly**, accurately and objectively.\n- Separate **facts** (what you observed or were told, with sources) from **professional judgments** (labeled as such).\n- Use the client's exact words in quotes when important.\n- Include dates, contacts, services, plans and follow-up.\n- Common formats: **SOAP** (Subjective, Objective, Assessment, Plan), **DAP** (Data, Assessment, Plan), **BIRP** (Behavior, Intervention, Response, Plan).\n- Write as if the client, a judge or an auditor will read it (they might).\n- Avoid jargon, labels and opinions without evidence.\n\n## Case presentation\nPresenting a case to a supervisor, team or court:\n- Brief identifying information (with confidentiality).\n- Reason for referral, presenting problem.\n- Relevant history and assessment, including strengths.\n- Current services and progress.\n- Questions or recommendations.\nBe concise, organized and objective.\n\n## Caseload management\nPrioritize by risk and deadlines; use a calendar and tickler system; communicate with supervisors about workload.\n\n## How this looks in practice\nA case manager for an older man with diabetes coordinates his home health nurse, Meals on Wheels, and Medicaid renewal. She calls monthly, records each contact in SOAP format, and presents his case at the monthly team meeting.\n\n## Exam habits\n- Know the functions, especially **linking, coordinating and monitoring**.\n- Documentation: **objective, timely, facts separated from judgments**.\n- SOAP = Subjective, Objective, Assessment, Plan.\n\n## Reflect\nWhich documentation format did you use in Argentina? Practice writing a SOAP note in English.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In SOAP notes, the \"O\" stands for:",
+     "o": [
+      "Outcome",
+      "Opinion",
+      "Objective"
+     ],
+     "a": 2,
+     "why": "SOAP = Subjective, Objective, Assessment, Plan."
+    },
+    {
+     "lvl": "application",
+     "q": "Which note is written BEST?",
+     "o": [
+      "\"Client arrived 30 minutes late, said 'I don't want to be here,' and declined to complete the form.\"",
+      "\"Client is obviously depressed.\"",
+      "\"Client was lazy and uncooperative.\""
+     ],
+     "a": 0,
+     "why": "Objective, behavioral descriptions with the client's words are best practice."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A case manager learns that the home health agency has not visited her client for three weeks despite a referral. What should she do FIRST?",
+     "o": [
+      "Wait until the next monthly review",
+      "Contact the home health agency to find out what happened and arrange services",
+      "Close the referral"
+     ],
+     "a": 1,
+     "why": "Monitoring and coordination mean following up promptly when services are not delivered."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-6",
+   "title": "Approaches to and methods of advocacy",
+   "body": "\n## Advocacy in social work\nAdvocacy means speaking or acting on behalf of clients, or helping clients speak for themselves, to obtain services, rights and resources, or to change policies. It is an ethical responsibility (social justice).\n\n## Levels\n- **Case (client) advocacy:** for an individual or family (for example, appealing a denied benefit).\n- **Cause (class) advocacy:** for a group of people with the same problem (for example, changing a policy that affects all tenants in a building, or legislative advocacy).\n- **Self-advocacy:** teaching and supporting clients to advocate for themselves (empowerment).\n\n## Steps in case advocacy\n1. Clarify the problem and the client's goal; get the client's **consent and involvement**.\n2. Gather facts and documentation; learn the rules, rights and appeal processes.\n3. Start with the **least adversarial** approach: ask, explain, negotiate with the staff person.\n4. If needed, go up the chain: supervisor, formal grievance, **appeal** or fair hearing.\n5. Use outside resources if necessary: legal aid, ombudsman, elected officials, media (with consent and as a last resort).\n6. Document everything.\n\n## Methods of cause advocacy\nCoalition building, testimony at hearings, letter writing, meeting legislators, public education, media campaigns, research and data, lobbying (within agency rules), voter registration.\n\n## Ethical points\n- Advocate for **what the client wants**, not what the worker thinks is best.\n- Consider risks to the client (retaliation, loss of privacy).\n- Be honest and accurate.\n\n## How this looks in practice\nA client's Medicaid was denied because of a missing document. The social worker helps her request the agency's reasons in writing, gather the document, and file an appeal before the deadline, and teaches her how to request a fair hearing if needed.\n\n## Exam habits\n- Begin with the **least adversarial** approach.\n- Case advocacy = one client; cause advocacy = a group.\n- Involve the client and get consent.\n\n## Reflect\nWhat advocacy did you do in Argentina? How might the US system (appeals, fair hearings) be different?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Advocacy to change a policy that affects many clients with the same problem is called:",
+     "o": [
+      "Cause (class) advocacy",
+      "Case advocacy",
+      "Self-advocacy"
+     ],
+     "a": 0,
+     "why": "Cause advocacy addresses issues affecting a group or class of people."
+    },
+    {
+     "lvl": "application",
+     "q": "A client's SNAP benefits were cut without explanation. What should the social worker do FIRST?",
+     "o": [
+      "Help the client find out the reason from the agency and the appeal process",
+      "Contact the media",
+      "File a lawsuit"
+     ],
+     "a": 0,
+     "why": "Start with the least adversarial step: get information and use the normal process."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker wants to advocate for a client with the landlord, but the client fears being evicted in retaliation. What is the BEST course of action?",
+     "o": [
+      "Report the landlord without telling the client",
+      "Discuss the risks and options with the client and respect the client's decision",
+      "Advocate anyway because it is the right thing to do"
+     ],
+     "a": 1,
+     "why": "Advocacy requires the client's consent and consideration of risks."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-7",
+   "title": "Evidence-based practices: CBT, DBT, mindfulness, MI and EMDR",
+   "body": "\n## Evidence-based practice\nEBP combines the best available **research**, the practitioner's **expertise** and the client's **values and preferences**. Bachelors social workers should recognize common evidence-based approaches, use basic techniques within their training, and refer for specialized therapy.\n\n## Cognitive behavioral therapy (CBT)\n- Thoughts, feelings and behaviors influence each other.\n- Identify **automatic thoughts** and **cognitive distortions** (all-or-nothing thinking, catastrophizing, overgeneralization, mind reading, personalization).\n- **Cognitive restructuring:** challenging and replacing unhelpful thoughts.\n- Behavioral techniques: activity scheduling, exposure, homework.\n- Structured, short-term, goal-directed. Effective for depression, anxiety and many other problems.\n\n## Dialectical behavior therapy (DBT)\n- Developed by Marsha Linehan for chronic suicidality and **borderline personality disorder**.\n- Balances **acceptance and change** (the \"dialectic\").\n- Four skill modules: **mindfulness, distress tolerance, emotion regulation, interpersonal effectiveness**.\n- Individual therapy, skills group, phone coaching, therapist consultation team.\n\n## Mindfulness-based stress reduction (MBSR)\n- Jon Kabat-Zinn; 8-week program.\n- Paying attention to the present moment, **nonjudgmentally**. Body scan, mindful breathing, gentle yoga.\n- Helps stress, chronic pain, anxiety. MBCT (mindfulness-based cognitive therapy) prevents depression relapse.\n\n## Motivational interviewing (MI)\n- Miller and Rollnick; for ambivalence about change (substance use, health behaviors).\n- Spirit: **partnership, acceptance, compassion, evocation**.\n- Skills: **OARS** (Open questions, Affirmations, Reflective listening, Summaries).\n- Elicit **change talk**; **roll with resistance** (avoid arguing); develop discrepancy between goals and behavior; support self-efficacy.\n\n## EMDR (Eye Movement Desensitization and Reprocessing)\n- Francine Shapiro; for **PTSD** and trauma.\n- Client recalls traumatic memories while doing **bilateral stimulation** (eye movements, taps, tones).\n- Provided by specially trained clinicians.\n\n## How this looks in practice\nA client says, \"I failed one test, so I'm a total failure.\" The social worker recognizes all-or-nothing thinking and asks, \"What would you tell a friend who failed one test?\"\n\n## Exam habits\n- Match: CBT = thoughts; DBT = borderline, four skills; MI = ambivalence; EMDR = trauma; MBSR = stress.\n- OARS = MI skills.\n\n## Reflect\nWhich of these approaches were taught in your program in Argentina? Which are new to you?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which approach was developed for chronic suicidality and borderline personality disorder and teaches distress tolerance and emotion regulation?",
+     "o": [
+      "MI",
+      "DBT",
+      "EMDR"
+     ],
+     "a": 1,
+     "why": "DBT was developed by Marsha Linehan for these problems."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says, \"If I go to the party, everyone will think I'm stupid.\" A CBT-informed response would focus on:",
+     "o": [
+      "Examining the evidence for and against that thought",
+      "Avoiding the party",
+      "The client's childhood memories"
+     ],
+     "a": 0,
+     "why": "CBT identifies and examines automatic thoughts (here, mind reading)."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client who drinks heavily says, \"My wife wants me to quit, but I don't think I have a problem.\" Which response BEST reflects motivational interviewing?",
+     "o": [
+      "\"You're not sure drinking is a problem, and you've noticed it worries your wife. What concerns does she have?\"",
+      "\"If you keep drinking, your wife will leave you.\"",
+      "\"You clearly have a problem and need treatment.\""
+     ],
+     "a": 0,
+     "why": "MI uses reflective listening and evokes the client's own reasons, rather than confronting or warning."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-8",
+   "title": "Engaging and motivating voluntary and involuntary clients",
+   "body": "\n## Voluntary vs. involuntary\n- **Voluntary** clients seek help themselves.\n- **Involuntary (mandated)** clients are required to attend (court order, CPS, probation, school or employer). **Non-voluntary** clients feel pressured by others (a spouse's ultimatum).\nInvoluntary clients often feel angry, ashamed, fearful or powerless. \"Resistance\" is a normal response to losing control.\n\n## Engaging involuntary clients\n- **Be honest and clear** about the worker's role, the mandate, what is required, what is negotiable, and what will be reported (limits of confidentiality).\n- **Acknowledge feelings:** \"It sounds like you're angry about having to be here. That makes sense.\"\n- **Find common ground:** the client's own goals (\"You want CPS out of your life; I want that too, when the kids are safe. Let's work on that together\").\n- **Offer choices** wherever possible (times, order of tasks, methods).\n- **Avoid power struggles**; do not argue (MI: roll with resistance).\n- Focus on **strengths**.\n- **Socialize** the client into the process: explain what services involve.\n- Be consistent and reliable.\n\n## Motivating all clients\n- Explore what the client wants and values.\n- Use MI techniques (IIIB-7) and stages of change (IIB-7).\n- Set small, achievable goals; recognize progress.\n- Address barriers (practical, emotional).\n- Build hope and self-efficacy.\n\n## How this looks in practice\nA father ordered to attend a batterer intervention program says, \"This is a waste of time.\" The social worker acknowledges his frustration, explains what is required and what is his choice, and asks what he wants for his relationship with his children.\n\n## Exam habits\n- Be **transparent** about the mandate and reporting.\n- Acknowledge feelings; find **common ground**.\n- Avoid arguing; offer choices.\n\n## Reflect\nHow would you respond to \"I'm only here because the judge made me\"?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A client required by a court to attend services is called:",
+     "o": [
+      "Involuntary (mandated)",
+      "Self-referred",
+      "Voluntary"
+     ],
+     "a": 0,
+     "why": "Mandated clients are required by an authority."
+    },
+    {
+     "lvl": "application",
+     "q": "A mandated client asks, \"Will you tell my probation officer everything I say?\" What should the social worker do?",
+     "o": [
+      "Promise complete confidentiality",
+      "Explain honestly what will and will not be reported",
+      "Avoid answering"
+     ],
+     "a": 1,
+     "why": "Transparency about reporting is essential with involuntary clients."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A parent required by CPS to attend parenting services says, \"I don't need anyone telling me how to raise my kids.\" What is the BEST response?",
+     "o": [
+      "\"Everyone needs parenting classes.\"",
+      "\"If you don't cooperate, you'll lose your kids.\"",
+      "\"It's hard to have someone tell you what to do. What do you want for your family?\""
+     ],
+     "a": 2,
+     "why": "Acknowledging feelings and exploring the parent's own goals builds engagement."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-9",
+   "title": "Contracting and goal-setting techniques",
+   "body": "\n## The contract\nA **contract** (service agreement) is an explicit agreement between the client and the social worker about goals, tasks, roles, time frames, and how progress will be measured. It can be written or verbal; written contracts make expectations clear. It is negotiated, not imposed, and can be revised.\n\n## Contents\n- Problems or needs to address (prioritized).\n- **Goals** and **measurable objectives**.\n- **Tasks** for the client and the worker.\n- Time frames, frequency and length of sessions.\n- Roles and responsibilities.\n- How progress will be evaluated.\n- Rules (confidentiality, cancellations, contact).\n\n## Goal-setting techniques\n- **Partializing:** breaking a big problem into smaller, manageable parts (\"Getting your life together\" becomes \"Find housing,\" then \"Get a job,\" then \"Reconnect with family\").\n- **Prioritizing:** what to work on first (safety, urgency, client's choice, likelihood of early success).\n- **Measurable objectives:** **SMART** (Specific, Measurable, Achievable, Relevant, Time-bound).\n- **Positive phrasing:** state what the client will do, not what they will stop (\"will use calming strategies\" rather than \"will not yell\").\n- **Client's words** whenever possible.\n- **Scaling** to measure progress (0 to 10).\n- **Goal Attainment Scaling** (GAS): rating outcomes from much less than expected to much more than expected.\n\n## How this looks in practice\nA client wants to \"be a better father.\" Together they define objectives: \"Read a bedtime story to his son three nights a week for the next month,\" and \"Attend all 8 parenting group sessions.\"\n\n## Exam habits\n- Contracts are **mutual** and revisable.\n- **Partialize** large problems.\n- Objectives must be **measurable**.\n\n## Reflect\nWrite a contract for your own exam study plan: goal, objectives, tasks, time frames.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Breaking a large goal into smaller, manageable parts is called:",
+     "o": [
+      "Sublimation",
+      "Partializing",
+      "Reframing"
+     ],
+     "a": 1,
+     "why": "Partializing makes goals manageable."
+    },
+    {
+     "lvl": "application",
+     "q": "Which objective is written BEST?",
+     "o": [
+      "\"Client will stop being angry.\"",
+      "\"Client will use a breathing technique when angry, at least 4 times per week, for the next month, as recorded in her log.\"",
+      "\"Client will improve her mood.\""
+     ],
+     "a": 1,
+     "why": "It is positive, specific, measurable and time-bound."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client with many problems feels overwhelmed and says she doesn't know where to start. What should the social worker do FIRST?",
+     "o": [
+      "Choose all the goals for her",
+      "Postpone the contract until she feels better",
+      "Help her list concerns, partialize them, and choose one to start with, checking for urgent safety needs"
+     ],
+     "a": 2,
+     "why": "Partializing and prioritizing together reduces overwhelm while safety needs are addressed first."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-10",
+   "title": "Practice with clients experiencing loss, separation and grief",
+   "body": "\n## Many kinds of loss\nGrief responds not only to death but also to divorce, migration, loss of health, a job, a home, a pregnancy, a pet, a relationship, or a child's removal into foster care. **Ambiguous loss** (Pauline Boss) is loss without clarity or closure: a person physically present but psychologically absent (dementia), or psychologically present but physically absent (missing person, deportation).\n\n## Grief models\n- **Kübler-Ross:** denial, anger, bargaining, depression, acceptance (not linear).\n- **Worden's four tasks of mourning:** accept the reality of the loss; process the pain of grief; adjust to a world without the deceased; find an enduring connection with the deceased while moving forward.\n- **Dual process model** (Stroebe and Schut): people move back and forth between loss-oriented coping (grieving) and restoration-oriented coping (new roles, tasks).\n- **Continuing bonds:** maintaining a connection with the deceased is normal and healthy.\n\n## Types of grief\n- **Normal (uncomplicated) grief:** sadness, crying, sleep and appetite changes, longing, guilt, anger; it gradually lessens over time.\n- **Anticipatory grief:** before an expected loss.\n- **Disenfranchised grief:** grief not socially recognized (loss of an ex-partner, a pet, a pregnancy, a death from overdose or suicide, an LGBTQ+ partner not recognized by family).\n- **Prolonged grief disorder** (DSM-5-TR): intense yearning or preoccupation lasting at least 12 months after a death (6 months for children), with significant impairment.\n\n## Children and grief\nUnderstanding depends on development: young children may think death is reversible; they may grieve in bursts and through play. Use honest, simple language (\"died,\" not \"went to sleep\"). Keep routines; include them in rituals as appropriate.\n\n## Interventions\n- Listen, normalize, validate; avoid clichés (\"Everything happens for a reason\").\n- Respect cultural and religious rituals.\n- Support practical needs.\n- Grief support groups; referral for complicated grief.\n- Assess suicide risk, especially after the death of a spouse or by suicide.\n\n## Exam habits\n- Grief is not linear.\n- Recognize disenfranchised and ambiguous loss.\n- Use honest language with children.\n\n## Reflect\nMigration involves many losses. What losses did you experience when moving to the US, and how did you cope?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Grief that is not openly acknowledged or socially supported, such as after the death of an ex-partner, is called:",
+     "o": [
+      "Normal grief",
+      "Disenfranchised grief",
+      "Anticipatory grief"
+     ],
+     "a": 1,
+     "why": "Disenfranchised grief lacks social recognition."
+    },
+    {
+     "lvl": "application",
+     "q": "A 5-year-old's grandfather died. Which explanation is MOST appropriate?",
+     "o": [
+      "\"Grandpa died. His body stopped working and he can't come back.\"",
+      "\"Grandpa went on a long trip.\"",
+      "\"Grandpa went to sleep forever.\""
+     ],
+     "a": 0,
+     "why": "Honest, concrete language prevents confusion and fear."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A woman whose husband has advanced dementia says she feels like she has already lost him but feels guilty grieving while he is alive. How should the social worker understand and respond?",
+     "o": [
+      "Recognize this as ambiguous loss and anticipatory grief, validate her feelings and connect her with caregiver support",
+      "Tell her it is too early to grieve",
+      "Refer her for a psychiatric evaluation"
+     ],
+     "a": 0,
+     "why": "Ambiguous and anticipatory grief are normal for caregivers; validation and support are appropriate."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-11",
+   "title": "Emotional regulation techniques",
+   "body": "\n## What emotional regulation is\n**Emotional regulation** is the ability to notice, understand and manage emotions so that they do not overwhelm a person or lead to harmful actions. Difficulties with regulation are common after trauma, with ADHD, some mood and personality conditions, and in children whose caregivers could not help them learn these skills.\n\n## Techniques to teach\n- **Naming emotions** (\"name it to tame it\"): using a feelings chart or wheel to identify and label feelings.\n- **Noticing body signals**: where the client feels anger, fear, sadness (tight chest, hot face).\n- **Breathing techniques**: slow diaphragmatic breathing, box breathing (4-4-4-4).\n- **Grounding**: 5-4-3-2-1 (five things you see, four you hear, three you can touch, two you smell, one you taste), holding ice, feeling feet on the floor.\n- **Progressive muscle relaxation**: tensing and relaxing muscle groups.\n- **Time-out or taking a break**: leaving the situation to calm down, with a plan to return.\n- **Cognitive reappraisal**: rethinking the situation (CBT).\n- **DBT skills**: **TIPP** (Temperature, Intense exercise, Paced breathing, Paired muscle relaxation) for intense distress; **opposite action**; **check the facts**; **PLEASE** (taking care of the body: treat PhysicaL illness, balanced Eating, avoid mood-Altering substances, balanced Sleep, Exercise).\n- **Self-soothing** with the senses.\n- **Mindfulness**: observing emotions without judging them.\n- **Co-regulation** with children: a calm adult helps the child calm down before teaching skills.\n\n## Teaching approach\nTeach skills when the client is **calm**, practice them in session (role play), assign practice, and review what worked. Tailor to age, culture and ability.\n\n## How this looks in practice\nA 10-year-old has frequent meltdowns at school. The social worker teaches him to notice \"warning signs\" in his body, uses a feelings thermometer, and practices \"balloon breathing.\" His teacher gives him a calm-down corner.\n\n## Exam habits\n- Teach skills when calm; practice them.\n- With children: **co-regulation** first.\n- Know grounding and breathing techniques.\n\n## Reflect\nWhich regulation techniques do you use when studying feels overwhelming?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The 5-4-3-2-1 technique, using the five senses to focus on the present, is an example of:",
+     "o": [
+      "Grounding",
+      "Confrontation",
+      "Reframing"
+     ],
+     "a": 0,
+     "why": "It is a grounding technique."
+    },
+    {
+     "lvl": "application",
+     "q": "When is the BEST time to teach a client a new emotional regulation skill?",
+     "o": [
+      "During an intense emotional outburst",
+      "Only after the client has had a crisis",
+      "When the client is calm, with practice in session"
+     ],
+     "a": 2,
+     "why": "Skills are learned best when the client is calm and can practice."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A 6-year-old is screaming and kicking during a session. What should the social worker do FIRST?",
+     "o": [
+      "Stay calm, ensure safety and help the child calm down (co-regulation) before teaching skills",
+      "Explain the breathing technique in detail",
+      "End the session and send the child home"
+     ],
+     "a": 0,
+     "why": "A dysregulated child needs a calm adult and safety first; teaching comes later."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-12",
+   "title": "Crisis intervention and treatment approaches",
+   "body": "\n## What a crisis is\nA **crisis** occurs when a person faces an event that overwhelms their usual coping. Crises are **time-limited** (often resolving within about 4 to 6 weeks), and can be a turning point for growth or decline. Types: **developmental** (life transitions), **situational** (accident, job loss, assault, disaster), **existential**.\n\n## Principles\n- **Immediate** response; **brief** and focused on the present.\n- **Safety first**: assess risk of harm to self or others and medical needs.\n- **Active and directive** role for the worker (more than usual), while involving the client.\n- Goal: restore the client to at least **pre-crisis functioning**.\n- Focus on **strengths and supports**.\n\n## Roberts' Seven-Stage Crisis Intervention Model\n1. Conduct a thorough **assessment** (including lethality and safety).\n2. Make psychological contact and establish **rapport**.\n3. Identify the **major problems**, including what triggered the crisis.\n4. Deal with **feelings and emotions** (active listening, validation).\n5. Generate and explore **alternatives** (coping strategies, supports).\n6. Develop and implement an **action plan**.\n7. **Follow up**.\n\n## Other models\n- **Psychological First Aid** (after disasters): safety and comfort, stabilization, information gathering, practical assistance, connection with social supports, information on coping, linkage to services. Do no harm: do not force people to talk about the event.\n- **Mobile crisis teams**, crisis stabilization units, 988 Lifeline.\n\n## Common crisis responses\nShock, confusion, anxiety, sleep problems, numbness, guilt, anger. These are normal responses to abnormal events.\n\n## How this looks in practice\nA woman arrives after her house burned down last night. The social worker ensures she and her children have safe shelter tonight, listens to her fear, helps her contact the Red Cross and her insurance, identifies relatives who can help, and schedules a follow-up call in two days.\n\n## Exam habits\n- **Safety and lethality** first.\n- Crisis work is **brief, present-focused and more directive**.\n- Know Roberts' seven stages in order.\n- Follow up.\n\n## Reflect\nWhat crises have you handled? What did you do first?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In Roberts' Seven-Stage Crisis Intervention Model, the first stage is:",
+     "o": [
+      "Developing an action plan",
+      "Conducting a thorough assessment including safety and lethality",
+      "Follow-up"
+     ],
+     "a": 1,
+     "why": "Roberts' model starts with assessment, including lethality."
+    },
+    {
+     "lvl": "application",
+     "q": "Which characteristic BEST describes crisis intervention?",
+     "o": [
+      "Focused on childhood history",
+      "Brief, present-focused and active",
+      "Long-term and insight-oriented"
+     ],
+     "a": 1,
+     "why": "Crisis intervention is short-term and focused on the immediate situation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "After a tornado, a social worker at a shelter meets a man who keeps saying, \"I can't believe it's gone.\" What should she do FIRST?",
+     "o": [
+      "Ensure he is safe, offer comfort and help with immediate practical needs",
+      "Ask him to describe the tornado in detail",
+      "Refer him for long-term therapy"
+     ],
+     "a": 0,
+     "why": "Psychological First Aid starts with safety, comfort and practical needs; forcing detailed retelling can cause harm."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-13",
+   "title": "Stress management techniques",
+   "body": "\n## Stress and its effects\nStress is the body's response to demands. Short-term stress can help performance; **chronic stress** harms physical and mental health (sleep problems, high blood pressure, weakened immunity, anxiety, depression, substance use). The **fight-flight-freeze** response is activated by the sympathetic nervous system.\n\n## Assessing stress\nIdentify stressors (work, money, relationships, health, discrimination, caregiving), how the client responds (body, thoughts, feelings, behavior), current coping, and supports.\n\n## Stress management techniques\n- **Relaxation:** diaphragmatic breathing, progressive muscle relaxation, guided imagery, meditation, yoga.\n- **Mindfulness** (MBSR).\n- **Physical activity**, sleep hygiene, nutrition, limiting caffeine and alcohol.\n- **Time management:** prioritizing, breaking tasks into steps, saying no, scheduling breaks.\n- **Problem solving** for changeable stressors.\n- **Cognitive restructuring:** changing stressful thoughts (\"I must be perfect\").\n- **Social support:** talking with friends, support groups.\n- **Leisure and pleasant activities.**\n- **Assertiveness** (IIIB-27) to reduce interpersonal stress.\n- **Biofeedback** (with specialized providers).\n\n## Self-care for social workers\nSocial work is stressful. Workers should monitor their own stress and burnout, use supervision, set boundaries, take breaks, and maintain a life outside work. Self-care is part of ethical practice.\n\n## How this looks in practice\nA caregiver for her mother with Alzheimer's has headaches and cannot sleep. The social worker helps her identify stressors, arranges respite care, teaches a breathing exercise, and connects her with a caregiver support group.\n\n## Exam habits\n- Combine **practical changes** (respite, time management) with **relaxation skills**.\n- Social workers' own self-care is an ethical responsibility.\n\n## Reflect\nWhat is your stress plan for exam day? Write it down.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Tensing and then relaxing groups of muscles in sequence is called:",
+     "o": [
+      "Biofeedback",
+      "Guided imagery",
+      "Progressive muscle relaxation"
+     ],
+     "a": 2,
+     "why": "Progressive muscle relaxation alternates tension and release."
+    },
+    {
+     "lvl": "application",
+     "q": "A student is overwhelmed by assignments, work and family duties. Which stress management technique addresses the source of the stress MOST directly?",
+     "o": [
+      "Time management and prioritizing tasks",
+      "Watching TV",
+      "Guided imagery"
+     ],
+     "a": 0,
+     "why": "Time management works on the stressor itself."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker notices she is exhausted, irritable with clients and dreading work. What should she do FIRST?",
+     "o": [
+      "Recognize signs of burnout and discuss them with her supervisor",
+      "Keep working harder to catch up",
+      "Quit her job immediately"
+     ],
+     "a": 0,
+     "why": "Recognizing burnout and using supervision is the professional first step."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-14",
+   "title": "Discharge, aftercare, wrap-around services and follow-up",
+   "body": "\n## Discharge planning\n**Discharge planning** prepares a client to leave a hospital, residential program, shelter, jail or other setting safely. It begins **at admission** (or as early as possible), not on the day of discharge.\n\nSteps:\n- Assess needs after discharge: housing, medical care, medications, equipment, home health, caregiving, transportation, finances, benefits, safety.\n- Involve the client and family (with consent) in decisions.\n- Arrange services and appointments before discharge.\n- Ensure medications and prescriptions are available.\n- Coordinate with community providers.\n- Give written instructions in plain language and the client's language.\n- Respect the client's right to choose, including risky choices if the client has capacity.\n\n## Aftercare\nServices that continue after a program ends to maintain gains and prevent relapse: outpatient therapy, support groups, recovery coaching, sober living, case management, medication management.\n\n## Wrap-around services\nA **team-based, family-driven, individualized** planning process for children and youth with complex needs (often serious emotional disturbance) and their families. Principles: family voice and choice, team-based, natural supports, collaboration, community-based, culturally competent, individualized, strengths-based, persistence, outcome-based. The goal is to keep children at home and in their communities.\n\n## Follow-up\nContact after discharge or termination (phone calls, visits) to check on progress, prevent readmission and connect to services if needed. Follow-up within 7 days after psychiatric hospitalization is a common quality standard.\n\n## How this looks in practice\nAn older man is being discharged after a hip fracture. From admission, the social worker plans with him and his daughter: home health physical therapy, a walker, a shower chair, Meals on Wheels, and a follow-up call two days after he goes home.\n\n## Exam habits\n- Discharge planning starts **at admission**.\n- Wrap-around = team-based, family-driven, community-based for children.\n- Follow up to prevent readmission.\n\n## Reflect\nWhat happens if discharge planning starts too late? Think of an example from your experience.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When should discharge planning ideally begin?",
+     "o": [
+      "At admission or as early as possible",
+      "After the client leaves",
+      "On the day of discharge"
+     ],
+     "a": 0,
+     "why": "Discharge planning begins at admission."
+    },
+    {
+     "lvl": "application",
+     "q": "A child with serious emotional problems is at risk of residential placement. Which approach would MOST likely keep him at home with a team that includes his family and natural supports?",
+     "o": [
+      "Psychoanalysis",
+      "Inpatient hospitalization",
+      "Wrap-around services"
+     ],
+     "a": 2,
+     "why": "Wrap-around is a team-based, family-driven, community-based approach."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A hospitalized client with capacity insists on going home alone, although the team recommends a nursing facility. What should the social worker do?",
+     "o": [
+      "Respect the client's decision, explain the risks and arrange the safest possible plan with home supports",
+      "Refuse to help with a home discharge",
+      "Arrange the nursing facility anyway"
+     ],
+     "a": 0,
+     "why": "Self-determination applies when the client has capacity; the social worker reduces risk with supports."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-15",
+   "title": "Teaching coping and self-care skills to clients",
+   "body": "\n## Why teach skills\nMany clients have not had the chance to learn coping and self-care skills, or have lost them under stress. Teaching skills builds independence and helps clients keep gains after services end.\n\n## Skills commonly taught\n- **Coping:** problem solving, relaxation and breathing, grounding, positive self-talk, distraction, seeking support.\n- **Self-care:** sleep routines, nutrition, physical activity, medication routines, hygiene, managing health conditions.\n- **Daily living skills:** budgeting, cooking, using transportation, scheduling appointments (common with youth aging out of foster care, people with serious mental illness or intellectual disabilities).\n- **Social skills:** starting conversations, asking for help, assertiveness.\n\n## How to teach (a behavioral skills training sequence)\n1. **Explain** the skill and why it matters (psychoeducation).\n2. **Model** it (show how; role modeling, IIIB-25).\n3. **Practice** with the client (rehearsal, role play, IIIB-28).\n4. **Give feedback** and praise.\n5. **Assign homework** to practice in real life.\n6. **Review** what worked and adjust.\n\n## Tips\n- Break skills into small steps (task analysis).\n- Use visual aids, written reminders and phone apps.\n- Adapt to age, literacy, culture and cognitive level.\n- Build on skills the client already has.\n- Reinforce progress.\n- Involve family or supports when the client agrees.\n\n## How this looks in practice\nA young man leaving foster care has never managed money. The social worker explains budgeting, shows him a simple budget, practices with his real paycheck, and asks him to track spending for a week; they review it together.\n\n## Exam habits\n- Sequence: explain, model, practice, feedback, homework.\n- Small steps; adapt to the client.\n\n## Reflect\nHow did you learn new skills when you moved to Texas (driving, banking, health insurance)? Which steps helped most?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which sequence BEST describes teaching a new skill?",
+     "o": [
+      "Explain, model, practice, give feedback, assign homework",
+      "Assign homework, explain, end",
+      "Model only"
+     ],
+     "a": 0,
+     "why": "Behavioral skills training follows this sequence."
+    },
+    {
+     "lvl": "application",
+     "q": "A client with an intellectual disability is learning to take the bus alone. Which approach is MOST effective?",
+     "o": [
+      "Give her a printed bus schedule and wish her luck",
+      "Tell her the bus is too complicated",
+      "Break the task into steps, ride with her first, then gradually let her do more on her own"
+     ],
+     "a": 2,
+     "why": "Task analysis, modeling and graded practice fit the client's needs."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client learned a breathing technique in session but says it \"doesn't work\" at home. What should the social worker do NEXT?",
+     "o": [
+      "Explore when and how she tried it, practice again and adjust the plan",
+      "Abandon the technique",
+      "Tell her she isn't trying hard enough"
+     ],
+     "a": 0,
+     "why": "Reviewing practice and adjusting is part of skill teaching."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-16",
+   "title": "Techniques and methods for addiction intervention",
+   "body": "\n## Core concepts\n- **Substance use disorder (SUD)** is a chronic, treatable condition; relapse is common and is not failure.\n- Treatment is matched to severity using levels of care (the **ASAM criteria**): early intervention, outpatient, intensive outpatient, partial hospitalization, residential, medically managed inpatient.\n- **Withdrawal** from **alcohol, benzodiazepines and barbiturates** can be life-threatening (seizures, delirium tremens): medical detox is needed. Opioid withdrawal is very uncomfortable but rarely fatal.\n\n## SBIRT\n**Screening, Brief Intervention and Referral to Treatment**: screen everyone (AUDIT, DAST, CAGE), give a brief motivational intervention for risky use, and refer people with SUD to treatment. Used in primary care, ERs, schools.\n\n## Evidence-based methods\n- **Motivational interviewing** (IIIB-7) and **motivational enhancement therapy**.\n- **CBT for relapse prevention**: identify triggers (people, places, things, emotions), high-risk situations, coping plans, cravings management.\n- **Contingency management**: rewards (vouchers) for negative drug tests; strong evidence for stimulants.\n- **Medications for addiction treatment (MAT/MOUD)**: for opioids, **methadone**, **buprenorphine** and **naltrexone**; for alcohol, **naltrexone**, **acamprosate**, **disulfiram**. MAT is evidence-based; it is not \"replacing one drug with another.\"\n- **Family involvement**: CRAFT (Community Reinforcement and Family Training) teaches families to encourage treatment; it is more effective than confrontational \"interventions.\"\n- **Mutual-help groups**: Alcoholics Anonymous, Narcotics Anonymous (12 steps), SMART Recovery; **Al-Anon** and **Alateen** for families.\n- **Harm reduction** (IIIB-19).\n- Integrated treatment for **co-occurring** mental health problems.\n\n## Family dynamics\nEnabling, codependency, family roles (hero, scapegoat, lost child, mascot) are common concepts in exams.\n\n## How this looks in practice\nA client says he drinks a fifth of vodka daily and wants to stop \"tomorrow, cold turkey.\" The social worker explains that stopping suddenly can be dangerous and helps him get a medical detox evaluation, then plans outpatient treatment and AA.\n\n## Exam habits\n- Alcohol or benzodiazepine withdrawal needs **medical supervision**.\n- MAT is evidence-based.\n- Relapse is part of recovery; respond without judgment.\n\n## Reflect\nWhich addiction treatment approaches were used in Argentina? How do they compare with MAT and harm reduction in the US?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Withdrawal from which substance can be life-threatening and requires medical supervision?",
+     "o": [
+      "Alcohol",
+      "Caffeine",
+      "Marijuana"
+     ],
+     "a": 0,
+     "why": "Alcohol withdrawal can cause seizures and delirium tremens."
+    },
+    {
+     "lvl": "application",
+     "q": "A client in recovery from opioid use asks whether taking buprenorphine means she is \"not really clean.\" What should the social worker say?",
+     "o": [
+      "That she should stop the medication to be truly sober",
+      "That only AA counts as recovery",
+      "That medication for opioid use disorder is an evidence-based treatment for recovery"
+     ],
+     "a": 2,
+     "why": "MOUD is evidence-based and supports recovery."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client who has been sober for 8 months tells the social worker he drank last weekend and feels ashamed. What is the BEST response?",
+     "o": [
+      "Report him to his employer",
+      "Respond without judgment, explore what triggered the lapse and update his relapse prevention plan",
+      "Tell him he has to start treatment over from the beginning"
+     ],
+     "a": 1,
+     "why": "A lapse is an opportunity to learn and strengthen the plan."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-17",
+   "title": "Establishing service networks or community resources",
+   "body": "\n## Why networks matter\nNo single agency can meet all of a client's needs. Social workers build and maintain **networks** of services and community resources so clients can be linked quickly and effectively, and to fill gaps.\n\n## Building a resource network\n- **Know the community**: map services (health, housing, food, legal, education, employment, faith, cultural groups).\n- **Build relationships** with staff at other agencies (contact people, how to make referrals, eligibility, waiting lists).\n- Keep an up-to-date **resource directory** (2-1-1 helps).\n- Participate in **coalitions, task forces and interagency councils** (for example, the local homeless Continuum of Care, child abuse prevention councils).\n- Create **memoranda of understanding (MOUs)** or referral agreements between agencies.\n- Include **natural helping networks**: churches, mutual aid groups, extended family, neighbors, promotoras (community health workers), peer supporters.\n\n## Filling gaps\nWhen a needed resource does not exist:\n- Document the unmet need (data from cases).\n- Bring it to the agency and coalitions.\n- Partner to create new services (support groups, volunteer programs, food pantries).\n- Seek funding (grants, donations).\n- Advocate for policy change.\n\n## Maintaining networks\nFollow up on referrals, give feedback to partners, update information, respect partners' limits, and share credit.\n\n## How this looks in practice\nA school social worker notices many families lack winter coats. She partners with a local church, a business and the PTA to set up a coat drive and a permanent clothing closet at the school.\n\n## Exam habits\n- Know the community; maintain contacts and directories.\n- Use **natural supports** too.\n- When a resource is missing, document and work to create it.\n\n## Reflect\nWhich organizations in your Texas community would you include in a resource network for Spanish-speaking families?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A written agreement between two agencies to coordinate referrals and services is called:",
+     "o": [
+      "A subpoena",
+      "A release of information",
+      "A memorandum of understanding (MOU)"
+     ],
+     "a": 2,
+     "why": "MOUs formalize interagency cooperation."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker finds that many clients need legal help with immigration, but no local services exist. What should she do FIRST?",
+     "o": [
+      "Tell clients nothing can be done",
+      "Document the unmet need and bring it to her agency and community partners",
+      "Give clients legal advice herself"
+     ],
+     "a": 1,
+     "why": "Documenting gaps is the first step to creating resources; giving legal advice is outside her competence."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A rural community has few formal services for older adults. Which strategy would BEST build a support network?",
+     "o": [
+      "Wait for state funding",
+      "Refer all older adults to the nearest city",
+      "Engage churches, neighbors and volunteers as natural helpers, alongside the available formal services"
+     ],
+     "a": 2,
+     "why": "Natural helping networks are especially important where formal services are limited."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-18",
+   "title": "Problem-solving models and approaches",
+   "body": "\n## The problem-solving model\nHelen Harris Perlman described social casework as a **problem-solving process** focused on the \"4 Ps\": the **person**, the **problem**, the **place** (agency) and the **process**. Her work emphasized the client's motivation, capacity and opportunity (MCO).\n\n## Steps (taught to clients as a life skill)\n1. **Identify and define** the problem clearly and specifically.\n2. **Gather information** (what, when, who, what has been tried).\n3. **Brainstorm** possible solutions, without judging them at first.\n4. **Evaluate** options (pros, cons, resources, consequences).\n5. **Choose** a solution.\n6. **Plan and implement** (who, what, when).\n7. **Evaluate** results and adjust if needed.\n\n## Related approaches\n- **Task-centered** (IIIB-22): short-term, client-chosen tasks.\n- **Solution-focused brief therapy** (de Shazer and Berg): focuses on solutions and exceptions rather than problems; miracle question, scaling questions.\n- **Problem-solving therapy (PST)**: evidence-based for depression, especially in older adults and primary care.\n- **Crisis intervention** (IIIB-12).\n\n## Teaching problem solving\nProblem-solving skills help clients handle future problems independently. Teach the steps, practice with a real problem, and use worksheets.\n\n## How this looks in practice\nA teenager keeps fighting with her mother about curfew. The social worker guides them through defining the problem, brainstorming options (a later weekend curfew with check-in texts, earning more time by keeping agreements), evaluating them, choosing one and reviewing in two weeks.\n\n## Exam habits\n- Know the steps in order: define, gather information, brainstorm, evaluate, choose, implement, evaluate.\n- Perlman = 4 Ps.\n\n## Reflect\nUse the seven steps on a problem in your own exam preparation.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Perlman's \"4 Ps\" of the problem-solving model are person, problem, place and:",
+     "o": [
+      "Process",
+      "Power",
+      "Policy"
+     ],
+     "a": 0,
+     "why": "The four Ps are person, problem, place and process."
+    },
+    {
+     "lvl": "application",
+     "q": "In a problem-solving session, a family generates as many ideas as possible without judging them. This step is:",
+     "o": [
+      "Evaluation",
+      "Brainstorming",
+      "Implementation"
+     ],
+     "a": 1,
+     "why": "Brainstorming comes before evaluating options."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client and social worker chose a solution two weeks ago, but the problem has not improved. What should they do NEXT?",
+     "o": [
+      "Abandon the problem-solving process",
+      "Assume the client did not try",
+      "Evaluate what happened and choose or adjust another option"
+     ],
+     "a": 2,
+     "why": "Evaluation and adjustment are part of the model."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-19",
+   "title": "Harm reduction techniques",
+   "body": "\n## What harm reduction is\n**Harm reduction** is a set of practical strategies that reduce the negative consequences of risky behaviors (drug use, sex work, unsafe sex) **without requiring abstinence**. It meets people \"where they are,\" respects their dignity and self-determination, and recognizes that any positive change counts.\n\n## Principles\n- Accept that some people will use drugs, and focus on reducing harm.\n- Nonjudgmental, non-coercive services.\n- Client sets goals (which may include moderation or abstinence).\n- Involve people who use drugs in designing services.\n- Address the social conditions (poverty, racism, trauma) that increase harm.\n\n## Examples\n- **Naloxone (Narcan)** distribution and training to reverse opioid overdose.\n- **Syringe services programs** (needle exchange): reduce HIV and hepatitis C.\n- **Fentanyl test strips**.\n- **Never use alone** messages; safer use education.\n- **Medications for opioid use disorder** (methadone, buprenorphine).\n- **Housing First**: housing without requiring sobriety or treatment first; strong evidence for reducing homelessness.\n- Moderation management for alcohol; designated drivers.\n- Condom distribution, PrEP for HIV prevention.\n\n## Social work fit\nHarm reduction is consistent with social work values: dignity, self-determination, starting where the client is, and social justice. It also builds relationships that can later lead to treatment.\n\n## How this looks in practice\nA client who uses heroin is not ready to stop. The social worker gives him naloxone and teaches his roommate to use it, tells him about fentanyl test strips and the local syringe program, and keeps the door open to treatment.\n\n## Exam habits\n- Harm reduction **does not require abstinence**.\n- Housing First = housing without preconditions.\n- Naloxone reverses opioid overdose.\n\n## Reflect\nHow do harm reduction ideas fit with your own values? Is there anything that feels uncomfortable?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which medication reverses an opioid overdose?",
+     "o": [
+      "Naloxone",
+      "Disulfiram",
+      "Lithium"
+     ],
+     "a": 0,
+     "why": "Naloxone (Narcan) reverses opioid overdoses."
+    },
+    {
+     "lvl": "application",
+     "q": "A homeless man with alcohol use disorder refuses treatment but wants housing. Which approach BEST fits harm reduction?",
+     "o": [
+      "Refuse services until he accepts treatment",
+      "Housing First, offering housing without requiring sobriety, with voluntary support services",
+      "Require 90 days of sobriety before housing"
+     ],
+     "a": 1,
+     "why": "Housing First provides housing without preconditions."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client who uses methamphetamine says she is not ready to quit. What is the MOST appropriate harm reduction response?",
+     "o": [
+      "Discuss safer use, health risks and her own goals, and keep offering treatment options",
+      "Report her to the police",
+      "Tell her you cannot work with her until she quits"
+     ],
+     "a": 0,
+     "why": "Harm reduction meets the client where she is and keeps the relationship open."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-20",
+   "title": "Conflict resolution methods",
+   "body": "\n## Conflict is normal\nConflict happens in families, couples, workplaces, groups and communities. Handled well, it can lead to better understanding and solutions. Social workers help people resolve conflict and also manage conflict in teams.\n\n## Conflict styles (Thomas-Kilmann)\n- **Competing** (assertive, uncooperative): win-lose.\n- **Accommodating** (cooperative, unassertive): giving in.\n- **Avoiding**: withdrawing from the conflict.\n- **Compromising**: each side gives up something.\n- **Collaborating**: working together for a solution that meets everyone's needs (**win-win**). Usually best for important, ongoing relationships.\n\n## Methods\n- **Mediation**: a neutral third party helps the parties communicate and reach their own agreement. The mediator does not decide. Common in divorce, custody, neighbor and workplace disputes. **Not appropriate** when there is domestic violence or severe power imbalance.\n- **Negotiation**: parties work out an agreement directly; **interest-based (principled) negotiation** (Fisher and Ury, *Getting to Yes*): separate people from the problem, focus on **interests, not positions**, generate options for mutual gain, use objective criteria.\n- **Arbitration**: a third party hears both sides and **makes a decision**.\n- **Restorative justice**: brings together those harmed and those who caused harm to repair harm (victim-offender dialogues, restorative circles in schools).\n\n## Skills\nActive listening; \"I\" statements; reframing; identifying underlying needs; ground rules; taking turns; staying neutral; focusing on the future.\n\n## How this looks in practice\nTwo siblings argue about caring for their mother. One wants a nursing home; the other wants her at home. The social worker mediates: each describes their concerns (safety, cost, mother's wishes); they agree on in-home care with respite and a review in three months.\n\n## Exam habits\n- Mediator **facilitates**; arbitrator **decides**.\n- Focus on **interests**, not positions.\n- No mediation when there is domestic violence.\n\n## Reflect\nWhat conflict style do you usually use? When does it help or hurt?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A neutral third party who helps people reach their own agreement, without deciding for them, is a:",
+     "o": [
+      "Judge",
+      "Mediator",
+      "Arbitrator"
+     ],
+     "a": 1,
+     "why": "Mediators facilitate; arbitrators decide."
+    },
+    {
+     "lvl": "application",
+     "q": "In a dispute, a landlord insists on eviction and the tenant insists on staying. The social worker asks each about their underlying concerns. This approach focuses on:",
+     "o": [
+      "Punishment",
+      "Interests",
+      "Positions"
+     ],
+     "a": 1,
+     "why": "Interest-based negotiation explores the needs behind positions."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A divorcing couple asks a social worker to mediate their custody dispute. The wife privately reports that her husband has hit her. What should the social worker do?",
+     "o": [
+      "Continue mediation with both present",
+      "Not proceed with joint mediation; assess safety and refer to appropriate resources",
+      "Ask the husband if it is true"
+     ],
+     "a": 1,
+     "why": "Mediation is inappropriate when there is domestic violence and a power imbalance."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-21",
+   "title": "Anger management techniques",
+   "body": "\n## Understanding anger\nAnger is a normal emotion; problems arise when it is frequent, intense, lasts long, or leads to aggression, violence or damaged relationships. Anger often covers other feelings (hurt, fear, shame) and can be linked to trauma, substance use or stress.\n\n## Anger management approach (often CBT-based)\n- **Identify triggers**: situations, people, thoughts.\n- **Recognize early warning signs**: body (heart racing, clenched fists, hot face), thoughts (\"He's disrespecting me\"), behaviors (pacing, raised voice).\n- **Anger log or thermometer**: rate anger 1 to 10 and notice patterns.\n- **Time-out**: leave before anger escalates, with an agreement to come back and talk (not to punish the other person).\n- **Relaxation**: deep breathing, counting, muscle relaxation.\n- **Cognitive restructuring**: change thoughts that fuel anger (\"He did it on purpose\" becomes \"Maybe he didn't see me\").\n- **Problem solving** and **assertive communication**: express needs with \"I\" statements, not aggression.\n- **Address underlying issues**: stress, substance use, trauma.\n\n## Important distinctions\n- Anger management is **not** the same as a **batterer intervention program**. Domestic violence is about **power and control**, not just anger, so anger management alone is not the recommended response for intimate partner violence.\n- Safety: assess risk of violence and follow duty-to-protect rules.\n\n## Children and adolescents\nUse concrete tools: feelings thermometer, \"stop, think, act,\" calm-down plans, rewards for using skills, and involve parents and teachers.\n\n## How this looks in practice\nA man was referred after yelling at his boss. He keeps an anger log, notices his anger rises when he feels criticized, practices a time-out and breathing, and role-plays asking for clarification instead of yelling.\n\n## Exam habits\n- Identify triggers and warning signs **early**.\n- Time-out is for calming down, then returning.\n- DV is about power and control; anger management alone is not enough.\n\n## Reflect\nWhat are your own early warning signs of anger?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which is an early physical warning sign of anger?",
+     "o": [
+      "Clenched fists and a racing heart",
+      "Feeling hungry",
+      "Yawning"
+     ],
+     "a": 0,
+     "why": "Body signals often appear before anger escalates."
+    },
+    {
+     "lvl": "application",
+     "q": "A teenager agrees that when he feels his anger rising to 7 out of 10, he will go to his room for 15 minutes and then return to talk with his mother. This technique is:",
+     "o": [
+      "Punishment",
+      "Avoidance",
+      "A time-out"
+     ],
+     "a": 2,
+     "why": "A planned time-out with a return to discussion is an anger management technique."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A judge refers a man to an anger management group after he repeatedly hit his partner. What is the MOST appropriate concern for the social worker?",
+     "o": [
+      "The partner should attend the anger group too",
+      "Domestic violence involves power and control, so a batterer intervention program and safety planning for the partner are more appropriate",
+      "Anger management is enough because he hit her when angry"
+     ],
+     "a": 1,
+     "why": "IPV is about power and control; specialized programs and victim safety are needed."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-22",
+   "title": "Task-centered approaches",
+   "body": "\n## The task-centered model\nDeveloped by **William Reid and Laura Epstein** (1970s), the task-centered model is a **short-term**, **structured** approach in which the client and social worker agree on specific problems and the **tasks** needed to solve them.\n\n## Key features\n- **Brief and time-limited**: usually **6 to 12 sessions** over about 3 to 4 months.\n- **Client-defined problems**: up to about three target problems, in the client's words.\n- **Tasks**: specific actions the client (and worker) agree to do between sessions.\n- **Contract**: written agreement on problems, goals, tasks and time limits.\n- **Empirically based**: progress is reviewed every session.\n- Focus on the **present**, not the past.\n\n## Phases\n1. **Initial phase**: explore and identify target problems; prioritize; contract.\n2. **Middle phase**: plan tasks, anticipate obstacles, rehearse, carry out tasks, review progress each session; adjust tasks.\n3. **Termination**: review progress, plan for continuing on their own.\n\n## Why it works\nClear focus, client ownership, time limits that create motivation, and frequent success experiences. It fits well with case management and diverse clients.\n\n## How this looks in practice\nA single mother wants to stop being late with rent. Together they agree on tasks: this week she will list monthly expenses; the worker will find out about emergency rental assistance. Next session they review and plan the next tasks.\n\n## Exam habits\n- Task-centered = **short-term, client-defined problems, specific tasks, time limits**.\n- Reid and Epstein.\n\n## Reflect\nHow is the task-centered model similar to how you are preparing for this exam?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Who developed the task-centered model?",
+     "o": [
+      "Miller and Rollnick",
+      "Freud and Erikson",
+      "Reid and Epstein"
+     ],
+     "a": 2,
+     "why": "William Reid and Laura Epstein developed the model."
+    },
+    {
+     "lvl": "application",
+     "q": "Which feature is MOST characteristic of the task-centered approach?",
+     "o": [
+      "Medication management",
+      "Brief work on client-defined problems with agreed tasks",
+      "Long-term exploration of childhood"
+     ],
+     "a": 1,
+     "why": "The model is brief and focused on client-chosen problems and tasks."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client in task-centered work did not complete her agreed task for the week. What should the social worker do NEXT?",
+     "o": [
+      "Explore the obstacles, adjust the task and plan how to overcome barriers",
+      "Do the task for her",
+      "End services because she is not motivated"
+     ],
+     "a": 0,
+     "why": "Reviewing obstacles and revising tasks is part of the middle phase."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-23",
+   "title": "Psychoeducation methods",
+   "body": "\n## What psychoeducation is\n**Psychoeducation** means giving clients and families information about a condition, a problem or a process (mental illness, substance use, trauma, child development, chronic illness, grief, the legal process) to help them understand it, cope and make informed decisions. It reduces stigma, increases treatment adherence and strengthens families.\n\n## Formats\n- **Individual** sessions.\n- **Family psychoeducation**: evidence-based for **schizophrenia** and bipolar disorder (reduces relapse); teaches about the illness, warning signs, communication, problem solving and reducing **expressed emotion** (criticism, hostility and over-involvement in the family).\n- **Groups**: for example, NAMI's Family-to-Family program, diabetes education, parenting classes, new-parent groups.\n- **Written materials, videos and apps.**\n\n## Good practices\n- Assess what the client already knows and wants to know.\n- Use plain language, short chunks, examples, visual aids.\n- Adapt to culture, language and literacy; use materials in the client's language.\n- Check understanding with **teach-back**.\n- Combine information with skills practice and emotional support.\n- Encourage questions.\n- Keep within your competence: medical questions go to medical providers.\n\n## How this looks in practice\nThe parents of a young man recently diagnosed with schizophrenia feel lost. The social worker explains the illness and its treatment, the warning signs of relapse, and how to communicate calmly, and refers them to a NAMI family program.\n\n## Exam habits\n- Psychoeducation = information + skills + support.\n- Family psychoeducation reduces relapse in schizophrenia.\n- Check understanding with teach-back.\n\n## Reflect\nWhat topic would you most like to give psychoeducation about? How would you explain it in simple English?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Family psychoeducation has strong evidence for reducing relapse in which condition?",
+     "o": [
+      "Seasonal allergies",
+      "Schizophrenia",
+      "Broken bones"
+     ],
+     "a": 1,
+     "why": "Family psychoeducation reduces relapse in schizophrenia."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker explains to a new mother what to expect in her baby's development during the first year. This is an example of:",
+     "o": [
+      "Psychoeducation",
+      "Confrontation",
+      "Mediation"
+     ],
+     "a": 0,
+     "why": "Providing information to help understanding and coping is psychoeducation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A family of a client with bipolar disorder often criticizes and yells at him, and he has relapsed twice. What is the BEST intervention?",
+     "o": [
+      "Tell the family to stop visiting",
+      "Offer family psychoeducation about the illness and communication skills to reduce expressed emotion",
+      "Recommend long-term hospitalization"
+     ],
+     "a": 1,
+     "why": "Reducing expressed emotion through family psychoeducation lowers relapse risk."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-24",
+   "title": "Group work techniques and approaches",
+   "body": "\n## Types of groups\n- **Task groups**: committees, teams, task forces (accomplish a goal).\n- **Psychoeducational groups**: teach information and skills.\n- **Support groups**: members with a shared experience support each other (grief, caregivers).\n- **Therapy groups**: treat emotional or behavioral problems (led by clinical professionals).\n- **Self-help / mutual aid groups**: AA, NA, often peer-led.\n- **Open groups** (members join anytime) vs. **closed groups** (same members from start to end; more cohesion).\n\n## Stages of group development\n- **Tuckman**: **forming** (orientation, polite, dependent on leader), **storming** (conflict, testing the leader), **norming** (rules and cohesion develop), **performing** (working on goals), **adjourning** (ending).\n- **Boston model** (Garland, Jones and Kolodny): preaffiliation, power and control, intimacy, differentiation, separation.\n\n## Yalom's therapeutic factors (some)\n**Universality** (I am not alone), instillation of hope, imparting information, **altruism**, interpersonal learning, **cohesiveness**, catharsis, imitative behavior, corrective recapitulation of the family group, existential factors.\n\n## Leader tasks\n- Planning: purpose, membership (screening), size (often 6 to 10), setting, time.\n- Establish **ground rules** with members (confidentiality, respect, attendance).\n- Build **cohesion**: link members' experiences (\"Maria, it sounds like you and Joe both feel...\").\n- Manage **group process**: notice dynamics, include quiet members, redirect monopolizing members, address conflict, protect members.\n- Model communication; balance content and process.\n- Prepare members for termination.\n\n## Common challenges\n- **Monopolizing member**: acknowledge, then invite others (\"Thanks, Ana. Let's hear from others\").\n- **Silent member**: invite gently without pressure.\n- **Scapegoating**: stop it and explore the group dynamic.\n- Confidentiality: the leader cannot guarantee members will keep it; explain this.\n\n## Exam habits\n- Know Tuckman's stages and what happens in each.\n- Universality is a key therapeutic factor.\n- Leader cannot guarantee confidentiality among members.\n\n## Reflect\nThink of a group you led. Which stage did it struggle with most?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In Tuckman's model, the stage marked by conflict and testing the leader is:",
+     "o": [
+      "Forming",
+      "Performing",
+      "Storming"
+     ],
+     "a": 2,
+     "why": "Storming involves conflict and challenges to the leader."
+    },
+    {
+     "lvl": "application",
+     "q": "A member of a grief group says, \"I thought I was the only one who felt this way.\" This reflects which therapeutic factor?",
+     "o": [
+      "Catharsis",
+      "Altruism",
+      "Universality"
+     ],
+     "a": 2,
+     "why": "Universality is the realization that others share one's experience."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "In the third session of a support group, one member talks most of the time and others look bored. What should the leader do?",
+     "o": [
+      "Let it continue to avoid conflict",
+      "Acknowledge the member's contribution and invite others to share, then address the pattern if it continues",
+      "Remove the member from the group"
+     ],
+     "a": 1,
+     "why": "The leader manages process respectfully to keep the group balanced."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-25",
+   "title": "Role modeling techniques",
+   "body": "\n## Learning by watching\n**Role modeling** is based on **Albert Bandura's social learning theory**: people learn by observing others and the consequences of their behavior. **Modeling** means demonstrating a behavior so the client can learn it.\n\n## Bandura's four processes of observational learning\n1. **Attention**: the learner notices the model.\n2. **Retention**: remembers what was observed.\n3. **Reproduction**: is able to perform the behavior.\n4. **Motivation**: has a reason to do it (reinforcement).\n\n## How social workers use modeling\n- **Social worker as model**: showing respectful communication, calm under stress, problem solving, setting limits, apologizing.\n- **Live modeling**: demonstrating a skill in session (for example, how to ask a landlord for a repair).\n- **Symbolic modeling**: videos or stories.\n- **Peer models**: group members or peer specialists who have succeeded (people in recovery, parents who reunified with children).\n- **Participant modeling**: worker demonstrates, then the client practices with guidance.\n- **Mentoring programs**: Big Brothers Big Sisters, peer support.\n\n## Effective models\nPeople learn more from models who are **similar** to them, competent, warm and rewarded for the behavior.\n\n## In parenting work\nThe worker models calm, positive interactions with the child (praising, redirecting) so the parent can see and copy them. PCIT uses live coaching.\n\n## Exam habits\n- Modeling = Bandura's social learning theory.\n- Models similar to the client are more effective.\n- The worker always models professional behavior.\n\n## Reflect\nWho were your role models in social work? What did you learn by watching them?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Role modeling is based on which theory?",
+     "o": [
+      "Social learning theory (Bandura)",
+      "Attachment theory (Bowlby)",
+      "Psychoanalytic theory (Freud)"
+     ],
+     "a": 0,
+     "why": "Bandura's social learning theory describes learning by observation."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker calmly redirects a toddler during a home visit so the parent can see how to do it. The technique being used is:",
+     "o": [
+      "Modeling",
+      "Confrontation",
+      "Interpretation"
+     ],
+     "a": 0,
+     "why": "Demonstrating behavior for the parent to learn is modeling."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A program wants to help young mothers in recovery stay sober. Which approach would likely be MOST effective as a role model?",
+     "o": [
+      "Reading a pamphlet",
+      "Peer mentors who are mothers in long-term recovery",
+      "A lecture by a doctor"
+     ],
+     "a": 1,
+     "why": "Models who are similar to the learner and successful are most effective."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-26",
+   "title": "Social change and social planning methods",
+   "body": "\n## Working for change at the macro level\nSocial workers have an ethical responsibility to promote **social justice** and **social change**, especially for vulnerable and oppressed groups. This connects with IIIA-9 (community organizing).\n\n## Social planning\nA rational, data-driven process to address social problems:\n1. **Identify the problem** and gather data (needs assessment, census, surveys).\n2. **Set goals** and objectives.\n3. **Develop alternatives** and choose the best one (cost, feasibility, impact).\n4. **Implement** the program or policy.\n5. **Evaluate** outcomes.\nOften done by agencies, government and coalitions. Best when it includes the people affected.\n\n## Social change methods\n- **Policy advocacy**: drafting and supporting legislation, testifying at hearings, contacting legislators.\n- **Coalition building**: uniting organizations around a shared goal.\n- **Community organizing** and **social action**: mobilizing people affected (rallies, petitions, campaigns).\n- **Public education and media**: changing public opinion.\n- **Research**: documenting problems with data.\n- **Electoral and civic engagement**: voter registration, candidate forums (nonpartisan in agencies).\n- **Legal action**: class-action lawsuits (with lawyers).\n\n## Tactics: from collaboration to contest\n- **Collaboration**: working together when there is agreement.\n- **Campaign**: persuasion when there is some disagreement.\n- **Contest**: confrontation (protests, boycotts) when there is strong opposition. Usually start with less confrontational tactics.\n\n## How this looks in practice\nA coalition of agencies documents a lack of affordable child care in the county, presents the data at a county commission meeting, proposes a sliding-scale program, and mobilizes parents to testify.\n\n## Exam habits\n- Social planning = **data and rational steps**.\n- Start with **collaboration**; move to contest only when needed.\n- Involve the people affected.\n\n## Reflect\nWhat social policy issue affects immigrant families in Texas? What methods could change it?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which method relies most on data, rational analysis and expert planning?",
+     "o": [
+      "Mediation",
+      "Social planning",
+      "Social action"
+     ],
+     "a": 1,
+     "why": "Social planning uses a data-driven, rational process."
+    },
+    {
+     "lvl": "application",
+     "q": "A coalition first meets with a city council member to discuss a problem with bus routes before considering protests. This reflects which tactic?",
+     "o": [
+      "Arbitration",
+      "Collaboration",
+      "Contest"
+     ],
+     "a": 1,
+     "why": "Starting with collaborative tactics is typical before escalating."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker wants to change a state law that limits benefits for kinship caregivers. What should she do FIRST?",
+     "o": [
+      "Ignore the law with her clients",
+      "Gather data on how the law affects families and join with others who share the concern",
+      "Organize a protest at the capitol"
+     ],
+     "a": 1,
+     "why": "Documenting the problem and building coalitions is the foundation of policy change."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-27",
+   "title": "Assertiveness training techniques",
+   "body": "\n## What assertiveness is\n**Assertiveness** is expressing one's thoughts, feelings, needs and rights directly, honestly and respectfully, while respecting others. It is different from:\n- **Passive**: not expressing needs, giving in, avoiding conflict.\n- **Aggressive**: expressing needs in a way that violates others' rights (yelling, blaming, threatening).\n- **Passive-aggressive**: indirect hostility (sarcasm, \"forgetting,\" silent treatment).\n\n## Assertive techniques\n- **\"I\" statements**: \"I feel ___ when ___ because ___. I would like ___.\"\n- **DESC script**: **D**escribe the situation, **E**xpress feelings, **S**pecify what you want, state **C**onsequences (positive).\n- **Broken record**: calmly repeating your request.\n- **Fogging**: calmly acknowledging some truth in criticism without becoming defensive.\n- **Saying no** clearly without excessive apology.\n- **Assertive body language**: upright posture, appropriate eye contact, steady voice.\n- **DBT DEAR MAN**: Describe, Express, Assert, Reinforce, stay Mindful, Appear confident, Negotiate.\n\n## Training process\nExplain the difference between styles; identify situations where the client is passive or aggressive; model assertive responses; **role play** and rehearse; give feedback; practice in real life; review.\n\n## Culture\nAssertiveness norms vary. In some cultures, direct requests to elders or authorities may be disrespectful. Help clients choose responses that fit their values and context.\n\n## How this looks in practice\nA woman always agrees to babysit her sister's children, although she is exhausted. They role-play: \"I love the kids, and I can't babysit this weekend. I can help next Saturday.\"\n\n## Exam habits\n- Assertive = direct + respectful.\n- Know \"I\" statements and broken record.\n- Train through role play and feedback; respect culture.\n\n## Reflect\nIn which situations in the US do you find it harder to be assertive in English?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Calmly repeating your request without getting into arguments is called:",
+     "o": [
+      "Broken record",
+      "Fogging",
+      "Reframing"
+     ],
+     "a": 0,
+     "why": "Broken record is a basic assertiveness technique."
+    },
+    {
+     "lvl": "application",
+     "q": "Which statement is assertive?",
+     "o": [
+      "\"Whatever, it doesn't matter.\"",
+      "\"You never listen to me!\"",
+      "\"I feel frustrated when I'm interrupted. I'd like to finish my point.\""
+     ],
+     "a": 2,
+     "why": "It expresses feelings and needs directly and respectfully."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client from a culture where disagreeing with elders is considered disrespectful wants help saying no to her mother-in-law's requests. What is the BEST approach?",
+     "o": [
+      "Tell her she must accept all requests",
+      "Teach her to confront her mother-in-law directly",
+      "Explore her values and practice respectful ways to set limits that fit her culture"
+     ],
+     "a": 2,
+     "why": "Assertiveness training is adapted to the client's cultural context."
+    }
+   ]
+  },
+  {
+   "id": "IIIB-28",
+   "title": "Role play techniques",
+   "body": "\n## What role play is\n**Role play** means acting out a situation so the client can practice new behaviors, prepare for difficult conversations, understand another person's perspective or express feelings, in a safe setting.\n\n## Uses\n- **Behavioral rehearsal**: practicing a skill (job interview, saying no, talking with a doctor, assertive requests).\n- **Role reversal**: the client plays the other person (a parent, a partner) to understand their perspective.\n- **Empty chair** (from Gestalt therapy): the client speaks to an imagined person in an empty chair (often in grief or unfinished business; used with care and training).\n- **Doubling**: the worker stands beside the client and voices feelings the client may not express (from psychodrama).\n- **Group role plays**: in social skills, parenting or anger groups.\n- **Training social workers**: practicing interviews and difficult conversations.\n\n## Steps\n1. **Set up**: explain the purpose, choose the situation, define the roles and setting.\n2. **Warm up**: make the client comfortable; start with easier scenes.\n3. **Act**: the client practices; the worker plays the other person (or models first).\n4. **Stop and debrief**: how did it feel? What worked?\n5. **Feedback** and **repeat** with improvements.\n6. **Plan** to use the skill in real life.\n\n## Cautions\n- Ensure emotional safety; avoid retraumatizing (for example, do not have a client role play confronting an abuser without careful preparation and clinical expertise).\n- Respect the client's choice to stop.\n- Adapt to age and culture.\n\n## How this looks in practice\nA teenager is nervous about telling his father he wants to quit football. The social worker plays the father, the teen practices, they discuss what felt hard, and he tries again with more confidence.\n\n## Exam habits\n- Role play = rehearsal in a safe setting.\n- Always **debrief** after a role play.\n- Role reversal builds empathy for the other person's view.\n\n## Reflect\nPractice a role play of your first meeting with a client in English. Record it and review.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When a client plays the role of another person to understand that person's perspective, the technique is called:",
+     "o": [
+      "Fogging",
+      "Doubling",
+      "Role reversal"
+     ],
+     "a": 2,
+     "why": "Role reversal helps clients see from another's viewpoint."
+    },
+    {
+     "lvl": "application",
+     "q": "A client is anxious about a job interview. Which technique would BEST help her prepare?",
+     "o": [
+      "Interpretation of dreams",
+      "Behavioral rehearsal through role play",
+      "Free association"
+     ],
+     "a": 1,
+     "why": "Practicing the interview through role play builds skill and confidence."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "After a role play in which a client practiced setting limits with her ex-partner, she seems shaken. What should the social worker do NEXT?",
+     "o": [
+      "Immediately repeat the role play",
+      "End the session without discussing it",
+      "Debrief: ask how she is feeling, process the experience and check her emotional safety"
+     ],
+     "a": 2,
+     "why": "Debriefing is an essential step, especially when strong feelings arise."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which approach teaches mindfulness, distress tolerance, emotion regulation and interpersonal effectiveness?",
+   "o": [
+    "Task-centered",
+    "DBT",
+    "EMDR"
+   ],
+   "a": 1,
+   "why": "These are DBT's four skill modules."
+  },
+  {
+   "lvl": "application",
+   "q": "A client says, \"I want to stop using, but I'm not sure I can.\" The social worker responds, \"Part of you wants to stop, and part of you doubts you can.\" This is:",
+   "o": [
+    "Advice giving",
+    "A confrontation",
+    "A reflection of ambivalence (MI)"
+   ],
+   "a": 2,
+   "why": "Reflecting both sides of ambivalence is a core MI skill."
+  },
+  {
+   "lvl": "recall",
+   "q": "In SOAP notes, \"A\" stands for:",
+   "o": [
+    "Action",
+    "Attitude",
+    "Assessment"
+   ],
+   "a": 2,
+   "why": "SOAP = Subjective, Objective, Assessment, Plan."
+  },
+  {
+   "lvl": "application",
+   "q": "A client's housing application was denied. The social worker first calls the housing office to understand why. This reflects which principle of advocacy?",
+   "o": [
+    "Start with the least adversarial approach",
+    "Contact the media first",
+    "Advocate without the client's consent"
+   ],
+   "a": 0,
+   "why": "Advocacy begins with the least adversarial steps."
+  },
+  {
+   "lvl": "recall",
+   "q": "Who developed the task-centered model?",
+   "o": [
+    "Linehan",
+    "Reid and Epstein",
+    "Bandura"
+   ],
+   "a": 1,
+   "why": "Reid and Epstein developed task-centered practice."
+  },
+  {
+   "lvl": "application",
+   "q": "In a parenting group, members begin arguing about the rules and challenge the leader. According to Tuckman, the group is in the:",
+   "o": [
+    "Storming stage",
+    "Forming stage",
+    "Adjourning stage"
+   ],
+   "a": 0,
+   "why": "Conflict and challenges to the leader mark storming."
+  },
+  {
+   "lvl": "recall",
+   "q": "Withdrawal from which substance can cause seizures and requires medical supervision?",
+   "o": [
+    "Alcohol",
+    "Nicotine",
+    "Caffeine"
+   ],
+   "a": 0,
+   "why": "Alcohol withdrawal can be life-threatening."
+  },
+  {
+   "lvl": "application",
+   "q": "A family meets with a neutral person who helps them reach their own agreement about caring for their father. This is:",
+   "o": [
+    "Mediation",
+    "Arbitration",
+    "Litigation"
+   ],
+   "a": 0,
+   "why": "A mediator helps the parties decide; an arbitrator decides for them."
+  },
+  {
+   "lvl": "recall",
+   "q": "Housing First is an example of:",
+   "o": [
+    "Harm reduction",
+    "Task-centered practice",
+    "Abstinence-only treatment"
+   ],
+   "a": 0,
+   "why": "Housing First provides housing without requiring sobriety first."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker demonstrates how to ask a doctor questions, then has the client practice while the worker plays the doctor. This combines:",
+   "o": [
+    "Free association and interpretation",
+    "Modeling and role play",
+    "Mediation and arbitration"
+   ],
+   "a": 1,
+   "why": "Demonstrating then rehearsing is modeling plus behavioral rehearsal."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which crisis intervention model has seven stages, starting with assessment of lethality?",
+   "o": [
+    "Kübler-Ross's model",
+    "Tuckman's model",
+    "Roberts' model"
+   ],
+   "a": 2,
+   "why": "Roberts' Seven-Stage Crisis Intervention Model starts with assessment."
+  },
+  {
+   "lvl": "application",
+   "q": "Which statement is the BEST example of an assertive response?",
+   "o": [
+    "\"I'd like to finish my break before helping with this.\"",
+    "\"Fine, I'll do it, I always do everything.\"",
+    "\"You're so selfish!\""
+   ],
+   "a": 0,
+   "why": "It states the need directly and respectfully."
+  },
+  {
+   "lvl": "recall",
+   "q": "A team-based, family-driven planning process that helps children with complex needs stay in their community is called:",
+   "o": [
+    "APPLA",
+    "Wrap-around services",
+    "Arbitration"
+   ],
+   "a": 1,
+   "why": "Wrap-around services are individualized and family-driven."
+  },
+  {
+   "lvl": "application",
+   "q": "A client's anger log shows her anger rises quickly when she feels criticized at work. What is the NEXT step in anger management?",
+   "o": [
+    "Plan coping strategies for that trigger, such as a pause and breathing, and practice assertive responses",
+    "Tell her to quit her job",
+    "Ignore the log"
+   ],
+   "a": 0,
+   "why": "Identifying triggers leads to coping plans and skill practice."
+  },
+  {
+   "lvl": "recall",
+   "q": "Grief that is not socially recognized, such as after a miscarriage or the death of an ex-partner, is called:",
+   "o": [
+    "Prolonged grief disorder",
+    "Anticipatory grief",
+    "Disenfranchised grief"
+   ],
+   "a": 2,
+   "why": "Disenfranchised grief lacks social acknowledgment."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker notices a trend: many clients cannot get dental care because no local dentist accepts Medicaid. What should she do?",
+   "o": [
+    "Pay for the dental care herself",
+    "Tell clients to go without dental care",
+    "Document the gap and work with partners to develop a resource or advocate for change"
+   ],
+   "a": 2,
+   "why": "Documenting and addressing service gaps is part of building service networks."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A mandated client sits silently for the first 20 minutes of a session. What should the social worker do?",
+   "o": [
+    "Tell him he will be reported for noncompliance",
+    "End the session",
+    "Acknowledge that he may not want to be here, explain her role and what is required, and ask what he hopes to get out of this"
+   ],
+   "a": 2,
+   "why": "With involuntary clients, transparency, acknowledgment of feelings and seeking common ground build engagement."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A woman calls the agency after her husband's sudden death this morning. She is crying and says she can't think. What should the social worker do FIRST?",
+   "o": [
+    "Explain the stages of grief",
+    "Schedule a grief group for next month",
+    "Assess her immediate safety and needs, and help her identify someone who can be with her today"
+   ],
+   "a": 2,
+   "why": "Crisis intervention starts with safety and immediate supports; psychoeducation and groups come later."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A group member reveals in session that she has been cutting herself. Other members look uncomfortable. What should the group leader do?",
+   "o": [
+    "Acknowledge her courage, respond supportively in the group, and follow up with her individually to assess safety",
+    "Ask her to leave the group",
+    "Ignore it to protect the group's comfort"
+   ],
+   "a": 0,
+   "why": "The leader supports the member, manages the group's reaction and assesses risk privately."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client with an opioid use disorder is leaving residential treatment tomorrow. What is the MOST important part of the discharge plan to prevent harm?",
+   "o": [
+    "A list of AA meetings only",
+    "An aftercare plan with an outpatient appointment, MOUD if prescribed, and naloxone with overdose education",
+    "A reminder to stay away from old friends"
+   ],
+   "a": 1,
+   "why": "Tolerance drops after treatment; overdose risk is high. Aftercare, MOUD and naloxone save lives."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
