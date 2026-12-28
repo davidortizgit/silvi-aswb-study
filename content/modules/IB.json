@@ -1,0 +1,582 @@
+{
+ "code": "IB",
+ "name": "Ethical service delivery",
+ "area": "I. Values and ethics (35% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IB-1",
+   "title": "Professional boundaries",
+   "body": "\n## Why boundaries matter\nThe helping relationship is not equal. The social worker has **power**: knowledge, access to services, influence over decisions, and often information the client does not have. Clients may also be vulnerable, in crisis or dependent on the worker. Boundaries protect clients from exploitation and keep the relationship focused on the client's goals. NASW Standard 1.06 (conflicts of interest) and 1.09 to 1.11 (sexual relationships, physical contact, sexual harassment) set the rules.\n\n## Key terms\n- **Boundary crossing:** a departure from usual practice that may or may not harm the client (for example, attending a client's graduation when invited). It can be acceptable if it benefits the client, is discussed, and is documented.\n- **Boundary violation:** a crossing that harms or exploits the client (for example, borrowing money from a client). Always unethical.\n- **Dual or multiple relationships:** when the social worker relates to a client in more than one role: professional and friend, business partner, employer, landlord, romantic partner. The Code says social workers should **not** engage in dual relationships when there is a **risk of exploitation or potential harm**. When they cannot be avoided (common in rural areas or small communities), the social worker sets **clear, appropriate and culturally sensitive boundaries**.\n- **Conflict of interest:** when the worker's interests, or another party's, could interfere with professional judgment. Tell the client and resolve it in the client's favor, which may mean referring.\n- **Self-disclosure:** sharing personal information. Use it rarely, briefly, and only when it helps the client, never to meet the worker's own needs. Ask yourself: whose need does this serve?\n- **Privilege and influence:** be aware of differences in race, class, education, gender and citizenship status, and how they increase the power gap.\n\n## Firm rules\n- **Never** sexual activity or sexual contact with current clients, under any circumstances.\n- **Former clients:** the NASW Code says the social worker carries the full burden to show there is no exploitation, and in practice it is treated as off-limits. In **Texas**, the rule is absolute: no sexual contact with a former client, ever.\n- No sexual relationships with clients' relatives or close personal acquaintances when there is a risk of harm.\n- No services to someone with whom the worker had a prior sexual relationship.\n- **Physical contact** (such as a hug) only when there is no risk of psychological harm, with clear, culturally sensitive boundaries.\n- **Gifts:** follow agency policy. In Texas, nothing worth more than $25.\n- No bartering, unless it is clearly not exploitative, the client asked for it, and it is accepted in the community. The worker carries the burden of proof.\n\n## How this looks in practice\nA rural social worker finds out that a new client's daughter is in her own child's class. She cannot avoid seeing the family at school events. She talks with the client at intake about how they will handle meeting in public (a nod, no discussion of services), keeps the relationship professional, consults her supervisor, and documents it.\n\n## Exam habits\n- When a dual relationship is possible, the best answer usually **discusses it with the client, sets boundaries, consults and documents**, or refers if there is a risk of harm.\n- Self-disclosure is correct only when brief and clearly for the client's benefit.\n- Anything sexual with a client is always wrong.\n\n## Reflect\nIn Argentina, how close were social workers expected to be with the communities they served? Which US boundary rules feel stricter?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A relationship in which a social worker is both a client's counselor and the client's landlord is called a:",
+     "o": [
+      "Dual relationship",
+      "Boundary crossing that is always acceptable",
+      "Conflict of values"
+     ],
+     "a": 0,
+     "why": "Being in more than one role with a client is a dual (or multiple) relationship. It is not automatically acceptable; it is unethical when there is a risk of exploitation or harm."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says, \"You probably don't understand what it's like to lose a parent.\" The social worker lost her father last year. What is the BEST response?",
+     "o": [
+      "Describe her own grief in detail so the client feels understood",
+      "Briefly acknowledge the loss is hard and return the focus to the client's experience",
+      "Tell the client that personal questions are not allowed"
+     ],
+     "a": 1,
+     "why": "Self-disclosure should be rare, brief and for the client's benefit. A long personal story shifts the focus to the worker; C shuts down the client."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker in a small town learns that a new client is the owner of the only auto repair shop, where the worker takes her car. What should the social worker do FIRST?",
+     "o": [
+      "Refer the client to another agency immediately",
+      "Discuss the overlapping relationship with the client and set clear boundaries",
+      "Start taking her car to a shop in another town without telling anyone"
+     ],
+     "a": 1,
+     "why": "In small communities some overlap cannot be avoided. The first step is to discuss it with the client and agree on boundaries, then consult and document. Referral is an option if the risk of harm is real, but it is not the automatic first step."
+    }
+   ]
+  },
+  {
+   "id": "IB-2",
+   "title": "Protecting and enhancing client self-determination",
+   "body": "\n## The principle\n**Self-determination** is the client's right to make their own choices about their life. NASW Standard 1.02: social workers respect and promote this right and help clients identify and clarify their goals. It may be limited **only** when clients' actions or potential actions pose a **serious, foreseeable and imminent risk** to themselves or others.\n\nSelf-determination is not the same as \"do whatever the client says.\" It means the client decides, and the social worker makes sure the decision is **informed**: the client knows the options, the risks and the consequences.\n\n## Where it shows up (from the outline)\n- **Medication:** clients have the right to refuse or stop medication. The social worker explores reasons (side effects, cost, beliefs), shares information, and connects the client with the prescriber. A Bachelors-level social worker does not advise on dosage.\n- **Medical treatment:** adults with decision-making capacity can refuse treatment, even life-saving treatment.\n- **Counseling:** voluntary clients can end services at any time. Involuntary clients can still refuse, but they must know the consequences (for example, a court may be informed).\n- **Placement:** older adults and people with disabilities have the right to live in the **least restrictive environment** that is safe. Moving someone to a nursing home against their will requires legal authority (guardianship).\n- **Right to refuse services:** any competent adult can say no to services.\n\n## Capacity and competence\n- **Capacity** is a clinical judgment about whether a person can understand information, appreciate consequences, reason and communicate a choice about a specific decision. It can change over time and differ by decision.\n- **Competence** is a legal status decided by a court. A person is presumed competent unless a court rules otherwise and appoints a **guardian**.\n- Even when a guardian decides, the social worker involves the client as much as possible.\n\n## Empowerment and supported decision-making\nEnhancing self-determination means helping clients build the ability to decide: giving information in plain language, exploring pros and cons, using interpreters, involving trusted supports chosen by the client, and respecting cultural values (some clients prefer family-centered decisions, which is also a choice to respect).\n\n## Limits\nThe main limits are serious, foreseeable and imminent risk of harm (suicide, homicide, severe self-neglect) and legal mandates (court orders, child protection). Even then, choose the **least intrusive** action that protects safety.\n\n## How this looks in practice\nA 70-year-old woman with diabetes refuses insulin because of a bad experience with low blood sugar. The social worker does not tell her she \"must\" take it. She explores the fear, provides information, and with the client's permission arranges a meeting with the nurse to discuss options. If the woman still refuses and has capacity, the social worker respects the decision and documents it.\n\n## Exam habits\n- Look for the answer that **explores** the client's reasons and **informs**, rather than persuades, pressures or overrides.\n- Overriding a choice is correct only with **serious, foreseeable and imminent** risk or legal authority.\n- \"Least restrictive\" and \"client's wishes\" are strong signals.\n\n## Reflect\nThink of a client who made a choice you disagreed with. How did you balance respect and concern?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Self-determination may be limited when a client's actions pose a risk that is:",
+     "o": [
+      "Possible in the future",
+      "Serious, foreseeable and imminent",
+      "Disapproved of by the family"
+     ],
+     "a": 1,
+     "why": "NASW 1.02 allows limits only for serious, foreseeable and imminent risk to self or others."
+    },
+    {
+     "lvl": "application",
+     "q": "A client with schizophrenia tells the social worker she stopped her medication because it makes her gain weight. What should the social worker do FIRST?",
+     "o": [
+      "Tell her she must restart the medication",
+      "Explore her concerns and encourage her to discuss the side effects with her prescriber",
+      "Call her family to make sure she takes it"
+     ],
+     "a": 1,
+     "why": "Explore the reasons and connect her with the prescriber. Ordering her to take it ignores self-determination, and calling family without consent breaches confidentiality."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An 85-year-old man with full decision-making capacity wants to return home after a hip fracture instead of going to a rehabilitation facility. His son wants the facility. What should the social worker do?",
+     "o": [
+      "Support the son's plan because he is the family caregiver",
+      "Respect the client's decision and plan home supports to make it as safe as possible",
+      "Delay discharge until the client agrees with his son"
+     ],
+     "a": 1,
+     "why": "A competent adult decides where to live. The social worker respects the choice and reduces risk with supports such as home health and therapy. Delaying discharge to pressure him is coercive."
+    }
+   ]
+  },
+  {
+   "id": "IB-3",
+   "title": "Mandatory reporting and duty to warn",
+   "body": "\n## Mandated reporters\nIn the US, social workers are **mandated reporters**: the law requires them to report suspected abuse or neglect. Key points:\n\n- The standard is **reasonable suspicion** (or \"cause to believe\"), not proof. The social worker does not investigate or confirm; the protective agency does.\n- Report **promptly**. In **Texas**, professionals must report suspected child abuse or neglect **within 48 hours** to the Department of Family and Protective Services (DFPS), through the Texas Abuse Hotline, or to law enforcement.\n- The duty is **personal**: telling a supervisor does not satisfy it. Agency policy may require informing the supervisor too, but the worker who suspects must make sure the report is made.\n- Reporters acting in **good faith** are protected from liability. Failing to report is a crime in most states.\n- The client's consent is not needed. When it is safe, it is often good practice to tell the client (or parent) that a report will be made, but not if that would put the child at risk.\n\n## What must be reported\n- **Children:** physical abuse, sexual abuse, emotional abuse, neglect (failure to provide food, shelter, medical care, supervision).\n- **Older adults and adults with disabilities:** abuse, neglect, self-neglect and **financial exploitation** go to Adult Protective Services (in Texas, also through DFPS).\n- **Abuse in facilities** (nursing homes, hospitals, residential treatment).\n- **Impaired or exploitative professionals:** in Texas, sexual exploitation of a client by a mental health provider must be reported within 30 days. Other impairment is handled first with the colleague and then through agency or board channels.\n\n## Duty to warn and duty to protect\nThe **Tarasoff** cases (California, 1976) established that when a client makes a serious threat of violence against an **identifiable victim**, a mental health professional may have a duty to **protect** that person, for example by warning them, notifying police or hospitalizing the client. States differ:\n\n- Some states make warning **mandatory**.\n- Some make disclosure **permissive** (allowed but not required). **Texas** is permissive: the social worker **may** inform medical or law enforcement personnel when there is a probability of imminent physical injury. The Texas Supreme Court (Thapar v. Zezulka, 1999) rejected a mandatory duty to warn.\n\nOn the exam, the general principle is that confidentiality yields when there is a **serious, foreseeable and imminent** threat, and the social worker discloses **only what is necessary** to protect.\n\n## Suicide risk\nA client at imminent risk of suicide is also a limit of confidentiality. First **assess** risk (plan, means, intent, history), then take the least restrictive protective step: safety planning, involving supports, emergency evaluation.\n\n## How this looks in practice\nA 9-year-old tells a school social worker that her stepfather \"hits me with a belt and it leaves marks.\" The social worker listens calmly, does not interview in detail or promise secrecy, reports to DFPS the same day, informs the principal per school policy, and documents what the child said in her own words.\n\n## Exam habits\n- Suspicion is enough: **report**, do not investigate first.\n- Do not promise a client total secrecy.\n- With a threat to an identifiable person: assess, then take protective action; follow state law.\n\n## Reflect\nHow were abuse reports handled where you worked in Argentina? What changes when the duty is personal and has a 48-hour deadline?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The standard for a mandated report of child abuse is:",
+     "o": [
+      "Proof of abuse",
+      "Reasonable suspicion",
+      "A confession from the parent"
+     ],
+     "a": 1,
+     "why": "Mandated reporters report reasonable suspicion. Investigation is the job of the protective agency."
+    },
+    {
+     "lvl": "application",
+     "q": "During a home visit, a social worker sees bruises in the shape of a hand on a 4-year-old's arm. The mother says the child fell. What should the social worker do?",
+     "o": [
+      "Ask the child to explain the bruises in detail",
+      "Report the suspected abuse to child protective services",
+      "Wait for the next visit to see whether more bruises appear"
+     ],
+     "a": 1,
+     "why": "Hand-shaped bruises with an unlikely explanation create reasonable suspicion. The social worker reports; detailed interviewing is for investigators, and waiting puts the child at risk."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client says he is angry at his former boss and \"could kill him,\" then laughs and says he is only venting. He has no history of violence and no plan. What should the social worker do FIRST?",
+     "o": [
+      "Call the police immediately",
+      "Assess the seriousness of the threat further",
+      "Ignore it because he said he was joking"
+     ],
+     "a": 1,
+     "why": "Before breaking confidentiality, the social worker assesses intent, plan, means and history. If the threat turns out to be serious and imminent, protective action follows. Ignoring it skips the assessment; calling police first may be premature."
+    }
+   ]
+  },
+  {
+   "id": "IB-4",
+   "title": "Documentation and client records",
+   "body": "\n## Why records matter\nRecords serve the client: they support **continuity of care**, help coordinate services, show accountability to the agency and funders, and support billing. They are also legal documents that can be read by courts, auditors and the client. A common saying in US agencies: **\"If it isn't documented, it didn't happen.\"** NASW Standard 3.04 covers client records.\n\n## What good documentation looks like\n- **Accurate and objective:** describe what you saw and heard. Write \"The client said, 'I haven't eaten in two days'\" rather than \"The client is lying about eating.\"\n- **Timely:** write notes as soon as possible after the service.\n- **Relevant:** include only what is needed for services. Avoid unnecessary private details about the client or third parties.\n- **Respectful and clear:** no slang, no judgmental labels, limited jargon.\n- **Complete:** dates, type of service, assessment, plan, progress, contacts with others, consents and releases, and the reasons for important decisions (including consultation and why you chose an action).\n- **Signed and dated**, with credentials.\n\nCommon note formats:\n- **SOAP:** Subjective (what the client reports), Objective (what the worker observes, facts), Assessment (the worker's professional judgment), Plan (next steps).\n- **DAP:** Data, Assessment, Plan.\n- **Narrative** notes and **problem-oriented** records are also used.\n\n## Corrections and access\n- Never erase, white out, or remove pages. On paper, draw **one line** through the error, write the correction, initial and date it. In electronic records, use the amendment function, which keeps the original.\n- Changing or backdating records to hide a mistake is falsification.\n- Clients generally have the **right to see their records** (HIPAA). The social worker may help them understand the record. Access can be limited only in narrow cases when it could cause serious harm, and then the reasons are documented.\n- Protect the privacy of **third parties** named in the record.\n\n## Storage and retention\n- Keep records secure: locked files, password-protected systems, no client information on personal devices without protection.\n- Keep records as long as the law and agency policy require. In **Texas**, 7 years after services end for adults, and for minors 5 years after the client turns 18 or 7 years after services end, whichever is longer.\n- Dispose of records in ways that protect confidentiality (shredding, secure deletion).\n\n## How this looks in practice\nAfter a crisis call, a social worker documents the time of the call, the client's exact words about suicidal thoughts, the risk assessment, the safety plan made with the client, the consultation with her supervisor, and the follow-up appointment. If questioned later, the record shows the reasoning.\n\n## Exam habits\n- Choose the answer that is **objective, timely and relevant**.\n- Mistakes are corrected transparently, never hidden.\n- Documenting consultation and the reasons for decisions is part of ethical practice.\n\n## Reflect\nWere notes in your previous jobs written mostly for the agency or for the client? What would a court or the client think if they read your notes?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In a SOAP note, the \"O\" section contains:",
+     "o": [
+      "The client's own description of the problem",
+      "Observable facts and what the worker saw",
+      "The plan for the next session"
+     ],
+     "a": 1,
+     "why": "Objective: facts and observations. Subjective is what the client reports; Plan is next steps."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker realizes she wrote the wrong date on a paper case note last week. What should she do?",
+     "o": [
+      "Use correction fluid and write the right date",
+      "Draw one line through the error, write the correct date, and initial and date the change",
+      "Rewrite the whole page and throw away the original"
+     ],
+     "a": 1,
+     "why": "Corrections must be transparent. Hiding or destroying the original is falsification."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client's attorney asks the social worker to remove from the record a note in which the client admitted to drinking before a car accident. What is the BEST response?",
+     "o": [
+      "Remove the note, since the client's interests come first",
+      "Decline to alter the record and discuss the request with the supervisor",
+      "Rewrite the note in vaguer language"
+     ],
+     "a": 1,
+     "why": "Altering or removing accurate records is falsification, even to help a client. The social worker refuses, consults and documents the request. B protects both the client's long-term interests and the integrity of the record."
+    }
+   ]
+  },
+  {
+   "id": "IB-5",
+   "title": "Impact of government policies on service delivery",
+   "body": "\n## Why policy is part of practice\nMost US social services are shaped by laws and funding at three levels: **federal**, **state** and **local**. Policies decide who is eligible, what services exist, how long they last and how they are paid for. Social workers must know the main programs, explain them to clients, work within them, and **advocate** when policies harm clients (NASW Standard 6.04).\n\n## Levels of government\n- **Federal:** sets national laws and funds major programs (Social Security, Medicare). Often gives money to states with rules attached.\n- **State:** runs many programs with federal money and its own rules (Medicaid, child welfare, TANF). Eligibility and benefits differ by state. Texas, for example, did not expand Medicaid under the ACA.\n- **Local** (county, city, school district): runs services such as public health clinics, shelters, local housing authorities and schools.\n\n## Major laws and programs to recognize\n- **Social Security Act (1935):** retirement and survivors benefits; later added **SSI** (Supplemental Security Income, for low-income older adults and people with disabilities) and **SSDI** (for workers who become disabled).\n- **Medicare (1965):** federal health insurance for people 65 and older and some people with disabilities.\n- **Medicaid (1965):** joint federal-state health coverage for people with low incomes; also pays for most long-term nursing home care.\n- **CHIP:** health insurance for children in families that earn too much for Medicaid.\n- **PRWORA (1996), the welfare reform law:** created **TANF** (Temporary Assistance for Needy Families), with work requirements and a 5-year lifetime limit on federal benefits.\n- **SNAP:** food assistance (formerly food stamps).\n- **Older Americans Act (1965):** community services for older adults (meals, Area Agencies on Aging).\n- **Americans with Disabilities Act (1990):** bans discrimination based on disability and requires reasonable accommodations.\n- **IDEA:** free appropriate public education for children with disabilities, with an **IEP** in the least restrictive environment.\n- **CAPTA (1974):** federal child abuse prevention and reporting framework.\n- **Indian Child Welfare Act (1978):** protects Native American children and tribal rights in custody and adoption.\n- **Adoption and Safe Families Act (1997):** focuses child welfare on safety and **permanency**; generally requires filing to end parental rights when a child has been in foster care 15 of the last 22 months.\n- **McKinney-Vento Act (1987):** homeless assistance and the right of homeless children to stay in school.\n- **Affordable Care Act (2010):** expanded insurance coverage, protections for pre-existing conditions.\n- **Mental Health Parity and Addiction Equity Act (2008):** insurance coverage for mental health and substance use must be comparable to medical coverage.\n- **HIPAA (1996):** privacy of health information.\n\n## How policy affects clients\n- Eligibility rules can exclude people (for example, immigrants with certain statuses).\n- Time limits and paperwork create barriers.\n- Funding cuts reduce services and increase waiting lists.\n- Social workers help clients navigate systems, appeal denials, and tell policy makers how rules affect people.\n\n## How this looks in practice\nA family loses SNAP benefits because they missed a recertification letter that was sent only in English. The social worker helps them reapply, requests language assistance, and reports the pattern to the agency so it can push for translated notices.\n\n## Exam habits\n- Know which program fits which need (health coverage for an older adult: Medicare; for a low-income child: Medicaid or CHIP).\n- When a policy harms clients, the best answer combines helping the client now with **advocacy** for change through proper channels.\n\n## Reflect\nCompare one US program with a similar Argentine program (for example, AUH or PAMI). What is different about who runs it and who qualifies?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which program is federal health insurance mainly for people aged 65 and older?",
+     "o": [
+      "Medicaid",
+      "Medicare",
+      "TANF"
+     ],
+     "a": 1,
+     "why": "Medicare serves people 65+ and some people with disabilities. Medicaid is for low-income people; TANF is cash assistance."
+    },
+    {
+     "lvl": "application",
+     "q": "A low-income single mother needs health coverage for her 6-year-old. She earns slightly too much for Medicaid. Which program should the social worker explore?",
+     "o": [
+      "Medicare",
+      "CHIP",
+      "SSDI"
+     ],
+     "a": 1,
+     "why": "CHIP covers children in families whose income is above Medicaid limits."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "Several clients at an agency lost benefits because a new state rule requires online applications, and many lack internet access. What is the social worker's BEST response?",
+     "o": [
+      "Help each client apply individually and also document the pattern and advocate for alternative ways to apply",
+      "Tell clients the rule is the state's decision and nothing can be done",
+      "Complete the applications for clients using their passwords"
+     ],
+     "a": 0,
+     "why": "The best response meets clients' immediate needs and addresses the policy barrier through advocacy. Using clients' passwords would violate their autonomy and privacy."
+    }
+   ]
+  },
+  {
+   "id": "IB-6",
+   "title": "Legal and ethical issues in death and dying",
+   "body": "\n## The social worker's role\nSocial workers in hospitals, hospices, nursing homes and home health help clients and families make end-of-life decisions that match the client's **values, culture and wishes**. They do not decide for clients, and they do not impose their own religious or moral views (NASW Standard on end-of-life decisions: social workers should be able to discuss options, including those they personally disagree with).\n\n## Advance directives\nAn **advance directive** is a document in which a person states their wishes for medical care in case they cannot speak for themselves. Types:\n\n- **Living will** (in Texas, the \"Directive to Physicians and Family or Surrogates\"): which treatments the person wants or does not want at the end of life, such as life support or tube feeding.\n- **Medical (health care) power of attorney:** names a person (an agent or proxy) to make medical decisions if the person cannot.\n- **Do-Not-Resuscitate (DNR) order:** a doctor's order not to perform CPR. Texas has an **out-of-hospital DNR** form for use at home.\n- A **durable power of attorney** for finances is separate from health care decisions.\n\nThe **Patient Self-Determination Act (1990)** requires hospitals, nursing homes, hospices and home health agencies that receive Medicare or Medicaid to tell adult patients about their right to make advance directives and to accept or refuse treatment. Social workers often help patients complete these forms.\n\n## When there is no directive\nIf a patient lacks capacity and has no directive, state law sets an order of **surrogate decision makers** (in Texas, typically a guardian, then spouse, adult children, parents, then nearest relative). A **guardian** is appointed by a court. Decisions should follow **substituted judgment** (what the patient would have wanted), or the patient's **best interests** if their wishes are unknown.\n\n## Hospice and palliative care\n- **Palliative care:** comfort and symptom relief for anyone with serious illness, at any stage, alongside treatment.\n- **Hospice:** care focused on comfort when curative treatment stops, usually when a doctor certifies a prognosis of **six months or less**. The Medicare hospice benefit covers it. Social workers are part of the required hospice team.\n\n## Other legal and ethical issues\n- **Medical aid in dying** (physician-assisted death) is legal in some US states, but **not in Texas**. Social workers should know the law where they practice and may provide information and support without participating in illegal acts.\n- **Confidentiality continues after death.**\n- **Cultural and religious differences:** some families prefer not to tell the patient a terminal diagnosis, or want all decisions made by the family. Explore with the patient how they want information handled; respect cultural values while protecting the patient's rights.\n- Grief and bereavement support for families is part of the work (more in IIIB).\n\n## How this looks in practice\nA patient with advanced cancer has a living will refusing a feeding tube. After she loses capacity, her son demands one. The social worker arranges a family meeting with the medical team, reviews the directive, explores the son's grief and fear, and supports the team in honoring the patient's documented wishes.\n\n## Exam habits\n- The patient's **own documented wishes** guide decisions.\n- The social worker informs, facilitates and supports; does not impose values.\n- Know the difference between hospice (six months or less, comfort) and palliative care (any stage).\n\n## Reflect\nHow are end-of-life decisions handled in Argentina (for example, the \"muerte digna\" law)? How does family-centered decision-making fit with US individual rights?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which law requires facilities that receive Medicare or Medicaid to inform patients of their right to make advance directives?",
+     "o": [
+      "The Patient Self-Determination Act",
+      "HIPAA",
+      "The Older Americans Act"
+     ],
+     "a": 0,
+     "why": "The Patient Self-Determination Act (1990) created this requirement."
+    },
+    {
+     "lvl": "application",
+     "q": "A patient wants to name her sister to make medical decisions if she becomes unable to. Which document fits BEST?",
+     "o": [
+      "A living will",
+      "A medical power of attorney",
+      "A financial power of attorney"
+     ],
+     "a": 1,
+     "why": "A medical (health care) power of attorney names an agent for medical decisions. A living will states treatment wishes; a financial POA covers money."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A terminally ill patient with capacity asks the social worker about stopping dialysis. The social worker's religion opposes this. What is the MOST appropriate response?",
+     "o": [
+      "Tell the patient that stopping treatment is wrong",
+      "Explore the patient's wishes and provide information about options, including hospice",
+      "Refuse to discuss it and ask a colleague to take the case without telling the patient why"
+     ],
+     "a": 1,
+     "why": "A competent patient can refuse treatment. The social worker supports an informed decision and does not impose personal beliefs. If personal views interfere, the worker consults and may arrange a respectful transfer, but not by abandoning the patient."
+    }
+   ]
+  },
+  {
+   "id": "IB-7",
+   "title": "Ethical issues in supervision and management",
+   "body": "\n## Supervisors' ethical duties\nSupervision is central to US social work: new workers are supervised, and licensing often requires it. NASW Standard 3.01 says social workers who supervise or consult should:\n\n- Have the **knowledge and skill** to supervise in that area, and stay within their competence.\n- Set **clear, appropriate and culturally sensitive boundaries** with supervisees.\n- **Not engage in dual or multiple relationships** with supervisees when there is a risk of exploitation or harm. Sexual relationships with supervisees are prohibited (also in Texas rules).\n- **Evaluate** supervisees' performance in a way that is **fair and respectful**, based on clear criteria shared in advance.\n\n## Responsibility and liability\n- Supervisors share responsibility for the services their supervisees provide. This is called **vicarious liability** (respondeat superior): a supervisor can be held responsible for a supervisee's negligence.\n- Supervisors must know their supervisees' cases well enough to prevent harm, review documentation, and be available in emergencies.\n- Supervisees must be honest with supervisors and bring difficult cases and mistakes forward.\n- Clients should know that their worker is supervised and that information is shared with the supervisor (part of informed consent).\n\n## Administrators' and managers' duties\nNASW Standards 3.07 and 3.09 say social work administrators should:\n\n- **Advocate** inside and outside the agency for adequate resources to meet clients' needs.\n- Use **open and fair procedures** for allocating resources; when resources are limited, use nondiscriminatory and consistently applied criteria.\n- Make sure the working environment is consistent with the Code and supports staff development, including continuing education and supervision.\n- Take reasonable steps so that agency policies do not violate ethical standards.\n\nSocial workers as **employees** keep commitments to employers but should work to improve agency policies and the efficiency of services, and should not let agency rules lead to unethical practice. They should be careful about working in agencies under labor sanctions, and should use resources responsibly.\n\n## Common dilemmas\n- A supervisor pressures a worker to close cases early to meet numbers, or to bill for services not provided.\n- A supervisor and supervisee become close friends.\n- Limited funds force decisions about which clients get services.\n- A supervisee's personal problems affect their work.\n\n## How this looks in practice\nA program manager learns that funding will cover only half of the families on the waiting list. She works with staff to set clear criteria (risk level, time waiting), applies them consistently, documents them, tells families honestly about the waiting list and alternatives, and advocates with funders for more resources.\n\n## Exam habits\n- Supervisors evaluate fairly and openly; no dual relationships.\n- Administrators advocate for resources and allocate them fairly.\n- An agency request to act unethically is not a defense: the worker raises it through channels.\n\n## Reflect\nWhat made a good supervisor in your experience? What would you want from a supervisor in your first US job?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A supervisor being held legally responsible for a supervisee's negligent actions is called:",
+     "o": [
+      "Vicarious liability",
+      "Countertransference",
+      "Informed consent"
+     ],
+     "a": 0,
+     "why": "Vicarious liability (respondeat superior) makes supervisors share responsibility for supervisees' work."
+    },
+    {
+     "lvl": "application",
+     "q": "A supervisor is giving a supervisee a poor performance evaluation. What does ethical practice require?",
+     "o": [
+      "Use evaluation criteria that were shared with the supervisee in advance",
+      "Give the evaluation without explanation",
+      "Ask the supervisee's coworkers to vote on it"
+     ],
+     "a": 0,
+     "why": "NASW 3.01: evaluations must be fair and respectful, based on clear criteria."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A program director must cut services because of a budget reduction. What is the BEST way to decide which clients keep services?",
+     "o": [
+      "Let each worker decide for their own clients",
+      "Develop clear, nondiscriminatory criteria and apply them consistently",
+      "Keep services for clients who have been with the agency longest, without telling others"
+     ],
+     "a": 1,
+     "why": "NASW 3.07: allocation should be open, fair and consistent. Ad hoc or hidden decisions risk discrimination and are not transparent."
+    }
+   ]
+  },
+  {
+   "id": "IB-8",
+   "title": "Responsible billing practices",
+   "body": "\n## The basic rule\nNASW Standard 3.05: social workers maintain billing practices that **accurately reflect the nature and extent of services provided and identify who provided the service**. Billing is a frequent source of complaints and fraud cases in the US.\n\n## Insurance basics you need to know\n- **Third-party payers:** insurance companies, Medicaid, Medicare and other programs that pay for services on behalf of the client.\n- **Managed care:** systems that control costs by approving (or denying) services. Common tools:\n  - **Preauthorization** (prior authorization): approval before services start.\n  - **Utilization review:** the payer reviews whether continued services are necessary.\n  - **Session limits** and networks of approved providers.\n- **Copay** and **deductible:** the parts the client pays.\n- Insurers usually require a **diagnosis** for mental health services, which only clinical professionals (such as an LCSW) can make. A Bachelors social worker typically works in agencies where services are billed under the agency or a supervising professional.\n\n## Incident-to billing\n**\"Incident to\"** is a Medicare rule that lets certain services performed by staff be billed under a supervising physician (or other eligible provider) when strict conditions are met, such as direct supervision and an existing plan of care. The ethical point for the exam: billing must state **who actually provided** the service and must meet the payer's rules. Billing a service under someone else's name when the conditions are not met is fraud.\n\n## What counts as fraud or abuse\n- Billing for services **not provided**, or for **missed appointments** as if they happened.\n- **Upcoding:** billing a more expensive service than the one provided (for example, a 60-minute session when it lasted 30).\n- Billing under another provider's license, or for a group session as individual sessions.\n- Changing a **diagnosis** just to get payment (or to avoid it).\n- Waiving copays routinely without telling the insurer.\n\n## What is allowed\n- Charging **fair and reasonable fees** related to services and the client's ability to pay (sliding scales are common).\n- Charging the **client** a missed-appointment fee if the policy was explained in advance (but not billing insurance for it).\n- Advocating and filing **appeals** when managed care denies needed services.\n- Ending services for nonpayment only under the conditions in the termination rules (see IB-10).\n\n## Managed care and ethics\nManaged care creates tension between cost and need. Social workers should:\n- Tell clients about the limits of their coverage and what information is shared with the payer (part of informed consent).\n- Share only the **minimum necessary** information with insurers.\n- Not abandon clients when benefits run out: plan ahead, appeal, refer to lower-cost services, or use a sliding scale.\n\n## How this looks in practice\nA supervisor tells a worker to bill a 20-minute check-in as a full assessment \"because the agency needs the revenue.\" The worker explains that this would be fraudulent, bills the actual service, documents the conversation, and, if pressured again, raises it with the agency's compliance officer.\n\n## Exam habits\n- Bill **only** what was provided, by whom, for how long.\n- Missed appointments are never billed to insurance as services.\n- When coverage is denied, **advocate and appeal**, and plan for continuity of care.\n\n## Reflect\nHow were services paid for in your previous work? What feels new about working with insurance companies?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Billing a more expensive service than the one actually provided is called:",
+     "o": [
+      "Upcoding",
+      "Utilization review",
+      "Preauthorization"
+     ],
+     "a": 0,
+     "why": "Upcoding is a form of billing fraud. Utilization review and preauthorization are managed care tools."
+    },
+    {
+     "lvl": "application",
+     "q": "A client misses a session without calling. The agency's written policy, explained at intake, includes a missed-appointment fee. What may the social worker do?",
+     "o": [
+      "Bill the insurance company for the session",
+      "Charge the client the missed-appointment fee",
+      "Record the session as held"
+     ],
+     "a": 1,
+     "why": "A fee disclosed in advance can be charged to the client. Billing insurance or recording a session that did not happen is fraud."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client's managed care plan denies more sessions, but the social worker believes the client still needs services. What should the social worker do FIRST?",
+     "o": [
+      "End services right away",
+      "Discuss the situation with the client and file an appeal with supporting documentation",
+      "Change the diagnosis to one that the plan will cover"
+     ],
+     "a": 1,
+     "why": "The social worker advocates through the appeal process and involves the client in planning. Ending abruptly risks abandonment, and changing a diagnosis to get payment is fraud."
+    }
+   ]
+  },
+  {
+   "id": "IB-9",
+   "title": "Ethical issues in electronic practice",
+   "body": "\n## Technology is now part of practice\nVideo sessions, phone services, texting, email, electronic records and social media are everyday tools. The **NASW, ASWB, CSWE and CSWA Standards for Technology in Social Work Practice (2017)** and the 2017 NASW Code updates (for example, Standards 1.03, 1.06, 1.07 and 1.08) set the expectations.\n\n## Before providing electronic services\n- **Competence:** know how the technology works, its risks, and how to use it safely.\n- **Informed consent:** explain the benefits and risks of electronic services, how privacy is protected, what happens if the connection fails, and alternatives if electronic services are not suitable.\n- **Verify identity and location** of the client at the start of each session, so you know which laws apply and where to send help in an emergency.\n- **Licensing:** the social worker must be licensed in the state where the **client is located** at the time of service. A Texas license covers clients in Texas; serving a client who moved to another state may require that state's license.\n- **Emergency plan:** have a plan, including local emergency resources near the client.\n- Assess whether the client can use the technology and whether electronic services fit the client's needs (for example, a client in acute crisis may need in-person services).\n\n## Privacy and security\n- Use **secure, HIPAA-compliant** platforms (encrypted video, secure messaging, a business associate agreement).\n- Protect devices with passwords and encryption; do not leave sessions running in shared spaces.\n- Ask the client to find a private space for sessions.\n- Do not discuss client information over unsecured email or regular text messaging unless the client was informed of the risks and agreed, and agency policy allows it.\n\n## Social media and online boundaries\n- **Do not accept friend or follow requests from clients** on personal accounts. Explain this policy at the start of services.\n- Keep personal and professional online presence separate; be careful what personal information is public.\n- Do not search for clients online (Google, social media) without their **consent**, except in emergencies or when there is a compelling professional reason, such as safety.\n- Never post information about clients, even without names.\n- Respond carefully to online reviews: do not reveal that the reviewer is a client.\n\n## Texting and email\nHave a clear policy about when clients can contact you, how quickly you will respond, and what to do in an emergency (texting is not for crisis contact). Save relevant communications in the record.\n\n## How this looks in practice\nA client who is receiving video sessions moves temporarily to Oklahoma to care for her mother. The social worker checks whether she can legally continue serving her there, explains the issue to the client, and, if not permitted, helps her connect with a provider licensed in Oklahoma while planning the transition.\n\n## Exam habits\n- At the start of electronic services: **informed consent, verify identity and location, emergency plan**.\n- Friend requests from clients: **decline** and explain the boundary.\n- Licensing follows the **client's location**.\n\n## Reflect\nDid you use WhatsApp with clients in Argentina? How would you set limits here so clients still feel supported?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When providing services by video, a social worker generally must be licensed in the state where:",
+     "o": [
+      "The social worker lives",
+      "The client is located at the time of the session",
+      "The agency's main office is"
+     ],
+     "a": 1,
+     "why": "Licensing follows the client's location at the time of service."
+    },
+    {
+     "lvl": "application",
+     "q": "A current client sends the social worker a friend request on a personal social media account. What should the social worker do?",
+     "o": [
+      "Accept it to strengthen the relationship",
+      "Decline and discuss the agency's social media policy with the client at the next session",
+      "Ignore it and say nothing"
+     ],
+     "a": 1,
+     "why": "Declining protects boundaries and confidentiality; discussing it explains the reason so the client does not feel rejected."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "During a video session, a client says she has taken a large amount of pills. The connection then drops. The social worker verified her location at the start. What should the social worker do FIRST?",
+     "o": [
+      "Wait 10 minutes to see whether she reconnects",
+      "Call emergency services for her location",
+      "Send her an email asking her to call back"
+     ],
+     "a": 1,
+     "why": "A possible overdose is a medical emergency. Because location was verified, the social worker can send help right away. This is why verifying location and having an emergency plan matter."
+    }
+   ]
+  },
+  {
+   "id": "IB-10",
+   "title": "Legal and ethical issues in termination",
+   "body": "\n## Ending services ethically\n**Termination** is the planned ending of the professional relationship. Done well, it consolidates gains. Done badly, it can feel like abandonment. NASW Standard 1.17 sets the rules.\n\n## When to terminate\nSocial workers should end services when:\n- The services are **no longer required** (goals met).\n- The services **no longer serve the client's needs or interests**.\n- The client chooses to end services (voluntary clients can end at any time).\n\nSocial workers **should not**:\n- **Abandon** clients who still need services. When ending, take reasonable steps to avoid abandonment: give notice, make **referrals**, and help with the transition.\n- Terminate in order to pursue a social, financial or sexual relationship with the client.\n- Terminate for nonpayment, **unless** the financial arrangements were made clear, the client does not pose an imminent danger to self or others, and the clinical and other consequences of nonpayment have been discussed with the client.\n\nWhen the **social worker leaves** the job, they should tell clients promptly and help them move to another worker, considering clients' needs and preferences.\n\n## Planned termination: the process\n1. **Prepare early:** talk about the ending from the start (time limits, goals) and remind the client as the end approaches.\n2. **Review progress:** evaluate goals and accomplishments together. (The guidebook's own sample question links termination MOST with evaluating goals and accomplishments.)\n3. **Address feelings:** clients may feel loss, sadness, anger, anxiety, pride or relief. Some show **regression** (old problems return), **denial**, or try to create new problems to delay ending. The worker acknowledges these reactions.\n4. **Plan for maintenance:** how will the client keep the gains? Identify supports, warning signs, coping strategies.\n5. **Referrals and follow-up:** connect to other services if needed; explain how to return; schedule follow-up if appropriate.\n6. **Document** the termination, the reasons, and the plan.\n\n## Unplanned termination\nClients may stop coming without notice. The social worker reaches out (call, letter) to check in, offers to continue or refer, and documents the attempts. If the client is at risk, follow-up is more urgent.\n\n## Indicators of readiness\nGoals met, improved functioning, client uses coping skills independently, client initiates talk about ending, fewer crises. (Readiness indicators are also in IIC.)\n\n## How this looks in practice\nA social worker who is moving to another city tells her clients six weeks ahead. With each client she reviews progress, talks about their reactions, introduces the new worker in a joint session when possible, and documents the transfer plan.\n\n## Exam habits\n- Termination is a **process**, not a single event.\n- Review **goals and accomplishments**, address feelings, plan for maintaining gains.\n- Never abandon: notice, referral, transition.\n- Nonpayment termination requires the three conditions.\n\n## Reflect\nHow did you end work with clients in past jobs? What would you add after reading this step?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The termination process is MOST often associated with:",
+     "o": [
+      "Evaluating goals and accomplishments",
+      "Developing a contract",
+      "Gathering the social history"
+     ],
+     "a": 0,
+     "why": "Termination includes reviewing progress on goals. Contracting and social history belong to earlier stages."
+    },
+    {
+     "lvl": "application",
+     "q": "As termination approaches, a client who had been doing well suddenly reports that old problems have returned. This is MOST likely:",
+     "o": [
+      "A sign that termination should be cancelled",
+      "A common reaction to ending services",
+      "Proof that the intervention failed"
+     ],
+     "a": 1,
+     "why": "Regression is a common reaction to ending. The worker explores the feelings about termination before deciding to extend services."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client has not paid for services in two months. Fees were explained at intake. The client recently disclosed suicidal thoughts. What should the social worker do?",
+     "o": [
+      "Terminate services because of nonpayment",
+      "Continue services while addressing the payment issue and safety, and explore lower-cost options",
+      "Refer the client to the emergency room and close the case"
+     ],
+     "a": 1,
+     "why": "Termination for nonpayment is not allowed when the client poses an imminent danger. Safety comes first; the worker addresses payment and continuity without abandoning the client."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Under the NASW Code of Ethics, sexual activity with a current client is:",
+   "o": [
+    "Allowed if the client consents",
+    "Never allowed",
+    "Allowed after supervisor approval"
+   ],
+   "a": 1,
+   "why": "Sexual contact with current clients is prohibited under any circumstances."
+  },
+  {
+   "lvl": "application",
+   "q": "A client offers to repair the social worker's roof in exchange for sessions, because he cannot pay. What is the BEST response?",
+   "o": [
+    "Accept, since it helps the client",
+    "Decline the barter and explore sliding-scale fees or other low-cost options",
+    "Accept but ask him not to tell anyone"
+   ],
+   "a": 1,
+   "why": "Bartering carries a high risk of conflict and exploitation, and the worker carries the burden to show it is not harmful. Sliding scales or referrals solve the payment problem without a dual relationship."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which document names a person to make medical decisions if the patient cannot?",
+   "o": [
+    "Living will",
+    "Medical power of attorney",
+    "Out-of-hospital DNR"
+   ],
+   "a": 1,
+   "why": "A medical power of attorney names an agent. A living will states wishes; a DNR is an order about CPR."
+  },
+  {
+   "lvl": "application",
+   "q": "A teenager discloses that her uncle sexually abused her last month and asks the social worker not to tell anyone. What should the social worker do?",
+   "o": [
+    "Keep the secret to protect the relationship",
+    "Explain that the law requires a report and make the report",
+    "Ask the uncle about it first"
+   ],
+   "a": 1,
+   "why": "Child sexual abuse must be reported. The social worker is honest with the teen about the duty, makes the report and supports her. Confronting the alleged abuser could endanger her."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which program provides cash assistance to low-income families with children, with a lifetime limit of 5 years of federal benefits?",
+   "o": [
+    "SSI",
+    "TANF",
+    "Medicare"
+   ],
+   "a": 1,
+   "why": "TANF was created by the 1996 welfare reform law, with work requirements and time limits."
+  },
+  {
+   "lvl": "application",
+   "q": "A hospital patient with capacity refuses surgery that the doctors recommend. What is the social worker's role?",
+   "o": [
+    "Convince the patient to accept the surgery",
+    "Make sure the patient understands the options and consequences, and respect the decision",
+    "Ask the family to sign consent instead"
+   ],
+   "a": 1,
+   "why": "A competent adult may refuse treatment. The social worker supports an informed decision."
+  },
+  {
+   "lvl": "recall",
+   "q": "A note that records the client's words, the worker's observations, an assessment and a plan follows which format?",
+   "o": [
+    "SOAP",
+    "IEP",
+    "DSM"
+   ],
+   "a": 0,
+   "why": "SOAP: Subjective, Objective, Assessment, Plan."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker providing services by video wants to make sure she can respond to an emergency. At the start of each session she should:",
+   "o": [
+    "Confirm the client's identity and current location",
+    "Ask the client to keep the camera off",
+    "Record the session without consent"
+   ],
+   "a": 0,
+   "why": "Verifying identity and location lets the worker apply the right laws and send help in an emergency."
+  },
+  {
+   "lvl": "recall",
+   "q": "Supervisors evaluating supervisees should:",
+   "o": [
+    "Use fair and respectful evaluations based on clear criteria",
+    "Keep criteria secret to avoid arguments",
+    "Base evaluations on personal friendship"
+   ],
+   "a": 0,
+   "why": "NASW 3.01 requires fair, respectful evaluations based on clear criteria."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A school social worker's caseload has doubled, and she cannot see all students. Her principal asks her to write that she met with students she only saw in the hallway. What should she do FIRST?",
+   "o": [
+    "Write the notes as asked, since the principal is her supervisor",
+    "Decline to falsify records and discuss caseload solutions with the principal",
+    "Stop seeing any students until the caseload is reduced"
+   ],
+   "a": 1,
+   "why": "Falsifying records is never acceptable. She declines and works on solutions (prioritizing high-need students, requesting resources). Stopping all services would abandon students."
+  },
+  {
+   "lvl": "application",
+   "q": "A client's insurance plan denies further sessions. The client still has needs. What is the BEST action?",
+   "o": [
+    "Change the diagnosis so the plan will pay",
+    "File an appeal and plan with the client for continued care",
+    "End services at the last approved session without discussion"
+   ],
+   "a": 1,
+   "why": "Advocate through the appeal and plan for continuity. Changing a diagnosis for payment is fraud; abrupt ending risks abandonment."
+  },
+  {
+   "lvl": "recall",
+   "q": "Hospice care under Medicare is generally for patients with a prognosis of:",
+   "o": [
+    "One year or less",
+    "Six months or less",
+    "Three months or less"
+   ],
+   "a": 1,
+   "why": "Hospice eligibility usually requires certification of a prognosis of six months or less if the illness runs its normal course."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker is leaving her agency in one month. What should she do with her current clients?",
+   "o": [
+    "Tell them on her last day",
+    "Tell them promptly, review progress, and help them transfer to another worker",
+    "Close all cases so the new worker starts fresh"
+   ],
+   "a": 1,
+   "why": "NASW 1.17: when leaving, inform clients promptly and help with the transition, considering their needs and preferences."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client tells the social worker that his ex-wife \"will get what she deserves\" this weekend and that he bought a gun yesterday. He has a history of domestic violence. What should the social worker do FIRST?",
+   "o": [
+    "Keep the information confidential",
+    "Take protective action according to state law, such as notifying law enforcement",
+    "Schedule another session next week to explore his anger"
+   ],
+   "a": 1,
+   "why": "A specific threat, an identifiable victim, means, and history show a serious, foreseeable and imminent risk. Confidentiality yields; the social worker takes protective steps allowed by law (in Texas, informing law enforcement or medical personnel)."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A social worker in a rural town is the only provider of a needed service. A new client is her child's soccer coach. What is the MOST appropriate action?",
+   "o": [
+    "Refuse to serve the client",
+    "Serve the client after discussing boundaries, consulting a supervisor and documenting",
+    "Serve the client and keep the overlap private, even from the supervisor"
+   ],
+   "a": 1,
+   "why": "When a dual relationship cannot be avoided and referral is not realistic, the social worker sets clear boundaries, consults and documents. Refusing leaves the client without services; hiding it removes safeguards."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
