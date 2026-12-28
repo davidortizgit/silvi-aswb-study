@@ -1,0 +1,542 @@
+{
+ "code": "IC",
+ "name": "Diversity and social justice",
+ "area": "I. Values and ethics (35% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IC-1",
+   "title": "Anti-oppressive and anti-racist approaches",
+   "body": "\n## What these approaches mean\n**Oppression** is the systematic mistreatment of groups through unequal power: in laws, institutions, culture and everyday interactions. **Anti-oppressive practice** asks social workers to look beyond the individual problem to the structures that create it, and to share power with clients. **Anti-racist practice** is a form of anti-oppressive practice focused on racism: not only avoiding racist acts, but **actively identifying and challenging racism** at every level.\n\nThe 2021 NASW Code revision and the NASW **Standards and Indicators for Cultural Competence (2015)** make this part of ethical practice: social workers must take action against oppression, racism, discrimination and inequities, and recognize their own privilege.\n\n## Levels of racism and oppression\n- **Individual (interpersonal):** prejudice and discrimination between people (a slur, refusing service).\n- **Institutional:** policies and practices of organizations that create unequal outcomes, even without intent (for example, school discipline rules that suspend Black students at much higher rates).\n- **Structural (systemic):** the way many institutions together, across history, keep inequality in place (for example, redlining in housing, which still shapes neighborhood wealth and school funding).\n- **Internalized:** when oppressed people come to believe negative messages about their own group (more in IC-8).\n\n## Principles of anti-oppressive practice\n- **Critical self-reflection:** examine your own social position, assumptions and biases.\n- **Structural analysis:** ask how poverty, racism, sexism, ableism or immigration policy contribute to the client's situation, rather than blaming the client.\n- **Power sharing:** treat the client as the expert on their own life; make decisions with clients, not for them; be transparent about your role and power.\n- **Empowerment:** help clients gain control over their lives and connect personal problems with collective action.\n- **Advocacy and social action:** challenge unfair policies in the agency and in society.\n- **Cultural humility:** a lifelong process of learning from clients about their culture, rather than claiming to be an expert (\"cultural competence\" is still the term in many standards).\n\n## Anti-racist practice in an agency\n- Collect and examine data by race (for example, who is referred to child protective services, who gets services).\n- Review policies for unequal effects.\n- Hire and promote diverse staff; train staff on bias.\n- Involve community members in decisions.\n\n## How this looks in practice\nA social worker notices that Black families in her county are reported for \"neglect\" more often than white families in similar poverty. Rather than accepting this as a difference in parenting, she raises it with her supervisor, reviews the data with the team, and joins an agency workgroup that changes screening practices so poverty alone is not treated as neglect.\n\n## Exam habits\n- Prefer answers that **look at systems** and **share power**, rather than blaming the client.\n- Anti-racist means **active** steps, not only \"being neutral.\"\n- Self-reflection on the worker's bias is often the first step.\n\n## Reflect\nHow does racism in the US compare with discrimination you saw in Argentina (for example, toward Indigenous peoples, migrants from neighboring countries or people living in villas)?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Agency policies that produce unequal outcomes for racial groups, even without intent, are an example of:",
+     "o": [
+      "Individual racism",
+      "Institutional racism",
+      "Internalized racism"
+     ],
+     "a": 1,
+     "why": "Institutional racism comes from the policies and practices of organizations."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker realizes that her agency's requirement to show a photo ID excludes many undocumented clients from services. What is the BEST anti-oppressive response?",
+     "o": [
+      "Follow the policy since it applies to everyone",
+      "Raise the issue and advocate for alternative ways to verify identity",
+      "Help clients get fake IDs"
+     ],
+     "a": 1,
+     "why": "Anti-oppressive practice examines how policies exclude groups and works to change them through proper channels. Treating everyone \"the same\" can still be unfair; illegal actions are never acceptable."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A white social worker is told by a Black client, \"You can't understand what I go through.\" What is the MOST appropriate response?",
+     "o": [
+      "Insist that she understands because she has worked with many Black clients",
+      "Acknowledge the difference in experience and invite the client to share what it is like for him",
+      "Refer the client to a Black social worker immediately"
+     ],
+     "a": 1,
+     "why": "Cultural humility means acknowledging the limits of one's experience and letting the client be the expert. Insisting dismisses the client; referring may be an option if the client wants it, but not as an automatic first step."
+    }
+   ]
+  },
+  {
+   "id": "IC-2",
+   "title": "Social, racial, environmental and economic justice",
+   "body": "\n## Justice is a core value\n**Social justice** is one of the six NASW core values: social workers challenge injustice and pursue change with and on behalf of vulnerable and oppressed people. The exam outline lists four related ideas.\n\n## Social justice\nFair distribution of **rights, opportunities and resources** in society, and meaningful participation in decisions. Common frameworks:\n- **Distributive justice:** how goods and burdens are shared. John Rawls argued that inequalities are fair only if they benefit the least advantaged.\n- **Procedural justice:** fair processes (equal access to courts, voting, appeals).\n- **Human rights:** the Universal Declaration of Human Rights (1948) lists civil, political, economic, social and cultural rights. Social work's global definition (IFSW) also names human rights and social justice as central.\n\n## Racial justice\nThe fair treatment of all racial and ethnic groups, and repair of historic harms: slavery, segregation (Jim Crow laws), redlining, Indigenous land loss, Chinese Exclusion, Japanese American internment, discrimination against Latino communities. Racial justice work looks at **outcomes**: gaps in income, wealth, health, education and incarceration, and the policies that create them. Key distinction: **equality** gives everyone the same; **equity** gives people what they need to reach fair outcomes.\n\n## Environmental justice\nAll people have the right to a clean and safe environment, and no group should carry an unfair share of pollution or environmental risk. In the US, toxic waste sites, highways, factories and poor water systems are more often placed near low-income communities and communities of color. A well-known example: the **Flint, Michigan water crisis** (2014), where a mostly Black city was exposed to lead in drinking water. Climate change also hits poor communities first (more in IIA).\n\n## Economic justice\nFair access to work, income and economic security: a living wage, fair labor practices, affordable housing, access to banking and credit, and a social safety net. Social workers address poverty as a **structural** issue, not only a personal failure.\n\n## What social workers do\n- **Micro:** help clients access benefits, legal aid, fair housing protections.\n- **Mezzo:** organize groups and communities, change agency practices.\n- **Macro:** policy advocacy, coalitions, testimony, voter registration, research that documents inequality.\n\n## How this looks in practice\nResidents of a neighborhood near a chemical plant report high rates of asthma among children. A community social worker helps parents document health problems, connects them with environmental health researchers, and supports them in presenting their findings at a city council meeting.\n\n## Exam habits\n- Match the example to the type of justice: pollution near poor neighborhoods = **environmental**; wage theft = **economic**; unequal policing = **racial**.\n- Equity is not the same as equality.\n- Justice work combines helping the individual and changing the system.\n\n## Reflect\nArgentina has a strong tradition of human rights movements (for example, the Madres de Plaza de Mayo). How does that experience connect with US social justice work?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Giving each person what they need to reach a fair outcome, rather than the same resources for everyone, describes:",
+     "o": [
+      "Equality",
+      "Equity",
+      "Assimilation"
+     ],
+     "a": 1,
+     "why": "Equity adjusts for different needs and barriers; equality treats everyone the same."
+    },
+    {
+     "lvl": "application",
+     "q": "A community near a waste incinerator has high rates of respiratory illness. Residents are mostly low-income immigrants. This situation is MOST related to:",
+     "o": [
+      "Environmental justice",
+      "Procedural justice",
+      "Distributive justice only"
+     ],
+     "a": 0,
+     "why": "The unfair concentration of pollution in poor and minority communities is an environmental justice issue."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A social worker at a food bank sees the same working families returning every month because their wages do not cover rent and food. What is the BEST way to address economic justice here?",
+     "o": [
+      "Limit visits so more families can be served",
+      "Continue food assistance while joining advocacy for higher wages and affordable housing",
+      "Teach families to budget better"
+     ],
+     "a": 1,
+     "why": "The pattern points to structural causes (low wages, high rents). The best response meets immediate needs and works for policy change. Budgeting help alone treats a structural problem as an individual failure."
+    }
+   ]
+  },
+  {
+   "id": "IC-3",
+   "title": "Culture, race, ethnicity, sexual orientation, gender and intersectionality",
+   "body": "\n## Why identity matters in practice\nWho a person is (and how society treats them) shapes their behavior, beliefs, help-seeking, family roles and experiences of stress. Social workers must understand these influences without stereotyping.\n\n## Key terms\n- **Culture:** shared values, beliefs, customs, language and ways of life of a group. Culture is learned and changes over time. Not everyone in a group holds the same culture.\n- **Race:** a social category based mainly on physical appearance, with no biological basis, but with real social consequences (racism).\n- **Ethnicity:** shared national origin, ancestry, language or traditions (for example, Mexican American, Puerto Rican). In US forms, \"Hispanic or Latino\" is an **ethnicity**, and people of any race can be Latino.\n- **Sexual orientation:** emotional, romantic and sexual attraction (lesbian, gay, bisexual, heterosexual, asexual, and others).\n- **Gender identity:** a person's internal sense of their gender (woman, man, nonbinary and others), which may or may not match the sex assigned at birth. **Transgender** people have a gender identity different from the sex assigned at birth; **cisgender** people do not.\n- **Gender expression:** how a person shows gender (clothing, voice, behavior).\n- **Intersectionality:** a term from legal scholar **Kimberlé Crenshaw (1989)**. People hold several identities at once (race, gender, class, sexuality, disability, immigration status), and these combine to create unique experiences of privilege and oppression. A Black immigrant woman's experience is not simply \"Black\" plus \"woman\" plus \"immigrant.\"\n\n## How identity shapes behavior and attitudes\n- **Help-seeking:** stigma about mental health, distrust of institutions after discrimination, preference for family, church or traditional healers.\n- **Family roles and decision-making:** individualistic vs. collectivist values; role of elders; gender roles.\n- **Communication:** eye contact, directness, emotional expression and personal space vary by culture.\n- **Identity formation:** minority stress (chronic stress from stigma and discrimination) affects LGBTQ+ people and racial minorities; coming out is a process; racial and ethnic identity develop over the lifespan (models in IIA).\n\n## Practice principles\n- Ask, do not assume. Use the client's own words for their identity, and their **name and pronouns**.\n- Avoid stereotypes: within-group differences are often greater than between-group differences.\n- Do not make identity the problem: being gay or transgender is not a disorder; conversion therapy is harmful and opposed by NASW.\n- Consider how identity affects the presenting problem and the client's strengths (community, faith, resilience).\n- Examine your own reactions and values.\n\n## How this looks in practice\nA 16-year-old tells a school social worker that he is gay and afraid his religious parents will reject him. The social worker affirms him, explores his supports and safety, respects his control over whether and when to come out, and does not tell his parents without his consent unless there is a safety emergency.\n\n## Exam habits\n- **Intersectionality** = several identities combining.\n- Answers that **ask the client** about their identity and meaning beat answers based on group generalizations.\n- Affirm LGBTQ+ identities; never try to change them.\n\n## Reflect\nHow did your own identities (nationality, language, gender, religion) shape how clients saw you in Argentina? How might that change in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The concept that a person's multiple identities combine to create unique experiences of privilege and oppression is:",
+     "o": [
+      "Acculturation",
+      "Intersectionality",
+      "Assimilation"
+     ],
+     "a": 1,
+     "why": "Intersectionality, a term from Kimberlé Crenshaw, describes how identities interact."
+    },
+    {
+     "lvl": "application",
+     "q": "A new client's intake form lists a female name, but the client introduces himself as Daniel and uses he/him pronouns. What should the social worker do?",
+     "o": [
+      "Use the name on the form until it is legally changed",
+      "Use the name Daniel and he/him pronouns",
+      "Ask the client to explain why he changed his name"
+     ],
+     "a": 1,
+     "why": "Respect the client's identity by using his name and pronouns. Records can note the legal name where required."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A Mexican American mother says she must consult her husband and her mother-in-law before agreeing to a service plan for her child. What is the BEST response by the social worker?",
+     "o": [
+      "Explain that, in the US, the parent who comes to the office decides",
+      "Respect the family's decision-making process and offer to meet with the family members she chooses",
+      "Assume she is being controlled and screen for domestic violence first"
+     ],
+     "a": 1,
+     "why": "Collective decision-making is a valid cultural value, and the client chose it. The social worker adapts to the family's process. Assuming abuse based on culture is stereotyping, though the worker stays alert to real signs of risk."
+    }
+   ]
+  },
+  {
+   "id": "IC-4",
+   "title": "Accessibility: language, physical and cultural access",
+   "body": "\n## Access is a right\nServices that clients cannot reach, understand or use are not really available. US law requires access:\n- **Title VI of the Civil Rights Act (1964):** agencies that receive federal money must provide meaningful access to people with **limited English proficiency (LEP)**, usually through free interpreters and translated documents.\n- **Americans with Disabilities Act (ADA, 1990)** and **Section 504 of the Rehabilitation Act (1973):** require **reasonable accommodations** and accessible buildings, communication and programs for people with disabilities.\n\n## Language access\n- Use **qualified interpreters** (trained, bound by confidentiality), in person, by phone or by video. Do not use children, family members or untrained staff, except briefly in emergencies.\n- **Interpreting** is spoken or signed; **translation** is written.\n- Speak **to the client**, not to the interpreter (\"How are you feeling?\" not \"Ask her how she feels\"). Use short sentences; allow time.\n- Translate key documents (consent forms, notices). Check literacy, even in the client's language.\n- Brief the interpreter beforehand; watch for cultural concepts that do not translate directly.\n\n## Deaf and hard of hearing clients\n- **American Sign Language (ASL)** is a full language with its own grammar, not English on the hands. Many Deaf people read English as a second language.\n- **Deaf** with a capital D refers to Deaf culture and community; many see deafness as a cultural identity, not a disability.\n- Provide a **certified ASL interpreter**; do not rely on lip-reading or written notes for complex conversations. Ask the client what communication method they prefer (ASL, captioning, CART, written).\n\n## Physical access\nRamps, elevators, accessible restrooms and parking, home visits or telehealth for clients who cannot travel, materials in large print or braille, service animals allowed. Schedule with transportation in mind.\n\n## Neurodiversity\n**Neurodiversity** is the idea that differences such as autism, ADHD and dyslexia are natural variations in how brains work, not only deficits. Practice:\n- Ask about preferences: some people prefer **identity-first** language (\"autistic person\"), others **person-first** (\"person with autism\").\n- Adjust the environment: reduce noise and bright lights, give written agendas, allow breaks, be direct and concrete, allow extra processing time.\n- Focus on strengths and supports, not \"fixing\" the person.\n\n## Cultural access\nServices must also feel safe and relevant: staff who reflect the community, culturally appropriate materials, respect for religious practices and family roles, flexible hours for working families, and outreach through trusted places (churches, community centers).\n\n## How this looks in practice\nA Deaf father is called to a meeting at his son's school about behavior. The school social worker arranges a certified ASL interpreter in advance, seats the interpreter near the speaker so he can see both, speaks directly to the father, and sends a written summary afterward.\n\n## Exam habits\n- **Qualified interpreter**, never a child.\n- ASL is a language; Deaf culture is respected.\n- Ask the client what accommodation they need.\n\n## Reflect\nYou are a bilingual professional. What do you need to remember about your own role if a Spanish-speaking client asks you to interpret for them at another office?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which law requires agencies receiving federal funds to provide meaningful access to people with limited English proficiency?",
+     "o": [
+      "Title VI of the Civil Rights Act",
+      "The Patient Self-Determination Act",
+      "FERPA"
+     ],
+     "a": 0,
+     "why": "Title VI bans national origin discrimination, which includes failing to provide language access."
+    },
+    {
+     "lvl": "application",
+     "q": "When working with an interpreter, the social worker should:",
+     "o": [
+      "Speak directly to the client",
+      "Speak to the interpreter in the third person (\"Ask him...\")",
+      "Summarize long statements to save time"
+     ],
+     "a": 0,
+     "why": "Speak to the client directly, in the first person, so the client remains the focus."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "An autistic adult arrives for an intake appointment, covers his ears in the busy waiting room, and seems distressed. What should the social worker do FIRST?",
+     "o": [
+      "Begin the intake right away so he can leave sooner",
+      "Offer a quieter space and ask what would help him feel comfortable",
+      "Call his caregiver to calm him down"
+     ],
+     "a": 1,
+     "why": "Adjusting the environment and asking the client about his needs respects him as the expert on himself. Rushing ignores the distress; calling a caregiver without asking treats him as unable to speak for himself."
+    }
+   ]
+  },
+  {
+   "id": "IC-5",
+   "title": "Social justice, truth and reconciliation, and restorative practices",
+   "body": "\n## Working with historically oppressed communities\nSome communities carry harm from history that is still present: Native American and Alaska Native nations, African Americans, Mexican Americans in the Southwest, Japanese Americans, and others. Social workers need to understand that history, the distrust it creates, and approaches that try to repair harm.\n\n## Historical trauma\n**Historical trauma** (Maria Yellow Horse Brave Heart) is cumulative emotional and psychological wounding across generations from massive group trauma, such as genocide, slavery, forced removal and boarding schools. Effects can include grief, depression, substance use and distrust of institutions. (Intergenerational trauma is also in IIA.)\n\n## US history that matters for practice\n- **Indian boarding schools** (late 1800s to mid-1900s): Native children were removed from families and punished for speaking their languages. Social workers and child welfare agencies were part of later removals of Native children, which led to the **Indian Child Welfare Act (1978)**.\n- **Slavery, Jim Crow segregation and redlining**, with lasting effects on wealth, health and trust.\n- **The Tuskegee syphilis study (1932 to 1972):** Black men were denied treatment for research; a key reason for distrust of medical systems.\n- **Social work's own role:** NASW issued an apology in 2021 for the profession's past support of racist practices.\n\n## Truth and reconciliation\nA **truth and reconciliation** process publicly documents past injustices, listens to survivors, acknowledges responsibility and works toward repair. Examples: South Africa's Truth and Reconciliation Commission after apartheid; Canada's TRC (2015) on Indigenous residential schools, with 94 Calls to Action; the US Department of the Interior's Federal Indian Boarding School Initiative (2021 to 2024). The ASWB is a US and Canadian organization, which is why this term is in the outline.\n\n## Restorative practices\n**Restorative justice** focuses on repairing harm and relationships rather than only punishment. It asks: Who was harmed? What do they need? Who is responsible for repairing it?\n- Formats: **restorative circles** (talking circles, an Indigenous practice), victim-offender dialogue, family group conferencing, peace-making circles.\n- Used in schools (as an alternative to suspension), juvenile justice and communities.\n- Principles: voluntary participation, accountability, voice for those harmed, community involvement.\n\n## Practice principles\n- Learn the history of the community you serve.\n- Acknowledge past harm by institutions, including social work, when relevant.\n- Respect **tribal sovereignty** and traditional healing; involve community leaders.\n- Build trust slowly; be transparent; follow through.\n\n## How this looks in practice\nA middle school replaces automatic suspension for fights with restorative circles. The school social worker facilitates a circle where the students involved, a teacher and family members talk about what happened, how it affected each person, and what will be done to repair the harm.\n\n## Exam habits\n- **Restorative** = repair harm and relationships; **punitive** = punishment only.\n- Historical trauma explains present-day distrust; respond with respect and transparency, not frustration.\n- Truth and reconciliation = truth-telling, acknowledgment, repair.\n\n## Reflect\nArgentina had its own truth-telling process after the dictatorship (CONADEP and the \"Nunca Más\" report). How does that compare with the processes described here?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which approach focuses on repairing harm and relationships rather than only punishing the offender?",
+     "o": [
+      "Restorative justice",
+      "Zero tolerance",
+      "Retributive justice"
+     ],
+     "a": 0,
+     "why": "Restorative justice centers the needs of those harmed and accountability for repair."
+    },
+    {
+     "lvl": "application",
+     "q": "A Native American family is reluctant to work with a child welfare social worker and says, \"Your agency took our grandparents' generation away.\" What is the BEST response?",
+     "o": [
+      "Explain that the agency has changed and the family has nothing to fear",
+      "Acknowledge the history and its impact, and explain the family's rights, including under the Indian Child Welfare Act",
+      "Document the family as uncooperative"
+     ],
+     "a": 1,
+     "why": "Acknowledging historical trauma builds trust; informing the family of ICWA rights respects tribal protections. Dismissing the history or labeling the family harms engagement."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "After a racist incident at a high school, the principal asks the school social worker to help the school respond. What is the MOST appropriate approach?",
+     "o": [
+      "Suspend the students involved and avoid discussing it",
+      "Facilitate restorative processes that include those harmed, while supporting school-wide policy and education efforts",
+      "Hold a single assembly about kindness"
+     ],
+     "a": 1,
+     "why": "A restorative response gives voice to those harmed and holds people accountable, and school-wide changes address the climate. Silence or a one-time assembly does not repair harm."
+    }
+   ]
+  },
+  {
+   "id": "IC-6",
+   "title": "Cultural impacts of exploitation: financial, immigration status, trafficking, MMIW",
+   "body": "\n## Exploitation targets vulnerability\nExploitation is using another person for profit or control. It targets people with less power: immigrants, people in poverty, Indigenous women, youth in foster care, older adults, people with disabilities, LGBTQ+ youth who are homeless. Culture and legal status can make people easier to exploit and harder to protect.\n\n## Financial exploitation\n- Misusing someone's money or property: theft, scams, forced loans, coerced changes to wills or deeds.\n- Common targets: older adults, people with cognitive impairment, immigrants unfamiliar with US systems (for example, \"notario\" fraud, where fake legal advisers charge immigrants for invalid immigration services).\n- Financial exploitation of older or disabled adults is **reportable** to Adult Protective Services.\n\n## Exploitation based on immigration status\n- Employers may withhold wages, take passports, or threaten to call immigration authorities.\n- Abusive partners may threaten deportation or refuse to file immigration papers (a form of domestic violence).\n- Fear of deportation keeps victims from calling police or seeking services.\n- Protections exist: **VAWA self-petitions** for abused spouses of citizens or permanent residents; **U visas** for victims of certain crimes who help law enforcement; **T visas** for trafficking victims.\n\n## Human trafficking\nUnder the federal **Trafficking Victims Protection Act (2000)**, trafficking is the use of **force, fraud or coercion** to make a person perform labor or commercial sex.\n- **Sex trafficking:** commercial sex induced by force, fraud or coercion, or **any commercial sex involving a minor under 18**, regardless of force.\n- **Labor trafficking:** forced work in agriculture, construction, restaurants, domestic work, factories.\n- Trafficking does not require crossing borders; US citizens can be trafficked.\n- Warning signs: someone else controls their documents, money or movement; they cannot leave the job; signs of abuse; scripted answers; a minor with an older \"boyfriend\" and expensive gifts; living at the workplace.\n- Response: **safety first**, trauma-informed, non-judgmental; connect with specialized services and the **National Human Trafficking Hotline (1-888-373-7888)**; report minors to child protective services; respect adult victims' choices about law enforcement.\n\n## Missing and Murdered Indigenous Women (MMIW)\nNative American and Alaska Native women and girls go missing and are murdered at much higher rates than other groups, and cases are often under-investigated because of jurisdiction gaps between tribal, state and federal police, poor data, and racism. Social workers should know this context, support families, and advocate for better data and coordinated responses. MMIW is also called MMIP (people) or MMIWG2S (including girls and Two-Spirit people).\n\n## How this looks in practice\nA young woman from Honduras comes to a clinic with her \"employer,\" who answers all questions for her. The social worker finds a way to speak with her alone, with a qualified interpreter, asks gentle screening questions about her work and freedom to leave, and offers trafficking resources while respecting her pace and safety.\n\n## Exam habits\n- Any commercial sex involving a minor = **trafficking**.\n- Speak with possible victims **alone**, with a qualified interpreter, and focus on safety.\n- Immigration status does not remove a person's right to protection.\n\n## Reflect\nArgentina passed an anti-trafficking law (Ley 26.364) and has had high-profile cases. What signs did you learn to recognize there?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Under US federal law, commercial sex involving a person under 18 is:",
+     "o": [
+      "Trafficking only if force is used",
+      "Trafficking regardless of force, fraud or coercion",
+      "Not trafficking if the minor agreed"
+     ],
+     "a": 1,
+     "why": "Any commercial sex act involving a minor is sex trafficking under the TVPA, regardless of consent or force."
+    },
+    {
+     "lvl": "application",
+     "q": "An older client tells the social worker that her nephew has been withdrawing money from her account and pressuring her to sign over her house. What should the social worker do?",
+     "o": [
+      "Tell her to talk to her nephew",
+      "Report suspected financial exploitation to Adult Protective Services",
+      "Wait until she has lost money before acting"
+     ],
+     "a": 1,
+     "why": "Financial exploitation of an older adult is reportable to Adult Protective Services."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A man who works on a farm comes to a clinic with injuries. His supervisor waits in the room and answers for him. He seems afraid. What should the social worker do FIRST?",
+     "o": [
+      "Ask the supervisor about the working conditions",
+      "Find a way to speak with the man privately, with an interpreter if needed",
+      "Call immigration authorities to check his status"
+     ],
+     "a": 1,
+     "why": "These are warning signs of labor trafficking. Speaking with him alone and safely is the first step. Questioning the supervisor alerts a possible trafficker; calling immigration could endanger the victim and discourage help-seeking."
+    }
+   ]
+  },
+  {
+   "id": "IC-7",
+   "title": "Privilege and bias: implicit bias and microaggressions",
+   "body": "\n## Privilege\n**Privilege** is unearned advantage that people receive because of their group membership: race, gender, class, sexual orientation, ability, citizenship, language. People with privilege often do not notice it, because it feels normal. Peggy McIntosh's essay \"White Privilege: Unpacking the Invisible Knapsack\" (1989) gave everyday examples, such as being able to find \"flesh-colored\" bandages that match your skin, or not being followed in stores.\n\nPrivilege does not mean a person's life is easy; it means certain obstacles are absent because of that identity. Most people have privilege in some areas and not in others (an intersectional view).\n\n## Bias\n- **Explicit bias:** conscious attitudes and beliefs about a group.\n- **Implicit (unconscious) bias:** automatic associations we are not aware of, which can affect our decisions even when we consciously believe in equality. Measured, for example, by the **Implicit Association Test (IAT)**.\n- In social work, bias can affect assessments (\"This mother seems aggressive\"), risk judgments, referrals, diagnoses and how much a client is believed.\n\n## Microaggressions\nDerald Wing Sue defines **microaggressions** as brief, everyday slights or insults, intentional or not, that send hostile or negative messages to people of marginalized groups. Three types:\n- **Microassaults:** conscious, explicit attacks (a slur, a racist joke). Closest to \"old-fashioned\" racism.\n- **Microinsults:** subtle rudeness or insensitivity, often unconscious (\"You speak English so well!\" to a US-born Latino; assuming a woman doctor is a nurse).\n- **Microinvalidations:** comments that deny or dismiss the person's experience (\"I don't see color,\" \"Everyone has the same opportunities,\" \"Where are you really from?\").\n\nEach one may seem small, but they add up and cause stress, anger and distrust.\n\n## What social workers do\n- **Self-awareness:** reflect on your own privilege and assumptions; take bias trainings; seek supervision.\n- **Slow down decisions:** use structured assessment tools and clear criteria to reduce the effect of implicit bias.\n- **When you commit a microaggression:** acknowledge it, apologize without defensiveness, and learn. Do not explain your intent at length: impact matters more than intent.\n- **When a client reports microaggressions:** validate the experience, explore its impact, and help with coping and advocacy.\n- **Challenge bias** in colleagues and agency practices.\n\n## How this looks in practice\nIn a team meeting, a colleague describes a client as \"articulate for someone from that neighborhood.\" The social worker later talks with the colleague privately, explains how the comment can sound, and suggests describing the client's skills without the comparison.\n\n## Exam habits\n- \"I don't see color\" = **microinvalidation**.\n- The first step with your own bias is **self-awareness** and supervision.\n- When a client names a microaggression by the worker: **acknowledge and repair**.\n\n## Reflect\nAs a Latina immigrant in Texas, you may experience microaggressions yourself. How might that help you understand clients, and what support will you need?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Saying \"I don't see color, I treat everyone the same\" is an example of a:",
+     "o": [
+      "Microassault",
+      "Microinvalidation",
+      "Microinsult"
+     ],
+     "a": 1,
+     "why": "It denies the person's racial experience, which is a microinvalidation."
+    },
+    {
+     "lvl": "application",
+     "q": "A client tells the social worker that a comment she made in the last session felt racist. What should the social worker do?",
+     "o": [
+      "Explain that she did not mean it that way",
+      "Acknowledge the impact, apologize and invite the client to say more",
+      "Change the subject to the client's goals"
+     ],
+     "a": 1,
+     "why": "Impact matters more than intent. Acknowledging and repairing protects the relationship."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A child welfare unit notices that its workers rate Black parents as \"high risk\" more often than white parents with similar case facts. What is the BEST response?",
+     "o": [
+      "Tell workers to be more careful",
+      "Review the data, provide bias training and adopt structured decision-making tools",
+      "Stop recording race in case files"
+     ],
+     "a": 1,
+     "why": "Implicit bias is best reduced by awareness plus structured tools and clear criteria. Hiding race data removes the ability to see the problem."
+    }
+   ]
+  },
+  {
+   "id": "IC-8",
+   "title": "Power differential and racial privilege; internalized superiority and inferiority",
+   "body": "\n## Power in the helping relationship\nEvery helping relationship includes a **power differential**: the social worker controls access to services, writes records, may make reports, and has professional authority. When the worker belongs to a dominant group (for example, white, US-born, English-speaking, middle class) and the client belongs to a marginalized group, that power gap grows. Clients may feel they must agree, hide problems, or distrust the worker.\n\n## Racial privilege and structural power\nRacial privilege works through systems: who owns homes, who is policed, whose schools are funded, whose pain is believed in hospitals. Social workers work inside these systems (child welfare, courts, hospitals), so they can either reinforce or reduce racial inequity.\n\n## Internalized oppression\n- **Internalized racial inferiority (internalized racism):** when people of color come to believe, often unconsciously, the negative messages society sends about their group. Signs: preferring lighter skin, rejecting one's own language or culture, low expectations for oneself or one's children, distrust of professionals from one's own group.\n- **Internalized racial superiority:** when white people (or members of any dominant group) unconsciously believe their group's norms are normal, correct or better. Signs: seeing one's own culture as \"standard,\" expecting others to adapt, feeling entitled to comfort in conversations about race.\n- Both come from living in the same racist system. Recognizing them is part of anti-racist practice.\n\n## Colorism and other forms\n**Colorism** is discrimination based on skin tone, often within the same ethnic group (common in Latin American and US communities). Internalized oppression also exists for other identities: internalized homophobia, sexism, ableism.\n\n## Reducing the power gap in practice\n- **Name it:** be open about your role, what you must report, and what the client controls.\n- **Collaborate:** make plans together; ask for the client's feedback on how the work is going.\n- **Strengths-based language** in records and conversations.\n- **Recognize resistance as possibly self-protection**: distrust may be a reasonable response to past experiences with institutions.\n- **Support positive identity**: connect clients with culturally affirming communities, history and role models; help clients examine negative beliefs about their group.\n\n## How this looks in practice\nA Latina teenager says she wants to lighten her skin and refuses to speak Spanish at home because \"it sounds ignorant.\" The school social worker explores where these beliefs came from, validates the pressure she feels, and connects her with a Latino student group and mentors who model pride in bilingual identity.\n\n## Exam habits\n- Distrust from a marginalized client is often a **reasonable reaction**, not \"resistance\" to confront.\n- Internalized racism = a person of color believing negative messages about their **own** group.\n- Reduce power gaps through **transparency and collaboration**.\n\n## Reflect\nIn Argentina, how was skin color or origin (for example, being \"morocho\" or from a neighboring country) linked to status? How might that shape your work with Latino clients in Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "When members of an oppressed group come to believe negative stereotypes about their own group, it is called:",
+     "o": [
+      "Internalized racial inferiority",
+      "Implicit bias of the worker",
+      "Acculturation"
+     ],
+     "a": 0,
+     "why": "Internalized racial inferiority (internalized racism) is accepting negative societal messages about one's own group."
+    },
+    {
+     "lvl": "application",
+     "q": "At intake, a Black client says very little and agrees with everything the white social worker suggests. What should the social worker consider FIRST?",
+     "o": [
+      "That the client is unmotivated",
+      "That the power differential may make the client hesitant to speak openly",
+      "That the client has a communication disorder"
+     ],
+     "a": 1,
+     "why": "The power gap, increased by racial difference, can lead clients to comply on the surface. The worker addresses it by being transparent and inviting the client's views."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A Mexican American father says his son should avoid speaking Spanish at school so he will \"be taken seriously like the white kids.\" The son is ashamed of his heritage. What is the BEST response by the school social worker?",
+     "o": [
+      "Agree that English-only will help the boy succeed",
+      "Explore the father's experiences and goals, and support both school success and pride in the family's language and culture",
+      "Tell the father that his beliefs are racist"
+     ],
+     "a": 1,
+     "why": "The father's view likely reflects internalized messages and real experiences of discrimination. Exploring with empathy and supporting a bicultural identity respects the family and helps the child. Labeling the father would shut down the conversation."
+    }
+   ]
+  },
+  {
+   "id": "IC-9",
+   "title": "Globalization, immigration, and refugee or immigration status",
+   "body": "\n## Why it matters in Texas\nTexas has one of the largest immigrant populations in the US, including many mixed-status families. Immigration status affects access to services, family stress, mental health and safety. You also bring your own immigration experience to this topic.\n\n## Key immigration categories\n- **Refugee:** a person outside their country who cannot return because of a well-founded fear of persecution (race, religion, nationality, political opinion or social group). Refugees are approved **before** arriving in the US and receive resettlement services.\n- **Asylum seeker / asylee:** a person who asks for protection **after** arriving in the US or at the border. An asylee has been granted asylum.\n- **Lawful permanent resident (green card holder).**\n- **Undocumented:** living in the US without legal status (entered without inspection or overstayed a visa).\n- **DACA:** Deferred Action for Childhood Arrivals, temporary protection from deportation and work permits for some people brought to the US as children.\n- **TPS:** Temporary Protected Status for people from countries with conflict or disasters.\n- **Mixed-status family:** members with different statuses (for example, undocumented parents with US-citizen children).\n\n## Effects on clients and services\n- **Eligibility:** many federal benefits are limited by status (for example, most undocumented adults cannot receive Medicaid or SNAP), but children who are citizens can. Emergency medical care, public K-12 education and some programs are available regardless of status.\n- **Fear:** fear of deportation stops families from seeking health care, reporting crimes or applying for benefits for eligible children. **\"Public charge\"** concerns (fear that using benefits will hurt a future green card application) also reduce use.\n- **Trauma:** pre-migration (war, violence), migration journey (assault, detention), and post-migration (discrimination, family separation).\n- **Acculturation stress:** pressure of adapting to a new culture. John Berry's model: **integration** (keep heritage and join new culture, usually healthiest), **assimilation** (give up heritage), **separation** (keep heritage, avoid new culture), **marginalization** (lose both).\n- **Generational conflict:** children often acculturate faster, become language brokers for parents, and roles reverse.\n\n## Globalization\nGlobalization connects economies and cultures worldwide. Effects: migration for work, transnational families (members in more than one country, sending remittances), global supply chains that create exploitation, and spread of ideas and technology. Social workers may need to coordinate services across borders.\n\n## Practice principles\n- Do not ask about immigration status unless it is **needed** for the service; explain why if you ask, and protect the information.\n- Know which services are open to everyone, and refer to reputable **immigration legal services** (not \"notarios\").\n- Use interpreters; respect cultural healing practices.\n- Assess trauma and strengths (resilience, faith, community networks).\n- Advocate against policies that separate families or deny basic services.\n\n## How this looks in practice\nAn undocumented mother is afraid to apply for Medicaid for her US-born son, who has asthma. The social worker explains that the child is eligible as a citizen, that applying for the child does not require the mother's status information, connects her with a trusted legal aid clinic for her questions about public charge, and helps with the application.\n\n## Exam habits\n- Refugee = approved abroad; asylum seeker = asks in or at the US.\n- **Integration** is the healthiest acculturation strategy in Berry's model.\n- Collect immigration status only when necessary, and protect it.\n\n## Reflect\nWhat was your own acculturation path like? Where would you place yourself in Berry's model, and how can that help you with clients?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A person who applies for protection after arriving in the US, because of fear of persecution at home, is a:",
+     "o": [
+      "Refugee",
+      "Asylum seeker",
+      "Lawful permanent resident"
+     ],
+     "a": 1,
+     "why": "Asylum seekers ask for protection in the US or at the border; refugees are approved before arrival."
+    },
+    {
+     "lvl": "application",
+     "q": "A 12-year-old regularly interprets for her immigrant parents at medical and school meetings, and is falling behind in school. What should the school social worker do?",
+     "o": [
+      "Praise her for helping her family",
+      "Arrange qualified interpreters for the family and explore the stress the role is causing her",
+      "Tell the parents to learn English"
+     ],
+     "a": 1,
+     "why": "Language brokering can overload children. The social worker provides proper interpreters and addresses the child's stress."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A refugee family from Afghanistan seems withdrawn and refuses a referral for mental health counseling. They attend their mosque regularly. What is the BEST next step?",
+     "o": [
+      "Insist that counseling is necessary for trauma",
+      "Explore the family's own ways of coping and consider involving trusted community or faith supports",
+      "Close the case because they refused services"
+     ],
+     "a": 1,
+     "why": "Respecting self-determination and cultural strengths, the social worker learns how the family copes and builds on trusted supports. Counseling can be offered again later; pressuring or closing the case ignores their needs."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Who introduced the term \"intersectionality\"?",
+   "o": [
+    "Kimberlé Crenshaw",
+    "Derald Wing Sue",
+    "Peggy McIntosh"
+   ],
+   "a": 0,
+   "why": "Crenshaw coined intersectionality (1989); Sue wrote on microaggressions; McIntosh on white privilege."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker notices that her agency's office hours (9 to 5 on weekdays) make it hard for working immigrant families to attend. What is the BEST action?",
+   "o": [
+    "Tell families to take time off work",
+    "Advocate for evening or weekend hours and other flexible options",
+    "Accept that some families will miss services"
+   ],
+   "a": 1,
+   "why": "Cultural and practical access includes hours that fit clients' lives. Advocating for change addresses an institutional barrier."
+  },
+  {
+   "lvl": "recall",
+   "q": "\"Where are you really from?\" asked of a US-born Asian American is an example of a:",
+   "o": [
+    "Microinvalidation",
+    "Microassault",
+    "Restorative practice"
+   ],
+   "a": 0,
+   "why": "It denies the person's identity as an American, which is a microinvalidation (some sources also call it a microinsult)."
+  },
+  {
+   "lvl": "application",
+   "q": "A Deaf client requests services. What should the social worker arrange?",
+   "o": [
+    "A family member who knows some signs",
+    "A certified ASL interpreter, after asking the client's preferred communication method",
+    "Written notes only, to save cost"
+   ],
+   "a": 1,
+   "why": "Ask about the client's preference and provide a qualified ASL interpreter. Family members and notes are not adequate for complex communication."
+  },
+  {
+   "lvl": "recall",
+   "q": "In Berry's model of acculturation, keeping one's heritage culture while also taking part in the new culture is called:",
+   "o": [
+    "Assimilation",
+    "Integration",
+    "Marginalization"
+   ],
+   "a": 1,
+   "why": "Integration combines both cultures and is usually associated with the best well-being."
+  },
+  {
+   "lvl": "application",
+   "q": "A 15-year-old in foster care has an older \"boyfriend\" who buys her expensive gifts and has asked her to \"go on dates\" with his friends for money. What should the social worker do?",
+   "o": [
+    "Talk with her about healthy relationships at the next visit",
+    "Treat this as suspected sex trafficking and make the required reports",
+    "Ask the boyfriend about his intentions"
+   ],
+   "a": 1,
+   "why": "Commercial sex involving a minor is trafficking. Foster youth are at high risk. The social worker reports and acts on safety right away."
+  },
+  {
+   "lvl": "recall",
+   "q": "The unfair concentration of pollution and environmental hazards in low-income communities and communities of color is the focus of:",
+   "o": [
+    "Environmental justice",
+    "Procedural justice",
+    "Assimilation"
+   ],
+   "a": 0,
+   "why": "Environmental justice addresses unequal exposure to environmental harm."
+  },
+  {
+   "lvl": "application",
+   "q": "A client says that during her last hospital stay, staff ignored her complaints of pain, and she believes it was because she is Black. What should the social worker do FIRST?",
+   "o": [
+    "Tell her the staff probably were just busy",
+    "Validate her experience and explore its impact on her",
+    "Advise her not to go back to that hospital"
+   ],
+   "a": 1,
+   "why": "Validating and exploring comes first. Dismissing it is a microinvalidation; advice comes later, possibly with advocacy or a complaint if she wishes."
+  },
+  {
+   "lvl": "recall",
+   "q": "A process that publicly documents past injustices, listens to survivors and works toward repair is called:",
+   "o": [
+    "Truth and reconciliation",
+    "Utilization review",
+    "Case management"
+   ],
+   "a": 0,
+   "why": "Truth and reconciliation commissions do this, as in South Africa and Canada."
+  },
+  {
+   "lvl": "application",
+   "q": "A school is considering expelling two students who fought. The school social worker suggests a restorative circle. What is the main goal of this approach?",
+   "o": [
+    "To find out who was more at fault",
+    "To repair the harm and relationships, with accountability",
+    "To avoid any consequences"
+   ],
+   "a": 1,
+   "why": "Restorative practices focus on repairing harm and taking responsibility, not on punishment or avoiding consequences."
+  },
+  {
+   "lvl": "recall",
+   "q": "Unearned advantages that people receive because of their group membership are called:",
+   "o": [
+    "Privilege",
+    "Equity",
+    "Entitlements"
+   ],
+   "a": 0,
+   "why": "Privilege is unearned group-based advantage."
+  },
+  {
+   "lvl": "application",
+   "q": "An undocumented mother asks whether applying for food assistance for her US-citizen children will get her deported. What should the social worker do?",
+   "o": [
+    "Tell her not to apply",
+    "Explain that the children may be eligible and refer her to reputable immigration legal services for her specific questions",
+    "Report her status to immigration authorities"
+   ],
+   "a": 1,
+   "why": "The social worker gives accurate information, protects confidentiality and refers to qualified legal help. Reporting status is not the social worker's role and would harm the family."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A social worker who grew up in a wealthy family notices she feels impatient with clients who miss appointments because of transportation problems. What should she do FIRST?",
+   "o": [
+    "Close cases for clients who miss appointments",
+    "Reflect on how her own background may be shaping her reaction and discuss it in supervision",
+    "Tell clients to plan better"
+   ],
+   "a": 1,
+   "why": "Self-awareness about privilege and bias is the first step. Then she can address barriers (bus passes, telehealth) rather than blame clients."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "Members of a Native American community distrust a new county health program and few attend. What is the MOST effective way to increase participation?",
+   "o": [
+    "Increase advertising in the local newspaper",
+    "Partner with tribal leaders and community members to shape the program and how it is offered",
+    "Require attendance for families receiving benefits"
+   ],
+   "a": 1,
+   "why": "Respecting sovereignty and involving the community builds trust and makes services culturally relevant. Mandates and more advertising ignore the root cause of distrust."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A young woman tells a clinic social worker that her employer keeps her passport \"for safekeeping,\" she cannot leave the house where she works, and she has not been paid in months. She is afraid of the police. What is the BEST response?",
+   "o": [
+    "Tell her she must call the police right away",
+    "Assess her immediate safety, explain her options and connect her with specialized trafficking services, respecting her choices",
+    "Advise her to ask her employer politely for her passport"
+   ],
+   "a": 1,
+   "why": "These are signs of labor trafficking. A trauma-informed response focuses on safety, information and specialized help, and respects an adult victim's decisions about law enforcement. Confronting the employer could put her in danger."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
