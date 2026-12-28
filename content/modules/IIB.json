@@ -1,0 +1,582 @@
+{
+ "code": "IIB",
+ "name": "Assessment methods and techniques",
+ "area": "II. Assessment and planning (33% of the exam)",
+ "version": 1,
+ "minMinutes": 10,
+ "pass": 0.8,
+ "steps": [
+  {
+   "id": "IIB-1",
+   "title": "Methods of assessing risk of harm to self and others",
+   "body": "\n## Safety comes first\nWhenever there are signs of danger, assessing risk comes **before** other tasks. Social workers at every level must be able to ask about suicide and violence, judge the level of risk, and act.\n\n## Suicide risk assessment\n**Ask directly:** \"Are you thinking about killing yourself?\" Asking does **not** plant the idea or increase risk. Avoid vague questions like \"You're not thinking of hurting yourself, are you?\"\n\nAssess:\n- **Ideation:** thoughts of death or suicide, how often, how intense.\n- **Plan:** how, when, where. A specific plan raises risk.\n- **Intent:** does the person intend to act?\n- **Means:** access to the method (firearms, pills). Firearms are involved in about half of US suicides.\n- **History:** prior attempts (the strongest predictor), self-harm, family history of suicide.\n- **Risk factors:** depression, hopelessness, substance use, recent loss, chronic pain, isolation, recent discharge from psychiatric hospital, older white men, LGBTQ+ youth, veterans.\n- **Warning signs:** giving things away, saying goodbye, sudden calm after depression, researching methods.\n- **Protective factors:** reasons for living, children, faith, supports, future plans, access to care.\n\nTools: the **Columbia Suicide Severity Rating Scale (C-SSRS)**, the **PHQ-9** (item 9 asks about thoughts of death), and mnemonics like **SAD PERSONS** (Sex male, Age, Depression, Previous attempt, Ethanol, Rational thinking loss, Social supports lacking, Organized plan, No spouse, Sickness).\n\n## Responses by level of risk\n- **Low:** safety plan, supports, follow-up.\n- **Moderate:** safety plan, **means restriction** (lock up or remove guns and medications), more frequent contact, involve supports with consent, referral for clinical care.\n- **High or imminent:** do not leave the person alone; arrange emergency evaluation (crisis team, 911, emergency room); confidentiality yields.\n- A **safety plan** (Stanley-Brown) lists warning signs, coping strategies, people and places for distraction, people to ask for help, professionals and crisis lines (**988 Suicide and Crisis Lifeline**), and making the environment safe. \"No-suicide contracts\" are **not** recommended.\n\n## Risk of harm to others\nAssess threats of violence: target (identifiable victim?), plan, means (weapons), intent, history of violence, substance use, recent stressors. Respond under duty-to-protect laws (IB-3). In domestic violence, assess **lethality** (guns, strangulation, threats to kill, escalation, separation).\n\n## Self-harm without suicidal intent\nNon-suicidal self-injury (cutting, burning) is often a way to manage intense emotions. Take it seriously, assess suicide risk too, and connect to treatment.\n\n## How this looks in practice\nA client says, \"Sometimes I wish I wouldn't wake up.\" The social worker asks directly about suicidal thoughts, plan and means, learns there is a gun at home, works with the client and his wife to store it outside the home, completes a safety plan including 988, and schedules follow-up within days.\n\n## Exam habits\n- **Ask directly** about suicide.\n- Prior attempt = strongest predictor; access to means raises risk.\n- Imminent risk: **do not leave the person alone**.\n\n## Reflect\nHow comfortable are you asking about suicide in English? Practice the exact words aloud.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Which factor is the strongest single predictor of a future suicide attempt?",
+     "o": [
+      "A previous suicide attempt",
+      "Being married",
+      "Having a job"
+     ],
+     "a": 0,
+     "why": "A prior attempt is the strongest predictor of future suicide."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says, \"I don't see the point of anything anymore.\" What should the social worker do FIRST?",
+     "o": [
+      "Reassure the client that things will get better",
+      "Ask directly whether the client is thinking about suicide",
+      "Suggest the client take a vacation"
+     ],
+     "a": 1,
+     "why": "Statements of hopelessness call for a direct question about suicide."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client with depression says she has thought about overdosing on her pills and has a full bottle at home, but she says she would never do it because of her children. What is the BEST response?",
+     "o": [
+      "Accept her reassurance and end the session",
+      "Complete a safety plan with her, including reducing access to the pills, and arrange close follow-up",
+      "Call 911 immediately"
+     ],
+     "a": 1,
+     "why": "She has ideation and access to means, with protective factors and no stated intent. A safety plan with means restriction and follow-up fits a moderate level of risk. Emergency services would be needed if risk became imminent."
+    }
+   ]
+  },
+  {
+   "id": "IIB-2",
+   "title": "Principles and techniques of interviewing",
+   "body": "\n## The purpose of the interview\nInterviewing is the main tool of social work: to build the relationship, gather information, assess and intervene. Good interviewing is **purposeful**, **client-centered** and **culturally responsive**.\n\n## Basic skills (learn the names: they appear on the exam)\n- **Open-ended questions:** invite description. \"What brings you here today?\" \"How have things been at home?\"\n- **Closed-ended questions:** get specific facts. \"How old are you?\" \"Did you take your medication?\" Useful for risk assessment and facts; too many can make the interview feel like an interrogation.\n- **Supporting:** encouraging and reassuring the client (\"It took courage to come in today\").\n- **Clarifying:** asking for more detail when something is unclear (\"When you say 'trouble,' what do you mean?\").\n- **Paraphrasing:** restating the content of what the client said in your own words.\n- **Reflecting feelings:** naming the emotion you hear (\"You sound really frustrated\").\n- **Validating:** acknowledging that the client's feelings make sense given the situation.\n- **Summarizing:** pulling together main points, often at transitions or the end.\n- **Confronting:** pointing out discrepancies between words and actions, or between goals and behavior, respectfully and with a good relationship (\"You said you want to keep your job, and you've missed work four times this month\").\n- **Feedback:** sharing observations about the client's behavior in a constructive way.\n- **Education (psychoeducation):** giving information (\"Sexual activity while intoxicated may indicate an alcohol problem\" from the guidebook's example is **education**).\n- **Silence:** giving time to think and feel.\n- **Minimal encouragers:** \"Mm-hmm,\" nodding, \"Go on.\"\n- **Reframing:** offering a different, more helpful way to see a situation.\n\n## Avoid\n- \"Why\" questions that sound blaming (\"Why did you do that?\"); use \"what\" or \"how.\"\n- Leading questions (\"You were scared, weren't you?\").\n- Premature advice, false reassurance, judgment, too many questions at once.\n\n## Language differences and interpreters\n- Use **qualified interpreters**; speak directly to the client; short sentences; check understanding.\n- Be aware of idioms and concepts that do not translate.\n- Allow more time; confirm key points.\n- Even with fluent clients, avoid jargon; check reading levels.\n\n## Nonverbal skills\n**SOLER** (Egan): Sit **S**quarely, **O**pen posture, **L**ean slightly forward, **E**ye contact (culturally appropriate), **R**elaxed. Adjust eye contact and distance to the client's culture.\n\n## Interview phases\nBeginning (introductions, purpose, confidentiality limits), middle (exploration, assessment), end (summary, next steps).\n\n## How this looks in practice\nClient: \"My son never listens and I'm tired of it.\" Social worker (reflecting feelings): \"You sound exhausted.\" (Open question): \"What happens when he doesn't listen?\"\n\n## Exam habits\n- Identify the technique in a short example.\n- Begin with **open-ended** questions; use closed ones for facts and safety.\n- Confrontation works only in a trusting relationship and must be respectful.\n\n## Reflect\nRecord yourself doing a mock interview in English. Which skills come naturally, and which do you need to practice?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A social worker says, \"So you've been sleeping only four hours a night since you lost your job.\" This technique is:",
+     "o": [
+      "Paraphrasing",
+      "Confronting",
+      "Reframing"
+     ],
+     "a": 0,
+     "why": "Restating the content of the client's message is paraphrasing."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says he wants to stay sober, but he has gone to bars three times this week. What technique would point this out respectfully?",
+     "o": [
+      "Confronting the discrepancy",
+      "Giving advice",
+      "Changing the subject"
+     ],
+     "a": 0,
+     "why": "Confronting highlights the gap between goals and actions, within a respectful relationship."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "At the start of a first interview, a client sits with arms crossed and answers \"I don't know\" to most questions. What should the social worker do FIRST?",
+     "o": [
+      "Ask more closed-ended questions to get the facts",
+      "Acknowledge the client's discomfort and explain the purpose of the meeting",
+      "Tell the client that cooperation is required"
+     ],
+     "a": 1,
+     "why": "Engagement comes first: acknowledging feelings and clarifying purpose builds trust. More questions or pressure would increase resistance."
+    }
+   ]
+  },
+  {
+   "id": "IIB-3",
+   "title": "Involving clients in problem identification, problem solving and planning",
+   "body": "\n## Working with, not for, clients\nSocial work's values (self-determination, dignity, empowerment) mean that clients participate actively in defining their problems, choosing goals and planning interventions. People are more committed to plans they help create.\n\n## Problem identification\n- Start with the **client's view of the problem** (\"What brings you here?\" \"What would you like to be different?\").\n- **Start where the client is:** address what the client sees as most pressing, even if the referral source has a different focus.\n- Separate the client's concerns from those of referral sources (court, school, family); for involuntary clients, find common ground.\n- Ask about the problem's history, frequency, triggers, effects and the client's past attempts to solve it.\n- **Partialize:** break large problems into smaller, manageable parts.\n- Identify **strengths** and resources to use.\n\n## Problem solving (a common generalist model)\n1. Identify and define the problem.\n2. Gather information and assess.\n3. Generate possible solutions (brainstorming with the client).\n4. Evaluate options (pros, cons, resources).\n5. Choose a plan.\n6. Implement.\n7. Evaluate results; adjust.\n\n## Intervention planning with the client\n- Set goals together: **SMART** goals (specific, measurable, achievable, relevant, time-bound) (more in IIIB).\n- Decide who does what by when (tasks for the client and the worker).\n- Write the plan in the client's words when possible; give the client a copy.\n- Agree on how progress will be measured.\n\n## Techniques that encourage participation\n- Open questions, scaling questions (\"On a scale of 0 to 10, how much is this a problem?\"), exception questions (\"When is the problem less bad?\") from solution-focused work.\n- Reflect back and confirm: \"Did I understand correctly?\"\n- Offer choices, not orders.\n- Involve family or supports the client chooses.\n\n## How this looks in practice\nA court orders a father to attend parenting services. He says the only problem is \"the system.\" The social worker explores what he wants (to get his children back), agrees that this is a shared goal, and plans with him the steps the court requires, in his words.\n\n## Exam habits\n- Begin with **the client's definition** of the problem.\n- With involuntary clients, find **common ground**.\n- Plans are developed **collaboratively**.\n\n## Reflect\nThink of a client who disagreed with the referral source about \"the problem.\" How did you find common ground?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Breaking a large problem into smaller, manageable parts is called:",
+     "o": [
+      "Partializing",
+      "Generalizing",
+      "Reframing"
+     ],
+     "a": 0,
+     "why": "Partializing helps clients work on one part at a time."
+    },
+    {
+     "lvl": "application",
+     "q": "A school refers a teenager for \"defiance,\" but the teen says the real problem is being bullied. What should the social worker do FIRST?",
+     "o": [
+      "Focus on the defiance, as the school requested",
+      "Explore the teen's concern about bullying",
+      "Tell the teen to report bullying to the principal"
+     ],
+     "a": 1,
+     "why": "Start where the client is. Exploring the bullying may also explain the behavior."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client agrees to every goal the social worker suggests but has not completed any tasks in three weeks. What is the MOST likely explanation, and the best response?",
+     "o": [
+      "The client is lazy; set stricter deadlines",
+      "The goals may not reflect the client's own priorities; revisit them together",
+      "The client should be referred elsewhere"
+     ],
+     "a": 1,
+     "why": "Plans that the client did not really choose often stall. Revisiting goals collaboratively increases ownership."
+    }
+   ]
+  },
+  {
+   "id": "IIB-4",
+   "title": "Methods and instruments for assessing strengths, resources, needs and challenges",
+   "body": "\n## Strengths-based assessment\nAssessment looks at **both** problems and strengths. The **strengths perspective** (Dennis Saleebey) holds that every person, family and community has strengths, capacities and resources, and that these are the basis for change. Ask: What has helped before? Who supports you? What are you proud of? How have you survived this?\n\n## Common assessment tools\n- **Genogram:** a family tree diagram, usually three generations, showing family members, relationships (close, conflictual, cut off), and patterns such as illness, addiction, violence, divorce. Helps see **intergenerational patterns**.\n- **Ecomap (ecogram):** a diagram with the client or family in the center and circles for outside systems (school, work, church, friends, agencies, extended family). Lines show the strength and quality of connections (strong, weak, stressful) and the direction of energy. Shows **resources and stresses in the environment**.\n- **Culturagram:** shows a family's cultural factors (migration reasons, legal status, language, health beliefs, holidays, values, contact with cultural institutions). Useful with immigrant families.\n- **Social network map:** who provides what kind of support.\n- **Timeline / life history:** key events in sequence.\n- **Strengths assessment forms** (e.g., used in strengths-based case management).\n\n## Standardized screening instruments (Bachelors social workers often administer them)\n- **PHQ-9** (depression), **GAD-7** (anxiety)\n- **AUDIT** or **CAGE** (alcohol), **DAST** (drugs)\n- **C-SSRS** (suicide risk)\n- **Ages and Stages Questionnaire** (child development)\n- **Mini-Cog** or **MoCA** (cognitive screening; MMSE in older literature)\n- Activities of daily living scales (Katz ADL, Lawton IADL)\n- Caregiver burden scales (Zarit)\n\nScreening tools **identify** possible problems; they do not diagnose. Positive screens lead to further assessment or referral.\n\n## Needs assessment for individuals\nBasic needs (food, housing, safety, health care, income), service needs, and barriers (transportation, language, cost, documents, child care).\n\n## How this looks in practice\nA grandmother raising three grandchildren feels overwhelmed. The social worker draws an ecomap with her: strong ties to her church, stressful ties with the school, no connection to financial resources. Together they plan to connect her with kinship caregiver benefits and a school meeting.\n\n## Exam habits\n- **Genogram** = family across generations; **ecomap** = connections to outside systems.\n- Screening tools screen; they do not diagnose.\n- Always include strengths.\n\n## Reflect\nDraw your own genogram and ecomap. What do they show about your supports since moving to Texas?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "A diagram that shows a family's relationships with outside systems such as school, work and church is a:",
+     "o": [
+      "Genogram",
+      "Ecomap",
+      "Timeline"
+     ],
+     "a": 1,
+     "why": "The ecomap shows connections to external systems; the genogram shows family structure across generations."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker wants to understand patterns of alcoholism and divorce across three generations of a client's family. Which tool should she use?",
+     "o": [
+      "Ecomap",
+      "Genogram",
+      "PHQ-9"
+     ],
+     "a": 1,
+     "why": "A genogram maps family members and intergenerational patterns."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client scores high on a depression screening tool (PHQ-9) during intake at a community agency. What should the Bachelors-level social worker do NEXT?",
+     "o": [
+      "Tell the client she has major depression",
+      "Assess suicide risk and refer for clinical evaluation",
+      "Ignore the score because screening tools are often wrong"
+     ],
+     "a": 1,
+     "why": "A positive screen calls for risk assessment and referral for diagnosis, which is outside the Bachelors scope."
+    }
+   ]
+  },
+  {
+   "id": "IIB-5",
+   "title": "Methods for obtaining sensitive and confidential information",
+   "body": "\n## Why it is hard\nClients may feel shame, fear legal consequences, distrust institutions, or have cultural taboos about topics like substance use, sexual behavior, abuse, immigration status, money, mental illness or suicide. The way the social worker asks affects whether the client answers honestly.\n\n## Principles\n- **Build rapport first** when possible, but do not skip urgent safety questions.\n- **Explain why** you are asking and how the information will be used and protected (including limits of confidentiality, such as mandated reporting).\n- **Normalize:** \"Many people who've been through what you have use alcohol to cope. How much do you drink?\" \"Some parents feel so overwhelmed they worry they might hurt their child. Has that ever happened to you?\"\n- **Ask directly and calmly**, using plain words; avoid euphemisms that confuse.\n- **Assume the behavior** when appropriate: \"How often do you use?\" rather than \"Do you use?\"\n- Move from **less to more sensitive** topics.\n- **Respect the client's pace**; allow them to decline.\n- Use **privacy**: speak with the person alone (especially with possible abuse or trafficking).\n- Be aware of **your own reactions**; stay nonjudgmental.\n- Use **culturally appropriate** language; consider gender of the worker or interpreter.\n\n## Substance use questions\n- Quantity, frequency, type, method, last use, consequences, prior treatment.\n- **CAGE**: Have you felt you should **C**ut down? Have people **A**nnoyed you by criticizing your drinking? Have you felt **G**uilty? Have you had a drink first thing in the morning (**E**ye-opener)? Two or more \"yes\" answers suggest a problem.\n- **AUDIT** (10 questions) for alcohol.\n\n## When a child may have been sexually abused\n- Listen calmly, believe and support; do not show shock.\n- Use **open-ended, non-leading questions** (\"Tell me more about that\"), not \"Did he touch you here?\"\n- Do not conduct a detailed investigation: in the US, **forensic interviews** are done by trained interviewers, often at a **Child Advocacy Center**, to avoid repeated interviews and contaminated testimony.\n- Do not promise secrecy; explain the next steps.\n- Document the child's **exact words**.\n- Report as required.\n\n## Adults disclosing past abuse\nValidate, let them control what they share, explore current safety and effects, offer resources.\n\n## How this looks in practice\nA pregnant client is asked about drug use at intake. The social worker explains that the information helps her get the best care, describes confidentiality and its limits, normalizes the question (\"We ask everyone\"), and asks about specific substances.\n\n## Exam habits\n- **Normalize** and explain the purpose.\n- Children: **open, non-leading** questions; forensic interviews are for specialists.\n- Do not promise total confidentiality.\n\n## Reflect\nWhich topics feel hardest for you to ask about in English? Write the exact sentences you would use.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "The CAGE questionnaire screens for:",
+     "o": [
+      "Depression",
+      "Alcohol problems",
+      "Anxiety"
+     ],
+     "a": 1,
+     "why": "CAGE asks about Cutting down, Annoyance, Guilt and Eye-openers related to drinking."
+    },
+    {
+     "lvl": "application",
+     "q": "A 6-year-old says, \"My uncle does bad things to me.\" What should the social worker say NEXT?",
+     "o": [
+      "\"Did he touch your private parts?\"",
+      "\"Can you tell me more about that?\"",
+      "\"Your uncle wouldn't do that, would he?\""
+     ],
+     "a": 1,
+     "why": "Open, non-leading prompts let the child tell in her own words. Leading questions can contaminate a later investigation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A middle-aged client becomes defensive when asked about alcohol use during an intake for depression. What is the BEST approach?",
+     "o": [
+      "Skip the topic to protect rapport",
+      "Explain why the question matters for his depression care and normalize it, then ask again in a nonjudgmental way",
+      "Tell him that defensiveness proves he has a problem"
+     ],
+     "a": 1,
+     "why": "Explaining purpose and normalizing reduces shame. Skipping leaves an important factor unassessed; labeling increases defensiveness."
+    }
+   ]
+  },
+  {
+   "id": "IIB-6",
+   "title": "Methods for assessing resilience and coping abilities",
+   "body": "\n## Resilience\n**Resilience** is the ability to adapt well and recover after adversity, trauma or stress. It is not a fixed trait: it comes from the interaction of the person and their environment, and it can be strengthened. Research (Ann Masten called it \"ordinary magic\") shows many children and adults do well despite serious adversity.\n\n## Protective factors to assess\n- **Individual:** problem-solving skills, hope and optimism, self-esteem, sense of control, humor, faith, emotional regulation, intelligence, talents.\n- **Family:** at least one caring, stable adult; warmth; clear rules; family routines and rituals.\n- **Community:** schools, mentors, faith communities, cultural identity, safe neighborhoods, access to services.\n\n## Coping\n**Coping** is what people do to manage stress (Lazarus and Folkman):\n- **Problem-focused coping:** acting to change the situation (finding a new job, making a plan).\n- **Emotion-focused coping:** managing feelings (talking with friends, relaxation, prayer, reframing).\n- Both can be healthy depending on whether the situation can be changed.\n- **Maladaptive coping:** avoidance, substance use, self-harm, aggression, withdrawal.\n- **Appraisal:** how a person sees the stressor (a threat, a challenge) shapes coping.\n\n## How to assess\n- **Ask about past coping:** \"Tell me about a hard time you got through. What helped?\" \"How have you managed so far?\" (coping questions from solution-focused work).\n- **Exception questions:** \"When is the problem a little better? What's different then?\"\n- **Scaling questions:** \"On a scale of 0 to 10, how well are you coping right now?\"\n- Ask about supports, faith, routines, cultural resources.\n- Observe: how the client tells their story, signs of hope, ability to plan.\n- Tools: resilience scales (for example, the Connor-Davidson Resilience Scale), strengths inventories, the ecomap.\n- Assess **current coping** for safety: is substance use or self-harm part of coping?\n\n## Using what you find\nBuild interventions on existing strengths and coping; add new skills (IIIB); strengthen protective factors (mentoring, support groups, family routines).\n\n## How this looks in practice\nA teenager whose father was deported is struggling. The social worker asks how she has gotten through hard times before. She mentions her grandmother, her church youth group and drawing. The plan builds on these supports and adds coping skills for anxiety.\n\n## Exam habits\n- Ask about **past successes** and what helped.\n- Problem-focused vs. emotion-focused coping.\n- Resilience is built through relationships and supports.\n\n## Reflect\nWhat protective factors helped you adapt to life in the US? How can you ask clients about theirs?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Making a plan and taking action to change a stressful situation is an example of:",
+     "o": [
+      "Emotion-focused coping",
+      "Problem-focused coping",
+      "Avoidant coping"
+     ],
+     "a": 1,
+     "why": "Problem-focused coping aims to change the situation itself."
+    },
+    {
+     "lvl": "application",
+     "q": "A social worker asks a client, \"What has helped you get through difficult times in the past?\" The purpose of this question is to:",
+     "o": [
+      "Assess the client's coping strengths and resources",
+      "Test the client's memory",
+      "Confront the client's denial"
+     ],
+     "a": 0,
+     "why": "Coping questions identify strengths and resources to build on."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A woman whose husband died suddenly says she copes by going to work every day and keeping busy, but she avoids talking about him and has started drinking every night. What is the BEST assessment?",
+     "o": [
+      "Her coping is healthy because she keeps working",
+      "She shows some adaptive coping, but avoidance and nightly drinking are risk signs to explore",
+      "She has alcohol use disorder"
+     ],
+     "a": 1,
+     "why": "Assess the whole picture: work routine is a strength, but avoidance and drinking may be maladaptive. Diagnosis is not the Bachelors role."
+    }
+   ]
+  },
+  {
+   "id": "IIB-7",
+   "title": "Assessing motivation, barriers and readiness for change",
+   "body": "\n## The stages of change\nThe **Transtheoretical Model** (Prochaska and DiClemente) describes how people move through change. Match the intervention to the stage:\n1. **Precontemplation:** not considering change; may not see a problem (\"I don't drink too much\"). Goal: raise awareness, build the relationship, provide information without pressure.\n2. **Contemplation:** aware of the problem but **ambivalent** (\"I know I should cut down, but...\"). Goal: explore ambivalence, pros and cons.\n3. **Preparation:** intends to change soon, making small steps (\"I'm going to start next month\"). Goal: help make a plan.\n4. **Action:** actively changing behavior (usually less than 6 months). Goal: support, coping skills, reinforcement.\n5. **Maintenance:** sustaining change (6 months or more). Goal: relapse prevention.\n6. **Relapse** (or recycling): returning to old behavior; common and part of the process, not failure. Goal: learn from it, return to an earlier stage.\n\n## Motivation\n- **Intrinsic motivation** (from the client's own values and goals) lasts longer than **extrinsic** (court orders, pressure).\n- **Ambivalence** (wanting and not wanting to change) is normal.\n- **Motivational interviewing** (Miller and Rollnick; IIIB) helps resolve ambivalence. Listen for **change talk** (desire, ability, reasons, need, commitment) vs. **sustain talk**.\n- **Readiness ruler:** \"On a scale of 0 to 10, how important is it for you to change? How confident are you?\" Follow with \"Why a 4 and not a 2?\" to draw out reasons.\n\n## Barriers to change\n- **Practical:** transportation, cost, child care, time, language, documents.\n- **Personal:** low confidence, fear, hopelessness, mental health, cognitive limits.\n- **Social:** family or peers who resist change, stigma, cultural expectations.\n- **Systemic:** waiting lists, eligibility rules, discrimination.\nAssess barriers explicitly and plan around them.\n\n## \"Resistance\" reframed\nWhat looks like resistance is often ambivalence, fear, or a reaction to the worker pushing too hard. Avoid arguing; \"roll with resistance.\"\n\n## How this looks in practice\nA client referred by his employer for drinking says, \"My boss is overreacting, but my wife has been upset.\" The social worker sees him between precontemplation and contemplation, explores the wife's concerns and what he values, and does not push him into treatment yet.\n\n## Exam habits\n- Identify the stage from a short quote; match the intervention.\n- **Ambivalence** = contemplation.\n- Relapse is part of the process.\n\n## Reflect\nThink of a change you made in your life (moving countries, studying for this exam). Which stages did you go through?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In the Transtheoretical Model, a client who is aware of the problem but unsure whether to change is in which stage?",
+     "o": [
+      "Precontemplation",
+      "Contemplation",
+      "Action"
+     ],
+     "a": 1,
+     "why": "Contemplation is marked by awareness and ambivalence."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says, \"I've already bought nicotine patches and I'll start using them next Monday.\" Which stage is he in?",
+     "o": [
+      "Contemplation",
+      "Preparation",
+      "Maintenance"
+     ],
+     "a": 1,
+     "why": "Concrete plans and small steps toward change in the near future indicate preparation."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A court-ordered client says she has no problem with drugs and is only attending \"because the judge said so.\" What is the MOST appropriate approach?",
+     "o": [
+      "Confront her denial firmly",
+      "Build rapport, explore her own goals and provide information without pressure",
+      "Report her to the court for noncompliance"
+     ],
+     "a": 1,
+     "why": "She is in precontemplation. Matching the stage means building the relationship and raising awareness, not confronting."
+    }
+   ]
+  },
+  {
+   "id": "IIB-8",
+   "title": "Components and function of the mental status examination",
+   "body": "\n## What it is\nThe **mental status examination (MSE)** is a structured way to observe and describe a person's current mental functioning **at the time of the interview**. It is like a \"snapshot\" (the psychological equivalent of a physical exam). Social workers use it in assessment, crisis work and documentation, and to decide when to refer. Bachelors social workers describe observations; they do not diagnose.\n\n## Components (learn this list)\n1. **Appearance:** grooming, hygiene, clothing, apparent age, physical features.\n2. **Behavior and psychomotor activity:** eye contact, cooperation, agitation, slowed movements, tics, restlessness.\n3. **Speech:** rate (fast, slow), volume, tone, amount (pressured speech is rapid and hard to interrupt).\n4. **Mood:** the client's own description of emotion, in their words (\"I feel empty\").\n5. **Affect:** the emotion the worker observes: range (broad, restricted, **blunted**, **flat**), whether it is **congruent** with mood and content, stability (labile = rapidly changing).\n6. **Thought process (form):** how thoughts are organized: logical and goal-directed, or **tangential** (wanders off and does not return), **circumstantial** (wanders but returns), **flight of ideas**, **loose associations**, **thought blocking**.\n7. **Thought content:** what the person thinks about: **delusions** (fixed false beliefs), obsessions, preoccupations, **suicidal or homicidal ideation**.\n8. **Perception:** hallucinations (auditory are most common in schizophrenia; visual are common in delirium and substance withdrawal), illusions.\n9. **Cognition (sensorium):** **orientation** (to person, place, time and situation, \"oriented x4\"), attention and concentration, memory (immediate, recent, remote), abstract thinking.\n10. **Insight:** awareness of one's own condition and need for help.\n11. **Judgment:** ability to make sound decisions (for example, \"What would you do if you found a stamped, addressed envelope on the street?\").\n\n## Function\n- Identifies symptoms that need medical or psychiatric attention (psychosis, delirium, dementia).\n- Helps assess risk.\n- Tracks change over time.\n- Gives a shared language for documentation and referral.\n\n## How this looks in practice\nA social worker documents: \"Client appeared disheveled, with poor hygiene. Speech was slow and soft. Mood: 'hopeless.' Affect constricted and congruent. Thought process logical. Denies hallucinations. Reports passive thoughts of death without plan. Oriented x4. Insight fair, judgment fair.\"\n\n## Exam habits\n- **Mood** = what the client says; **affect** = what you observe.\n- Orientation = person, place, time (and situation).\n- Tangential (never returns) vs. circumstantial (returns eventually).\n\n## Reflect\nPractice by describing a TV character using the MSE categories. It helps you memorize the order.\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "In the mental status exam, the emotion that the social worker observes is called:",
+     "o": [
+      "Mood",
+      "Affect",
+      "Insight"
+     ],
+     "a": 1,
+     "why": "Affect is observed; mood is the client's report."
+    },
+    {
+     "lvl": "application",
+     "q": "A client answers a question about her job by talking about her childhood, her sister and her garden, and never returns to the job. Her thought process is BEST described as:",
+     "o": [
+      "Circumstantial",
+      "Tangential",
+      "Logical"
+     ],
+     "a": 1,
+     "why": "Tangential thinking moves away from the topic and does not return; circumstantial thinking eventually returns."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "During an assessment, a client knows his name but not the date, where he is or why he is there. He was alert and oriented yesterday. What should the social worker do FIRST?",
+     "o": [
+      "Document that he is oriented x1 and continue the interview",
+      "Seek an immediate medical evaluation",
+      "Schedule a cognitive test next week"
+     ],
+     "a": 1,
+     "why": "A sudden loss of orientation suggests a medical problem such as delirium and needs urgent evaluation."
+    }
+   ]
+  },
+  {
+   "id": "IIB-9",
+   "title": "Methods of assessing clients' communication skills",
+   "body": "\n## Why assess communication\nCommunication affects every part of the work: engagement, assessment, understanding consent, following plans, relationships and functioning in family, school and work. Problems in communication can be a cause of the presenting problem or a barrier to services.\n\n## What to assess\n- **Language:** preferred language, English proficiency, literacy (reading and writing), health literacy. Do not assume someone who speaks English well reads well.\n- **Hearing, vision and speech:** hearing loss (common in older adults and often missed), speech disorders, stroke-related aphasia, Deaf culture and ASL use.\n- **Cognitive and developmental factors:** intellectual disability, autism, brain injury, dementia can affect understanding and expression.\n- **Expressive vs. receptive communication:** ability to express thoughts vs. ability to understand others.\n- **Nonverbal communication:** eye contact, posture, gestures, facial expression, and **congruence** between words and body language.\n- **Communication style:** direct vs. indirect, high-context vs. low-context cultures (in high-context cultures, meaning depends more on context and relationships), emotional expression, assertiveness.\n- **Family and relationship communication:** who speaks for whom, interruptions, blaming, avoidance, double messages, listening.\n- **Use of technology:** phone, text, email, video skills and access.\n\n## Methods\n- **Observation** during the interview: clarity, coherence, eye contact, turn-taking.\n- **Ask** the client: \"How do you prefer to communicate?\" \"Is it easier for you to read, or for me to explain?\"\n- **Teach-back:** ask the client to explain in their own words what was agreed (\"Can you tell me what you'll do before our next meeting?\"). It checks understanding without testing the person.\n- **Family sessions** to observe interaction patterns.\n- **Collateral information** (with consent) from teachers, speech therapists, doctors.\n- **Screening** for hearing or vision problems and referral for evaluation.\n- Standardized tools for children (speech and language evaluations through schools).\n\n## Adapting\nUse interpreters, plain language, visual aids, written summaries, extra time, assistive devices (amplifiers, captioning), AAC devices (augmentative and alternative communication) for nonverbal clients.\n\n## How this looks in practice\nAn older man nods to everything during a discharge planning meeting but later cannot explain his medication plan. The social worker notices he leans in to hear and asks about hearing difficulty. She uses a pocket amplifier, speaks clearly facing him, writes down the plan, and uses teach-back.\n\n## Exam habits\n- Use **teach-back** to check understanding.\n- Assess **literacy** separately from speaking ability.\n- Notice when **nonverbal** and verbal messages do not match.\n\n## Reflect\nAs a second-language speaker, you know how communication can break down. How will you check that clients understand you?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Asking a client to explain in their own words what was agreed is called:",
+     "o": [
+      "Teach-back",
+      "Reflecting",
+      "Confronting"
+     ],
+     "a": 0,
+     "why": "Teach-back checks understanding."
+    },
+    {
+     "lvl": "application",
+     "q": "A client says \"I'm fine\" while crying and avoiding eye contact. What should the social worker notice?",
+     "o": [
+      "The client is fine, as stated",
+      "The verbal and nonverbal messages are incongruent",
+      "The client has a hearing problem"
+     ],
+     "a": 1,
+     "why": "Incongruence between words and body language is important assessment information to explore gently."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client who speaks English fluently in conversation keeps missing appointments listed in letters the agency mails him. What should the social worker assess FIRST?",
+     "o": [
+      "His motivation for services",
+      "His reading ability and preferred way of receiving information",
+      "Whether he has a memory disorder"
+     ],
+     "a": 1,
+     "why": "Speaking fluency does not guarantee literacy. Checking reading ability and communication preferences addresses a common, often hidden barrier."
+    }
+   ]
+  },
+  {
+   "id": "IIB-10",
+   "title": "Incorporating information from records and evaluations",
+   "body": "\n## Why use other sources\nA client's own account is central, but other sources can fill gaps, confirm information, show patterns over time, and prevent clients from repeating painful stories. Examples:\n- **Medical** records (diagnoses, medications, hospitalizations)\n- **Psychological** evaluations (testing, IQ, diagnoses, recommendations)\n- **School** records (grades, attendance, IEPs, discipline, special education evaluations)\n- **Employment** records (performance, accommodations)\n- **Court and legal** records (orders, probation terms)\n- **Previous social service** records (child welfare history, prior assessments)\n- **Collateral contacts:** family members, teachers, doctors, other providers\n\n## Ethical and legal rules\n- Get the client's **written informed consent** (a release of information) before requesting records or talking with collateral sources, except where the law allows otherwise (for example, child protective investigations).\n- Request only what is **needed** for the purpose.\n- Protect records once received; follow HIPAA, FERPA and 42 CFR Part 2 (substance use records need specific consent).\n- Re-disclosure: information received from another agency usually cannot be shared further without consent.\n\n## Using the information well\n- **Integrate**, do not simply copy: how does this information fit with what the client says and what you observe?\n- **Evaluate quality and date**: an old evaluation may not reflect the client now; labels in records may reflect bias.\n- **Note discrepancies** and explore them with the client respectfully, rather than assuming the record is right.\n- Understand basic terms in evaluations: **IQ scores** (average range around 85 to 115), standard scores, percentiles, diagnoses, recommendations.\n- **Share relevant findings with the client** in plain language, and include the client's perspective in your assessment.\n- Cite sources in documentation (\"According to the school's 2025 evaluation...\").\n\n## Records requests with clients from abroad\nRecords from other countries may need translation and may use different systems; note this in the assessment.\n\n## How this looks in practice\nA school social worker preparing for an IEP meeting reviews the psychologist's evaluation (reading disability, average IQ), attendance records (frequent absences on Mondays) and the teacher's notes. She meets with the mother, who explains the boy cares for his little brother on Mondays when her shift changes. The assessment integrates all sources and addresses the child care barrier.\n\n## Exam habits\n- **Consent first**, then request records.\n- Integrate records with the client's view; explore discrepancies.\n- Request only what is necessary.\n\n## Reflect\nIf a client brings documents from Argentina, how will you handle language and format differences?\n",
+   "quiz": [
+    {
+     "lvl": "recall",
+     "q": "Before requesting a client's medical records from another provider, the social worker must usually obtain:",
+     "o": [
+      "A court order",
+      "The client's written consent (release of information)",
+      "The supervisor's verbal approval only"
+     ],
+     "a": 1,
+     "why": "A signed release of information is required in most situations."
+    },
+    {
+     "lvl": "application",
+     "q": "A three-year-old psychological evaluation describes a client as \"uncooperative and hostile.\" The client is calm and engaged with the social worker. What should the social worker do?",
+     "o": [
+      "Assume the evaluation is correct and the client is hiding hostility",
+      "Consider the date and context of the evaluation and integrate it with current observations",
+      "Ignore the evaluation completely"
+     ],
+     "a": 1,
+     "why": "Records must be evaluated for age and context and integrated with current information."
+    },
+    {
+     "lvl": "reasoning",
+     "q": "A client's records from a previous agency say she has \"no history of substance use,\" but she tells the social worker she used cocaine regularly until last year. How should the social worker handle this?",
+     "o": [
+      "Trust the record over the client",
+      "Document the client's report, explore the discrepancy respectfully, and include it in the assessment",
+      "Accuse the client of lying to the previous agency"
+     ],
+     "a": 1,
+     "why": "Clients may disclose more when trust is built. The social worker documents the current report and integrates it; discrepancies are explored, not punished."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "lvl": "recall",
+   "q": "Which part of the mental status exam describes whether a client knows the date, place and who they are?",
+   "o": [
+    "Orientation",
+    "Insight",
+    "Affect"
+   ],
+   "a": 0,
+   "why": "Orientation is part of cognition in the MSE."
+  },
+  {
+   "lvl": "application",
+   "q": "A client says, \"I want to quit smoking, but it's the only thing that calms me down.\" The social worker should recognize:",
+   "o": [
+    "Denial",
+    "Ambivalence typical of the contemplation stage",
+    "Readiness for action"
+   ],
+   "a": 1,
+   "why": "Wanting and not wanting to change at the same time is ambivalence, the hallmark of contemplation."
+  },
+  {
+   "lvl": "recall",
+   "q": "A diagram showing three generations of family members and relationship patterns is a:",
+   "o": [
+    "Ecomap",
+    "Genogram",
+    "Culturagram"
+   ],
+   "a": 1,
+   "why": "The genogram maps family structure and patterns across generations."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker says, \"It sounds like you feel hurt and angry that your sister didn't call.\" This technique is:",
+   "o": [
+    "Reflecting feelings",
+    "Clarifying",
+    "Summarizing"
+   ],
+   "a": 0,
+   "why": "Naming the emotions the client expresses is reflection of feelings."
+  },
+  {
+   "lvl": "recall",
+   "q": "According to the Transtheoretical Model, a person who has sustained a behavior change for more than six months is in the:",
+   "o": [
+    "Action stage",
+    "Maintenance stage",
+    "Preparation stage"
+   ],
+   "a": 1,
+   "why": "Maintenance begins after about six months of sustained change."
+  },
+  {
+   "lvl": "application",
+   "q": "A social worker needs to know whether a client can read a medication schedule. What is the BEST method?",
+   "o": [
+    "Assume she can because she speaks English well",
+    "Ask about her reading preferences and use teach-back with the written schedule",
+    "Give her the schedule and move on"
+   ],
+   "a": 1,
+   "why": "Asking and using teach-back checks understanding respectfully."
+  },
+  {
+   "lvl": "recall",
+   "q": "Which of these is recommended in suicide prevention instead of a \"no-suicide contract\"?",
+   "o": [
+    "A safety plan",
+    "A behavior chart",
+    "A termination letter"
+   ],
+   "a": 0,
+   "why": "Safety plans are evidence-informed; no-suicide contracts are not recommended."
+  },
+  {
+   "lvl": "application",
+   "q": "A client reports her mood as \"great,\" but she cries throughout the interview. In the MSE, her affect is described as:",
+   "o": [
+    "Congruent with mood",
+    "Incongruent with mood",
+    "Flat"
+   ],
+   "a": 1,
+   "why": "Affect that does not match the stated mood is incongruent."
+  },
+  {
+   "lvl": "application",
+   "q": "A client's teacher calls the social worker asking about the student's family situation. There is no release on file. What should the social worker do?",
+   "o": [
+    "Share general information to help the teacher",
+    "Explain that she cannot share information without consent and offer to ask the family for a release",
+    "Ignore the call"
+   ],
+   "a": 1,
+   "why": "Without consent, the social worker cannot share information but can seek a release."
+  },
+  {
+   "lvl": "recall",
+   "q": "Changing the situation by solving the problem directly is called:",
+   "o": [
+    "Emotion-focused coping",
+    "Problem-focused coping",
+    "Sublimation"
+   ],
+   "a": 1,
+   "why": "Problem-focused coping acts on the stressor itself."
+  },
+  {
+   "lvl": "application",
+   "q": "A child begins to disclose abuse to a school social worker. Who should conduct the detailed interview?",
+   "o": [
+    "The school social worker, as soon as possible",
+    "A trained forensic interviewer, often at a Child Advocacy Center",
+    "The child's teacher"
+   ],
+   "a": 1,
+   "why": "Forensic interviews by trained specialists avoid repeated, leading interviews."
+  },
+  {
+   "lvl": "recall",
+   "q": "Two or more \"yes\" answers on the CAGE questionnaire suggest:",
+   "o": [
+    "A possible alcohol problem",
+    "Major depression",
+    "Low risk of any problem"
+   ],
+   "a": 0,
+   "why": "CAGE scores of 2 or more indicate a likely alcohol problem needing further assessment."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A client says he has been thinking about hurting his ex-wife and owns a gun, but he \"would never actually do it.\" What should the social worker do FIRST?",
+   "o": [
+    "Accept his statement and continue the session",
+    "Assess the threat further (plan, intent, history, means) and consult about duty-to-protect steps",
+    "Call the ex-wife without further assessment"
+   ],
+   "a": 1,
+   "why": "A threat toward an identifiable person with access to a gun requires further assessment and consultation. Protective action follows if the risk is serious."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "An adolescent client says, \"My counselor before you just told me what to do. I'm not doing that again.\" What is the BEST way to involve him in planning?",
+   "o": [
+    "Tell him the plan is required by the agency",
+    "Ask what he would like to change and build the goals with him",
+    "Let him skip planning entirely"
+   ],
+   "a": 1,
+   "why": "Collaborative goal-setting respects self-determination and increases engagement."
+  },
+  {
+   "lvl": "reasoning",
+   "q": "A refugee client scores high on a PTSD screening tool, but says that in his culture, talking about the past is harmful and he only wants help finding a job. What should the social worker do?",
+   "o": [
+    "Insist on trauma counseling first",
+    "Respect his priority, help with employment, and keep the door open for trauma support later",
+    "Close the case"
+   ],
+   "a": 1,
+   "why": "Start where the client is and respect cultural beliefs; meeting his stated need builds trust, and trauma support can be offered again."
+  }
+ ],
+ "levels": {
+  "recall": "Recall",
+  "application": "Application",
+  "reasoning": "Reasoning"
+ }
+}
