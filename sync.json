@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:46:05.696Z",
+ "updated": "2027-01-02T17:46:10.697Z",
  "keys": {
   "aswb-bsw-progress-v1-mod-IA": {
    "read": {
@@ -118,7 +118,7 @@
   },
   "aswb-bsw-progress-v1-mod-IIB": {
    "read": {
-    "0": 365.001
+    "0": 370.00199999999995
    },
    "quiz": {},
    "cur": 0,
