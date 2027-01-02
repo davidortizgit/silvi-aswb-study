@@ -1,20 +1,21 @@
 {
- "updated": "2027-01-02T03:18:36.978Z",
+ "updated": "2027-01-02T03:18:45.252Z",
  "keys": {
   "aswb-bsw-progress-v1-mod-IIA": {
    "read": {
-    "0": 574.1679999999998
+    "0": 582.1689999999998
    },
    "quiz": {
     "0": {
      "ans": [
       0,
+      0,
       0
      ],
-     "n": 2
+     "n": 3
     }
    },
-   "cur": 0,
+   "cur": 1,
    "v": 2,
    "seenSkills": true
   },
@@ -161,7 +162,8 @@
    "IC-7": 3,
    "IC-8": 3,
    "IC-9": 3,
-   "IIA-1": 1
+   "IIA-1": 2,
+   "IIA-2": 1
   },
   "aswb-bsw-progress-v1-mod-IC": {
    "read": {
