@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T02:22:41.563Z",
+ "updated": "2027-01-02T02:22:43.769Z",
  "keys": {
   "aswb-bsw-progress-v1-mod-IIA": {
    "read": {},
    "quiz": {},
    "cur": 0,
    "v": 2,
-   "seenSkills": 1
+   "seenSkills": true
   },
   "aswb-bsw-progress-v1-mod-IA": {
    "read": {
