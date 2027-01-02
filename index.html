@@ -212,7 +212,7 @@ footer ul{margin:8px 0 0;padding-left:18px}
 <section class="band alt" id="backup" data-local>
  <div class="wrap">
   <h2>Move progress to another device</h2>
-  <p class="note">Progress is kept in this browser. To open it on another phone or computer, or to send it to someone, copy the progress code here and paste it there.</p>
+  <p class="note">With sync on (the button at the bottom right), progress is saved online and appears on every device automatically. As a backup, you can also copy the progress code here and paste it on another device.</p>
   <div class="row"><button class="pri" type="button" id="bcopy">Copy progress code</button></div>
   <label for="bcode" style="display:block;margin-top:16px;font-weight:700">Paste a progress code</label>
   <textarea id="bcode" rows="3" style="width:100%;max-width:780px;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:6px"></textarea>
@@ -233,6 +233,7 @@ footer ul{margin:8px 0 0;padding-left:18px}
  </div>
 </footer>
 
+<script src="sync.js"></script>
 <script>
 {
 const D=[
@@ -533,7 +534,7 @@ async function loadRepo(){
   Object.entries(j.quizzes||{}).forEach(([k,v])=>{if(v&&typeof v.best=="number"&&!(qz[k]&&qz[k].best>=v.best))qz[k]=v});
   $("intro").textContent="Click a module in the board below to study it step by step. Each step has about 10 minutes of reading and a few questions, and each module ends with a quiz. Progress updates here as soon as a quiz is passed and quiz.";
   $("bnote").textContent="A module counts as studied when every step is done, and as passed once its final quiz scores 80% or higher. Modules without a step-by-step page yet are being written.";
-  setSave("Progress is saved in this browser. Use the progress code at the bottom of the page to move it to another device.");
+  setSave("Progress is saved online when sync is on: look for the green check at the bottom right. It then shows the same on every device.");
   const log=(Array.isArray(j.log)?j.log:[]).slice(-6).reverse();
   if(log.length){$("act").hidden=false;$("actlist").innerHTML=log.map(x=>{const m=MODS.find(m=>m.c==x.module);return `<li><strong>${esc(fmt(x.at))} · ${esc(m?m.name:x.module||"")}</strong>${x.kind=="quiz"?"Quiz, "+Math.round((+x.score||0)*100)+"%":"Lesson"+(Array.isArray(x.topics)?", "+x.topics.length+" topics":"")}</li>`}).join("")}
   render();return true}catch(e){return false}}
